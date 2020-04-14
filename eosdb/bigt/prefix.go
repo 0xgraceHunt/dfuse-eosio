@@ -12,24 +12,26 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-package main
+package bigt
 
 import (
-	"github.com/dfuse-io/derr"
-	kvdbInitApp "github.com/dfuse-io/dfuse-eosio/kvdb-loader/app/kvdb-init"
-	"github.com/spf13/cobra"
-	"github.com/spf13/viper"
+	"fmt"
+	"strings"
 )
 
-func runKvdbLoaderInitE(cmd *cobra.Command, args []string) (err error) {
-	setup()
+type idToPrefix map[string]string
 
-	app := kvdbInitApp.New(&kvdbInitApp.Config{
-		ChainId:  viper.GetString("global-chain-id"),
-		KvdbDsn:  viper.GetString("global-kvdb-dsn"),
-		Protocol: viper.GetString("global-protocol"),
-	})
-	err = app.Run()
-	derr.Check("running kvdb-loader initiated", err)
-	return
+func (m idToPrefix) prefix(prefixes []string, id string) (prefix string, err error) {
+	if cachedPrefix, found := m[id]; found {
+		return cachedPrefix, nil
+	}
+
+	for _, prefix = range prefixes {
+		if strings.HasPrefix(id, prefix) {
+			m[id] = prefix
+			return
+		}
+	}
+
+	return "", fmt.Errorf("no prefix found that match %q out of %d prefixes", id, len(prefixes))
 }

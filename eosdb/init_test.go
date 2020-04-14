@@ -12,22 +12,17 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-package main
+package eosdb
 
 import (
-	"net/http"
+	"os"
 
+	"github.com/dfuse-io/logging"
 	"go.uber.org/zap"
 )
 
-func setup() {
-	setupLogger()
-
-	go func() {
-		listenAddr := "localhost:6060"
-		err := http.ListenAndServe(listenAddr, nil)
-		if err != nil {
-			zlog.Error("unable to start profiling server", zap.Error(err), zap.String("listen_addr", listenAddr))
-		}
-	}()
+func init() {
+	if os.Getenv("DEBUG") != "" {
+		logging.Override(logging.MustCreateLoggerWithLevel("test", zap.NewAtomicLevelAt(zap.DebugLevel)))
+	}
 }

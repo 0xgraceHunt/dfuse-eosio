@@ -12,16 +12,16 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-package main
+package eosdb
 
-import (
-	"github.com/dfuse-io/logging"
-	"go.uber.org/zap"
-)
+import "google.golang.org/grpc"
 
-var zlog *zap.Logger
-
-func setupLogger() {
-	logging.Register("main", &zlog)
-	logging.Set(logging.MustCreateLoggerWithServiceName("kvdb-loader"))
+type Option interface {
+	option()
 }
+
+func WithGRPCConn(conn *grpc.ClientConn) Option { return &GRPCConn{conn} }
+
+type GRPCConn struct{ ClientConn *grpc.ClientConn }
+
+func (GRPCConn) option() {}
