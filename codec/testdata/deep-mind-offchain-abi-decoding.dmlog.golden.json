@@ -16982,6 +16982,7 @@
                 "permission": "active"
               }
             ],
+            "jsonData": "{\"nonce\":\"1\",\"failNested\":0,\"fail\":1,\"account\":\"battlefield1\"}",
             "rawData": "1052546ea998b33901000131"
           },
           "console": "dtrxexec start console log, before failing",
@@ -17148,6 +17149,7 @@
                   "permission": "active"
                 }
               ],
+              "jsonData": "{\"nonce\":\"1\",\"failNested\":0,\"fail\":1,\"account\":\"battlefield1\"}",
               "rawData": "1052546ea998b33901000131"
             },
             "console": "dtrxexec start console log, before failing",
@@ -18192,6 +18194,7 @@
                 "permission": "active"
               }
             ],
+            "jsonData": "{\"nonce\":\"2\",\"failNested\":1,\"fail\":0,\"account\":\"battlefield1\"}",
             "rawData": "1052546ea998b33900010132"
           },
           "console": "dtrxexec start console log, before failing",
@@ -18212,6 +18215,7 @@
                 "permission": "active"
               }
             ],
+            "jsonData": "{\"fail\":1}",
             "rawData": "01"
           },
           "console": "Nested inline within dtrxexec",
@@ -18395,6 +18399,7 @@
                   "permission": "active"
                 }
               ],
+              "jsonData": "{\"nonce\":\"2\",\"failNested\":1,\"fail\":0,\"account\":\"battlefield1\"}",
               "rawData": "1052546ea998b33900010132"
             },
             "console": "dtrxexec start console log, before failing",
@@ -18415,6 +18420,7 @@
                   "permission": "active"
                 }
               ],
+              "jsonData": "{\"fail\":1}",
               "rawData": "01"
             },
             "console": "Nested inline within dtrxexec",
@@ -19467,6 +19473,7 @@
                 "permission": "active"
               }
             ],
+            "jsonData": "{\"nonce\":\"1\",\"failNested\":0,\"fail\":1,\"account\":\"battlefield3\"}",
             "rawData": "3052546ea998b33901000131"
           },
           "console": "dtrxexec start console log, before failing",
@@ -19839,6 +19846,7 @@
                   "permission": "active"
                 }
               ],
+              "jsonData": "{\"nonce\":\"1\",\"failNested\":0,\"fail\":1,\"account\":\"battlefield3\"}",
               "rawData": "3052546ea998b33901000131"
             },
             "console": "dtrxexec start console log, before failing",
@@ -20699,6 +20707,7 @@
                 "permission": "active"
               }
             ],
+            "jsonData": "{\"nonce\":\"f\",\"failNested\":0,\"fail\":1,\"account\":\"battlefield3\"}",
             "rawData": "3052546ea998b33901000166"
           },
           "console": "dtrxexec start console log, before failing",
@@ -20872,6 +20881,7 @@
                   "permission": "active"
                 }
               ],
+              "jsonData": "{\"nonce\":\"f\",\"failNested\":0,\"fail\":1,\"account\":\"battlefield3\"}",
               "rawData": "3052546ea998b33901000166"
             },
             "console": "dtrxexec start console log, before failing",
@@ -21906,6 +21916,7 @@
                 "permission": "active"
               }
             ],
+            "jsonData": "{\"nonce\":\"nf\",\"failNested\":0,\"fail\":1,\"account\":\"battlefield3\"}",
             "rawData": "3052546ea998b3390100026e66"
           },
           "console": "dtrxexec start console log, before failing",
@@ -22338,6 +22349,7 @@
                   "permission": "active"
                 }
               ],
+              "jsonData": "{\"nonce\":\"nf\",\"failNested\":0,\"fail\":1,\"account\":\"battlefield3\"}",
               "rawData": "3052546ea998b3390100026e66"
             },
             "console": "dtrxexec start console log, before failing",
