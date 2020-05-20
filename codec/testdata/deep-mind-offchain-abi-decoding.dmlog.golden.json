@@ -6,9 +6,13 @@
     "producer": "eosio",
     "previous": "0000000140215a6edeea1e697207b5a917d83edf56a963d03e3d5d8d8e1ddb09",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "6a46611d7b15f71ff42de916e19f8ed1011096178f81d9b17987637a545b1521"
+    "actionMroot": "6a46611d7b15f71ff42de916e19f8ed1011096178f81d9b17987637a545b1521",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K92tN8ju59kTDcccpgvKPDfCn6v11342D9yJpFQyJNpZomDDrhRq4ScJWTFkx2MnTmQ1UT8h5pQYCGadiAviFZmjYK9U7Q",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 2,
   "blockrootMerkle": {
     "nodeCount": 1,
@@ -94,8 +98,12 @@
               "jsonData": "{\"header\":{\"header_extensions\":[],\"new_producers\":null,\"schedule_version\":0,\"action_mroot\":\"ffbc4bf928aa6c8be0d5b09776713023e9f63d6fe4ca39e97b522620685d8380\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"confirmed\":1,\"producer\":\"\",\"timestamp\":1171362570}}",
               "rawData": "0a93d1450000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffbc4bf928aa6c8be0d5b09776713023e9f63d6fe4ca39e97b522620685d8380000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -432,9 +440,13 @@
     "producer": "eosio",
     "previous": "00000002abef31a873767c8cc5641dc08fe1489ec2e8ce095e264e0aa3ee207c",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "40ea522dcc693cbb0a588e684783f296e3b9f248db276a84fadb910cfe14b8ed"
+    "actionMroot": "40ea522dcc693cbb0a588e684783f296e3b9f248db276a84fadb910cfe14b8ed",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JvmcxLLYrx3eV4dnxm1YP8AT1u5DC9a4wFSQB6MsFF9W9JMHToQ1NN3DDqiFTabRq2yQSgDWmx5uqxruEZ5SofR7gEiPqU",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 3,
   "dposIrreversibleBlocknum": 2,
   "blockrootMerkle": {
@@ -523,8 +535,12 @@
               "jsonData": "{\"header\":{\"header_extensions\":[],\"new_producers\":null,\"schedule_version\":0,\"action_mroot\":\"6a46611d7b15f71ff42de916e19f8ed1011096178f81d9b17987637a545b1521\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000000140215a6edeea1e697207b5a917d83edf56a963d03e3d5d8d8e1ddb09\",\"confirmed\":0,\"producer\":\"eosio\",\"timestamp\":1267086573}}",
               "rawData": "ed34864b0000000000ea305500000000000140215a6edeea1e697207b5a917d83edf56a963d03e3d5d8d8e1ddb0900000000000000000000000000000000000000000000000000000000000000006a46611d7b15f71ff42de916e19f8ed1011096178f81d9b17987637a545b1521000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -640,7 +656,9 @@
     "producer": "eosio",
     "previous": "0000000313528efd5186aa78b89b9a3004cd2b6589851ae7af788fa569d82395",
     "transactionMroot": "c102984743f1e3c234a10c7c830af645d237fffadc781d408447cd5113f00fff",
-    "actionMroot": "7d4767157e7f207c110b98b1367c8f78efa710ea70d622d12b29ea33f192bd97"
+    "actionMroot": "7d4767157e7f207c110b98b1367c8f78efa710ea70d622d12b29ea33f192bd97",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K4hrpAHeRMSeuz5fmW7gATQvSdrTnrGbKj5LWUojb8E76ek96WqqGTEXroQvEoTyMJNwcq9qZB7TjfJhMKpwAjysWHiBe3",
   "transactions": [
@@ -659,6 +677,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 4,
   "dposIrreversibleBlocknum": 3,
   "blockrootMerkle": {
@@ -750,8 +770,12 @@
               ],
               "rawData": "ee34864b0000000000ea3055000000000002abef31a873767c8cc5641dc08fe1489ec2e8ce095e264e0aa3ee207c000000000000000000000000000000000000000000000000000000000000000040ea522dcc693cbb0a588e684783f296e3b9f248db276a84fadb910cfe14b8ed000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -1012,7 +1036,9 @@
     "producer": "eosio",
     "previous": "00000004080760d421ab7387d7a3d9fbe5135219e790d233f43303256476bfd7",
     "transactionMroot": "9872119d45383ff5634fb19ab78622ecc569b8de9ff98647c1969d6f7cb1c35c",
-    "actionMroot": "d99b4aded7449271762883aae754aef4398fa509db7bd6e6c1175c495e6b4e49"
+    "actionMroot": "d99b4aded7449271762883aae754aef4398fa509db7bd6e6c1175c495e6b4e49",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K4n6xjVr3PqBFifquNo1vYqPvxHhJFpfSbpaM7VSN2e4vcdQFf3FGNkUdnj1gcC6Gm8VkBzf6CQguirD2tAbLExpx3DdZh",
   "transactions": [
@@ -1353,6 +1379,8 @@
     }
   ],
   "transactionCount": 24,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 5,
   "dposIrreversibleBlocknum": 4,
   "blockrootMerkle": {
@@ -1443,8 +1471,12 @@
               ],
               "rawData": "ef34864b0000000000ea305500000000000313528efd5186aa78b89b9a3004cd2b6589851ae7af788fa569d82395c102984743f1e3c234a10c7c830af645d237fffadc781d408447cd5113f00fff7d4767157e7f207c110b98b1367c8f78efa710ea70d622d12b29ea33f192bd97000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -4968,7 +5000,9 @@
     "producer": "eosio",
     "previous": "00000005529ae42d241212af5f167ca5c68c48789492a0aa4a8145b95659d875",
     "transactionMroot": "67454ac7fae1529c88f3b64011e8d4499736caa1a0fc294e6f4c1eed22186b5e",
-    "actionMroot": "74f07ae2bcd6e1ba36e027d13fb379f86a68a9702517e011e873871415102d22"
+    "actionMroot": "74f07ae2bcd6e1ba36e027d13fb379f86a68a9702517e011e873871415102d22",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K1ku3zcfGMoMGbAZwpMenAigVuigUatNxypPHqqfve5oHNTZDRoeou8SdVdLH2Qfsr5o4wT8cB4ZK3UrQpUj6w7P37bABz",
   "transactions": [
@@ -5015,6 +5049,8 @@
     }
   ],
   "transactionCount": 3,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 6,
   "dposIrreversibleBlocknum": 5,
   "blockrootMerkle": {
@@ -5107,8 +5143,12 @@
               ],
               "rawData": "f034864b0000000000ea3055000000000004080760d421ab7387d7a3d9fbe5135219e790d233f43303256476bfd79872119d45383ff5634fb19ab78622ecc569b8de9ff98647c1969d6f7cb1c35cd99b4aded7449271762883aae754aef4398fa509db7bd6e6c1175c495e6b4e49000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -5665,7 +5705,9 @@
     "producer": "eosio",
     "previous": "00000006d5e56a4ae8ff659943628c7e269fb6a0f0b70137b87bba44687e0712",
     "transactionMroot": "df6417151b82b5edb727759f360dc18af10c2213d172318161a700ed958a927f",
-    "actionMroot": "b42ff82606542249fefea12edf0d05058cee762e518081fa985f31ba25e9ec55"
+    "actionMroot": "b42ff82606542249fefea12edf0d05058cee762e518081fa985f31ba25e9ec55",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K8Gej1J5uJDYWnZ6Q2N7EkuoF53c3r5bQnPNZZU2ReHxsXUiGCVQMH5YkAetjTRk9t9rfAFmHmj8TCfetSo5SjfnpNSZFQ",
   "transactions": [
@@ -5684,6 +5726,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 7,
   "dposIrreversibleBlocknum": 6,
   "blockrootMerkle": {
@@ -5776,8 +5820,12 @@
               ],
               "rawData": "f134864b0000000000ea3055000000000005529ae42d241212af5f167ca5c68c48789492a0aa4a8145b95659d87567454ac7fae1529c88f3b64011e8d4499736caa1a0fc294e6f4c1eed22186b5e74f07ae2bcd6e1ba36e027d13fb379f86a68a9702517e011e873871415102d22000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -6121,7 +6169,9 @@
     "producer": "eosio",
     "previous": "0000000769f283690bf5ddeabf37b1c7020e54e53573add44ebd5df944d86553",
     "transactionMroot": "1117ad130ef0222f04efe452da3e7cecffe9b882b796100d5f549ae78d216935",
-    "actionMroot": "bf621a168b61055e08b6b5e04a40dae9f53f0d0f345098975a5a069c9bd3e5ed"
+    "actionMroot": "bf621a168b61055e08b6b5e04a40dae9f53f0d0f345098975a5a069c9bd3e5ed",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KBkcJsAS4yRBBtbUBAGsQcBTnUGKLyN1sRX7MtWQh8vBxsiNNcZSQ7LHvwKk8AvkiLvjN748iSW3Kw4BVbbzoa1cwXBg6b",
   "transactions": [
@@ -6140,6 +6190,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 8,
   "dposIrreversibleBlocknum": 7,
   "blockrootMerkle": {
@@ -6233,8 +6285,12 @@
               ],
               "rawData": "f234864b0000000000ea3055000000000006d5e56a4ae8ff659943628c7e269fb6a0f0b70137b87bba44687e0712df6417151b82b5edb727759f360dc18af10c2213d172318161a700ed958a927fb42ff82606542249fefea12edf0d05058cee762e518081fa985f31ba25e9ec55000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -8375,9 +8431,13 @@
     "producer": "eosio",
     "previous": "0000000878473d852e97e2d9201911d37c0cebcaa96d60b1713d63824e75ea8d",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "143d067a95111729c6e2b4d476b62928dad9c8582ac66ce616c3f5292c5c72ac"
+    "actionMroot": "143d067a95111729c6e2b4d476b62928dad9c8582ac66ce616c3f5292c5c72ac",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kbu9kwDBJwkBEPChvuwPRo9MQ1Q3xH7jVTdQadX6pKXz5iPpEtBDWDM39MX2UUwSNXfegX583GwTCQmHu14oojuuke6JnB",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 9,
   "dposIrreversibleBlocknum": 8,
   "blockrootMerkle": {
@@ -8467,8 +8527,12 @@
               ],
               "rawData": "f334864b0000000000ea305500000000000769f283690bf5ddeabf37b1c7020e54e53573add44ebd5df944d865531117ad130ef0222f04efe452da3e7cecffe9b882b796100d5f549ae78d216935bf621a168b61055e08b6b5e04a40dae9f53f0d0f345098975a5a069c9bd3e5ed000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -8599,9 +8663,13 @@
     "producer": "eosio",
     "previous": "000000095664c5a43128c7c12ee45519a0128a8969052dc0132fd89aead885e3",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "e058779d18d90fcbb08282ea6a83c5a51572d02d0007235affef473558d31367"
+    "actionMroot": "e058779d18d90fcbb08282ea6a83c5a51572d02d0007235affef473558d31367",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K3msJeMdtg9ygCiKkDftRoN1UgQzKzFau5565cMBkJ8i3HNaVTkAYFoNaUCetV5GMdVZ88xBJk4unkKUTSxTgQ3sj5Vvcn",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 10,
   "dposIrreversibleBlocknum": 9,
   "blockrootMerkle": {
@@ -8693,8 +8761,12 @@
               ],
               "rawData": "f434864b0000000000ea305500000000000878473d852e97e2d9201911d37c0cebcaa96d60b1713d63824e75ea8d0000000000000000000000000000000000000000000000000000000000000000143d067a95111729c6e2b4d476b62928dad9c8582ac66ce616c3f5292c5c72ac000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -8825,9 +8897,13 @@
     "producer": "eosio",
     "previous": "0000000a60f24a84b76eb97246c789a763f93886c5d79baea665cac5eaddc461",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "11915cd3b68f7cb083653289f54a008b2368e909e0200c73e405f35bb55c409f"
+    "actionMroot": "11915cd3b68f7cb083653289f54a008b2368e909e0200c73e405f35bb55c409f",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KgFtKU2BDaVkDbTFCYhutysdRdsj3VizcDUAo7ktgzxY627P7BqaHo2Qc1q6zfWPnfR84qCZNTfUdE4ZLeGKNfqBJitCGK",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 11,
   "dposIrreversibleBlocknum": 10,
   "blockrootMerkle": {
@@ -8919,8 +8995,12 @@
               ],
               "rawData": "f534864b0000000000ea30550000000000095664c5a43128c7c12ee45519a0128a8969052dc0132fd89aead885e30000000000000000000000000000000000000000000000000000000000000000e058779d18d90fcbb08282ea6a83c5a51572d02d0007235affef473558d31367000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -9051,9 +9131,13 @@
     "producer": "eosio",
     "previous": "0000000bbd579155251edd8e7b16f16d17e33c6f1cc054cb6b304062540bb8c4",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "12e601815053572e296e0d1876c5306d6989f6b4160b6c9042205336e5c69123"
+    "actionMroot": "12e601815053572e296e0d1876c5306d6989f6b4160b6c9042205336e5c69123",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KjnKACAirkiL3fRJUZa9WyjdiM7WDXta4nsud58Jw7n3kjJrTTUJvES5QwxuHcwqde8njmZYysXnQFKdRpnsD3UWzFgrWP",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 12,
   "dposIrreversibleBlocknum": 11,
   "blockrootMerkle": {
@@ -9146,8 +9230,12 @@
               ],
               "rawData": "f634864b0000000000ea305500000000000a60f24a84b76eb97246c789a763f93886c5d79baea665cac5eaddc461000000000000000000000000000000000000000000000000000000000000000011915cd3b68f7cb083653289f54a008b2368e909e0200c73e405f35bb55c409f000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -9278,7 +9366,9 @@
     "producer": "eosio",
     "previous": "0000000c5b916a72f206e842df81a912340b76537589236099da2711ef7aad43",
     "transactionMroot": "b44fa0d4efbc2b6b89c4e5f54d741f95a137cbabf452cfa629b0c008e604b0b0",
-    "actionMroot": "bf5e444a707c95884bb7eeaa75cd8f330f14a6ca0924475260147c4cde914a37"
+    "actionMroot": "bf5e444a707c95884bb7eeaa75cd8f330f14a6ca0924475260147c4cde914a37",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KZ4sTYqUq8oizGVGEUy4EomXW6gDk6HnSwiMwoomnvVVKhnYVTp6HafwYco36dP9fvTSW1QE2wS86GFUx5a6ZwpaGH1HtQ",
   "transactions": [
@@ -9297,6 +9387,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 13,
   "dposIrreversibleBlocknum": 12,
   "blockrootMerkle": {
@@ -9389,8 +9481,12 @@
               ],
               "rawData": "f734864b0000000000ea305500000000000bbd579155251edd8e7b16f16d17e33c6f1cc054cb6b304062540bb8c4000000000000000000000000000000000000000000000000000000000000000012e601815053572e296e0d1876c5306d6989f6b4160b6c9042205336e5c69123000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -9666,7 +9762,9 @@
     "producer": "eosio",
     "previous": "0000000d09145a4c6cef7af6fa81d22a30d61aa0044bc3321451bcf808dee4af",
     "transactionMroot": "6897d94cb7652c97d7bcc98719351db9118c71c1c3e33e9c0f5c73083011fe1c",
-    "actionMroot": "563aa09a54bf2276b7c186770faf2b9f0529ae419810e1db2fe81c21fb74af84"
+    "actionMroot": "563aa09a54bf2276b7c186770faf2b9f0529ae419810e1db2fe81c21fb74af84",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JvCnvhozkDCDaphW6oobUpjxxkYmDYqAsoqBz4wvJc9zdBmaaEGiHrF5vtgPW3nCai56GV5Pfu8kbFf8ahv9gtujoszMeV",
   "transactions": [
@@ -9699,6 +9797,8 @@
     }
   ],
   "transactionCount": 2,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 14,
   "dposIrreversibleBlocknum": 13,
   "blockrootMerkle": {
@@ -9792,8 +9892,12 @@
               ],
               "rawData": "f834864b0000000000ea305500000000000c5b916a72f206e842df81a912340b76537589236099da2711ef7aad43b44fa0d4efbc2b6b89c4e5f54d741f95a137cbabf452cfa629b0c008e604b0b0bf5e444a707c95884bb7eeaa75cd8f330f14a6ca0924475260147c4cde914a37000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -10214,9 +10318,13 @@
     "producer": "eosio",
     "previous": "0000000e731b380c477663846c78464afc26ba1e567a3c4ea335a9694c29936e",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "44818b391a9bf1d4d225b85f7cc0fbcc2a323204cb3c30e61281f904c90b1616"
+    "actionMroot": "44818b391a9bf1d4d225b85f7cc0fbcc2a323204cb3c30e61281f904c90b1616",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kf7XYQMi8GyTKyXKYtkg3QLFgzWco3mhJSRy591cYYiPswLxETfFKAQhWttFpMxKm3XnA13wCLEityp9wcGvWcAmZNHSxA",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 15,
   "dposIrreversibleBlocknum": 14,
   "blockrootMerkle": {
@@ -10309,8 +10417,12 @@
               ],
               "rawData": "f934864b0000000000ea305500000000000d09145a4c6cef7af6fa81d22a30d61aa0044bc3321451bcf808dee4af6897d94cb7652c97d7bcc98719351db9118c71c1c3e33e9c0f5c73083011fe1c563aa09a54bf2276b7c186770faf2b9f0529ae419810e1db2fe81c21fb74af84000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -10441,7 +10553,9 @@
     "producer": "eosio",
     "previous": "0000000f5ee7e86ed5895fa164a5d270ce496aade9e5694f9b915766ab87cfe2",
     "transactionMroot": "7d704cbbc4e4798875f783b37065063058f1a8b0ae916aef5ad1add89ec6f81f",
-    "actionMroot": "036f0db9bc78289c5f7a6a8bd6fc5175892832e922e92439580b3af049bfb8a9"
+    "actionMroot": "036f0db9bc78289c5f7a6a8bd6fc5175892832e922e92439580b3af049bfb8a9",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KWLjuWoAEWJb2G1ZzcejDTiL1hPkCzx6GPCeH6ueiwSrNtr11usS6TkexN17LPJmsdR7PmRMi4kU5bBjCV9qZGzR79GjBw",
   "transactions": [
@@ -10460,6 +10574,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 16,
   "dposIrreversibleBlocknum": 15,
   "blockrootMerkle": {
@@ -10554,8 +10670,12 @@
               ],
               "rawData": "fa34864b0000000000ea305500000000000e731b380c477663846c78464afc26ba1e567a3c4ea335a9694c29936e000000000000000000000000000000000000000000000000000000000000000044818b391a9bf1d4d225b85f7cc0fbcc2a323204cb3c30e61281f904c90b1616000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -10898,9 +11018,13 @@
     "producer": "eosio",
     "previous": "0000001049495397dc1f790376b4daf22afa2c6fe4c2f4391ed67dbac0318d2b",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "336b27e34bbc231c997a3052f97211d620fdcf34a5c68e915cc03e9e68083d17"
+    "actionMroot": "336b27e34bbc231c997a3052f97211d620fdcf34a5c68e915cc03e9e68083d17",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kg5pAGzYYK98QcwYo63CaHp4JT3K3KNSAj8b9yzrXB8s7iUwcvPfAHdNa53sG7cjX5Jbyjvews1YQAiA9aNpdW6LB891JX",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 17,
   "dposIrreversibleBlocknum": 16,
   "blockrootMerkle": {
@@ -10990,8 +11114,12 @@
               ],
               "rawData": "fb34864b0000000000ea305500000000000f5ee7e86ed5895fa164a5d270ce496aade9e5694f9b915766ab87cfe27d704cbbc4e4798875f783b37065063058f1a8b0ae916aef5ad1add89ec6f81f036f0db9bc78289c5f7a6a8bd6fc5175892832e922e92439580b3af049bfb8a9000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -11122,7 +11250,9 @@
     "producer": "eosio",
     "previous": "0000001104f2e04ac6caf545add296c46d6adfac2ac96190fe4b04f8bbec6a52",
     "transactionMroot": "9070367f85cb9bf5144da126a59b13822df98aec0b8df5b41d9117d04f871dc5",
-    "actionMroot": "2b09133824ea7518fedfd10cbebe38a79c0bc1f2752ca0d2e93319c88813f999"
+    "actionMroot": "2b09133824ea7518fedfd10cbebe38a79c0bc1f2752ca0d2e93319c88813f999",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JzVvVbwXtY9nMRoGCvpn8K1yKXv8XbPzcmpYruKBhbAarFtPUYGu478eF8gkwnuByHFjspCunTKaanSm7nhMB5bGVdgyx4",
   "transactions": [
@@ -11141,6 +11271,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 18,
   "dposIrreversibleBlocknum": 17,
   "blockrootMerkle": {
@@ -11239,8 +11371,12 @@
               ],
               "rawData": "fc34864b0000000000ea305500000000001049495397dc1f790376b4daf22afa2c6fe4c2f4391ed67dbac0318d2b0000000000000000000000000000000000000000000000000000000000000000336b27e34bbc231c997a3052f97211d620fdcf34a5c68e915cc03e9e68083d17000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -12382,7 +12518,9 @@
     "producer": "eosio",
     "previous": "00000012b518a7d08697f9b5a3899d549d0393331c83a91af5c3ab362254c174",
     "transactionMroot": "bd8445d14580a3e7ecbcf233cef2d3e2b401c0126f30c0b15b0568498e0742a4",
-    "actionMroot": "cfb7e0d8e600c29555eb02fae01f1164c8f82413db5bb8a5b98a929e5c764789"
+    "actionMroot": "cfb7e0d8e600c29555eb02fae01f1164c8f82413db5bb8a5b98a929e5c764789",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JzqKqKv4cwGvZAmZdjHEgAur1tyJ6i5oDcKCY7RRvuaKFLGJNEnjmib7DshoKeAe8hHwhV7rfuBnWirEMvUuyxSgL8EGGY",
   "transactions": [
@@ -12401,6 +12539,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 19,
   "dposIrreversibleBlocknum": 18,
   "blockrootMerkle": {
@@ -12499,8 +12639,12 @@
               ],
               "rawData": "fd34864b0000000000ea305500000000001104f2e04ac6caf545add296c46d6adfac2ac96190fe4b04f8bbec6a529070367f85cb9bf5144da126a59b13822df98aec0b8df5b41d9117d04f871dc52b09133824ea7518fedfd10cbebe38a79c0bc1f2752ca0d2e93319c88813f999000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -12787,9 +12931,13 @@
     "producer": "eosio",
     "previous": "00000013b286ec1cb1b715bd6da7aed46359d7fe7fdf920938a4695530aeb69c",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "b884ec27b81d09bc2a692481bc1311abde001eae05a0ba62dc8bed786c9947a8"
+    "actionMroot": "b884ec27b81d09bc2a692481bc1311abde001eae05a0ba62dc8bed786c9947a8",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KW8Ze2mvWS1bbn8qWdnWc28e7TiFB6u9WpPgndWVRFeQAG23K7bCH4aa9uZRRd986Gw8CYk4X4uC2VWsVuPFh5AedQCweL",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 20,
   "dposIrreversibleBlocknum": 19,
   "blockrootMerkle": {
@@ -12888,8 +13036,12 @@
               ],
               "rawData": "fe34864b0000000000ea3055000000000012b518a7d08697f9b5a3899d549d0393331c83a91af5c3ab362254c174bd8445d14580a3e7ecbcf233cef2d3e2b401c0126f30c0b15b0568498e0742a4cfb7e0d8e600c29555eb02fae01f1164c8f82413db5bb8a5b98a929e5c764789000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -13020,7 +13172,9 @@
     "producer": "eosio",
     "previous": "000000146760984de0a488fbe4759ee02436c517ee033f4c1f59b7f81cf8f7ca",
     "transactionMroot": "754774b92bf6f585883dba92bc49539e60097836270ef8d8c1e573e868d8692b",
-    "actionMroot": "8f5f51e4d642eb5b95ede809f269377f5d5a44f7bb0baa56f89ec4bba638067b"
+    "actionMroot": "8f5f51e4d642eb5b95ede809f269377f5d5a44f7bb0baa56f89ec4bba638067b",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kb2BS6JJ8NH9wRqSfZRm3MGw4wNqKBiNfrSZsJ3fZbdDYJKELEyPwWunR8dGtHafZguHj3F32Q7NftkKnybd8Ce62LJ3VB",
   "transactions": [
@@ -13039,6 +13193,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 21,
   "dposIrreversibleBlocknum": 20,
   "blockrootMerkle": {
@@ -13137,8 +13293,12 @@
               ],
               "rawData": "ff34864b0000000000ea3055000000000013b286ec1cb1b715bd6da7aed46359d7fe7fdf920938a4695530aeb69c0000000000000000000000000000000000000000000000000000000000000000b884ec27b81d09bc2a692481bc1311abde001eae05a0ba62dc8bed786c9947a8000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -13423,9 +13583,13 @@
     "producer": "eosio",
     "previous": "0000001583a630a8975361763ff92a27e41ed32f3b12107accb6d81db4dda927",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "63551d9a7c54cdd3a16db7fafdcd05568e54d01eca578e3e53954c260e4ee440"
+    "actionMroot": "63551d9a7c54cdd3a16db7fafdcd05568e54d01eca578e3e53954c260e4ee440",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JyPQEVUHrFgS4Ge9fei1juJNRXqr72BDx88LnVavqTbzm8cXzscsp27ECzVRyBDSa7CVWEsxNZawyaNU85h4VyeDk8AvVs",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 22,
   "dposIrreversibleBlocknum": 21,
   "blockrootMerkle": {
@@ -13524,8 +13688,12 @@
               ],
               "rawData": "0035864b0000000000ea30550000000000146760984de0a488fbe4759ee02436c517ee033f4c1f59b7f81cf8f7ca754774b92bf6f585883dba92bc49539e60097836270ef8d8c1e573e868d8692b8f5f51e4d642eb5b95ede809f269377f5d5a44f7bb0baa56f89ec4bba638067b000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -13656,7 +13824,9 @@
     "producer": "eosio",
     "previous": "00000016d678b9627331d650cae22c99c5ff18811601fa7b34332d08c9e3e0f3",
     "transactionMroot": "46ea47e32fbac92ce06aec523e3bf430fa755415075babe83d73dbeed394d3f1",
-    "actionMroot": "1b6fd8c64efb970a2ee91f429a40aa1309ca448c01cd5a20ee030944dcbcaf2e"
+    "actionMroot": "1b6fd8c64efb970a2ee91f429a40aa1309ca448c01cd5a20ee030944dcbcaf2e",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JzAXxLa9w7wjuXRN8LaiaSQnvTE5n6GoY3dHseEqRyRg1kV13QmCizVfeCMJnsHqLXeYGhJWCwfeKe4yofgeXAaKpd4iZd",
   "transactions": [
@@ -13675,6 +13845,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 23,
   "dposIrreversibleBlocknum": 22,
   "blockrootMerkle": {
@@ -13774,8 +13946,12 @@
               ],
               "rawData": "0135864b0000000000ea305500000000001583a630a8975361763ff92a27e41ed32f3b12107accb6d81db4dda927000000000000000000000000000000000000000000000000000000000000000063551d9a7c54cdd3a16db7fafdcd05568e54d01eca578e3e53954c260e4ee440000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -14065,7 +14241,9 @@
     "producer": "eosio",
     "previous": "00000017703c782ae4b9a956e8410320c5696487f3826ea29ba66687ae6c01bc",
     "transactionMroot": "da988ba50c51c1d238d62f49c201f0b2eeb0768c6e4bc0d41feb326e7feae7b8",
-    "actionMroot": "780f370bf5e22dd2005938953f141be823db28784cddf894f50f48050435db6a"
+    "actionMroot": "780f370bf5e22dd2005938953f141be823db28784cddf894f50f48050435db6a",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KmSgNipT6ES8u2vmUW35YCELzhXKWHaHFxU1hpZXzquKRY7NjR55DAg1bYMhKuKoHVVxXwLcVsNEMA8Fw85pHKrDY3yDDM",
   "transactions": [
@@ -14084,6 +14262,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 24,
   "dposIrreversibleBlocknum": 23,
   "blockrootMerkle": {
@@ -14184,8 +14364,12 @@
               ],
               "rawData": "0235864b0000000000ea3055000000000016d678b9627331d650cae22c99c5ff18811601fa7b34332d08c9e3e0f346ea47e32fbac92ce06aec523e3bf430fa755415075babe83d73dbeed394d3f11b6fd8c64efb970a2ee91f429a40aa1309ca448c01cd5a20ee030944dcbcaf2e000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -14361,8 +14545,12 @@
                   "jsonData": "{\"nonce\":\"1\",\"failNested\":0,\"fail\":0,\"account\":\"battlefield1\"}",
                   "rawData": "1052546ea998b33900000131"
                 }
+              ],
+              "extensions": [
               ]
             },
+            "signatures": [
+            ],
             "contextFreeData": [
             ]
           }
@@ -14444,7 +14632,9 @@
     "producer": "eosio",
     "previous": "00000018bb901bb101a354ea59a209af9f89742e3fdc5e15850db94411da4b0c",
     "transactionMroot": "a288bd7b40020fad995f6854bf3db2603fedbec4b6aa6661a48df401015bdd0d",
-    "actionMroot": "e2b3fc90202e29b0866bf2023e83f20a62e5bfbf263e55f8391f303247314c22"
+    "actionMroot": "e2b3fc90202e29b0866bf2023e83f20a62e5bfbf263e55f8391f303247314c22",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KgAEygwBwxXfMLD3RPLR1jqm1jzrSgzkGCv2eYcMWPhMY7Toxu3oi1myEY9r6apzCGKHdWnx8wGMumdMwmwqEL15iUcveq",
   "transactions": [
@@ -14463,6 +14653,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 25,
   "dposIrreversibleBlocknum": 24,
   "blockrootMerkle": {
@@ -14561,8 +14753,12 @@
               ],
               "rawData": "0335864b0000000000ea3055000000000017703c782ae4b9a956e8410320c5696487f3826ea29ba66687ae6c01bcda988ba50c51c1d238d62f49c201f0b2eeb0768c6e4bc0d41feb326e7feae7b8780f370bf5e22dd2005938953f141be823db28784cddf894f50f48050435db6a000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -14738,8 +14934,12 @@
                   "jsonData": "{\"nonce\":\"1\",\"failNested\":0,\"fail\":0,\"account\":\"battlefield1\"}",
                   "rawData": "1052546ea998b33900000131"
                 }
+              ],
+              "extensions": [
               ]
             },
+            "signatures": [
+            ],
             "contextFreeData": [
             ]
           }
@@ -14821,9 +15021,13 @@
     "producer": "eosio",
     "previous": "00000019f2f5d6e648f7be0d4d79e14527c087f961277859082685010ca4e868",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "cb7b7c35a8e00acb1228de6a948530f445b141fb01087bad7b463c65731a337d"
+    "actionMroot": "cb7b7c35a8e00acb1228de6a948530f445b141fb01087bad7b463c65731a337d",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K9g7s5dyfVLq5SPnyJEXqcBhQ6ZBEQ3UE8ZsUV9W6bhauPnQsj7wwfHxvwL7sckBUivtnURLKLczeJWqBWnN8Q5LpDnpRx",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 26,
   "dposIrreversibleBlocknum": 25,
   "blockrootMerkle": {
@@ -14922,8 +15126,12 @@
               ],
               "rawData": "0435864b0000000000ea3055000000000018bb901bb101a354ea59a209af9f89742e3fdc5e15850db94411da4b0ca288bd7b40020fad995f6854bf3db2603fedbec4b6aa6661a48df401015bdd0de2b3fc90202e29b0866bf2023e83f20a62e5bfbf263e55f8391f303247314c22000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -15054,9 +15262,13 @@
     "producer": "eosio",
     "previous": "0000001ac41c35cdbbddc0c77701c050b956f0e1ffe5fada62633078d533e440",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "d6a6770242d87e39acc7de598ab20a13bbaabec8eb2ddc6ba7e7c73efe1e37b8"
+    "actionMroot": "d6a6770242d87e39acc7de598ab20a13bbaabec8eb2ddc6ba7e7c73efe1e37b8",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KaA5DevSCRUzc8V3wT57Aywyzs27THmeM1Jpc3SF5Co8LkXWwLpbhSfMoi98ar1KRPQLHkPVGMbF658txMvyDHQ5ziyN2C",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 27,
   "dposIrreversibleBlocknum": 26,
   "blockrootMerkle": {
@@ -15155,8 +15367,12 @@
               ],
               "rawData": "0535864b0000000000ea3055000000000019f2f5d6e648f7be0d4d79e14527c087f961277859082685010ca4e8680000000000000000000000000000000000000000000000000000000000000000cb7b7c35a8e00acb1228de6a948530f445b141fb01087bad7b463c65731a337d000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -15287,7 +15503,9 @@
     "producer": "eosio",
     "previous": "0000001b33366cff669f0fde36b166517970953508c087712d6738f1d98cd538",
     "transactionMroot": "abc42dbea1b21c3358e893d0c6e2f1eb557929ce594f09b05fd1daf01bf69c75",
-    "actionMroot": "43ed93e015d57c537e7d51db0ab91438c6945fad153e96582819b142a40ca0fd"
+    "actionMroot": "43ed93e015d57c537e7d51db0ab91438c6945fad153e96582819b142a40ca0fd",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K2oLVrGuaNKLfz5xQfMra7BGbuXWDwvYBfrD6oFBvdde2kAtp4RsDBmQn1ktDM5tPV3DX77c7aeiYwFTijunnmcseeYTmv",
   "transactions": [
@@ -15320,6 +15538,8 @@
     }
   ],
   "transactionCount": 2,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 28,
   "dposIrreversibleBlocknum": 27,
   "blockrootMerkle": {
@@ -15420,8 +15640,12 @@
               ],
               "rawData": "0635864b0000000000ea305500000000001ac41c35cdbbddc0c77701c050b956f0e1ffe5fada62633078d533e4400000000000000000000000000000000000000000000000000000000000000000d6a6770242d87e39acc7de598ab20a13bbaabec8eb2ddc6ba7e7c73efe1e37b8000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -15597,8 +15821,12 @@
                   "jsonData": "{\"nonce\":\"1\",\"failNested\":0,\"fail\":0,\"account\":\"battlefield1\"}",
                   "rawData": "1052546ea998b33900000131"
                 }
+              ],
+              "extensions": [
               ]
             },
+            "signatures": [
+            ],
             "contextFreeData": [
             ]
           }
@@ -15725,8 +15953,12 @@
                   "jsonData": "{\"nonce\":\"1\",\"failNested\":0,\"fail\":0,\"account\":\"battlefield1\"}",
                   "rawData": "1052546ea998b33900000131"
                 }
+              ],
+              "extensions": [
               ]
             },
+            "signatures": [
+            ],
             "contextFreeData": [
             ]
           }
@@ -15761,8 +15993,12 @@
                   "jsonData": "{\"nonce\":\"2\",\"failNested\":0,\"fail\":0,\"account\":\"battlefield1\"}",
                   "rawData": "1052546ea998b33900000132"
                 }
+              ],
+              "extensions": [
               ]
             },
+            "signatures": [
+            ],
             "contextFreeData": [
             ]
           }
@@ -15852,9 +16088,13 @@
     "producer": "eosio",
     "previous": "0000001c20579feb529472ff5da9dce4c02a3666f49921d5c6124b946db66082",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "72a76f74d58733fd9c040e903b07792bd130f4febb655cf08c24c2a091c94f33"
+    "actionMroot": "72a76f74d58733fd9c040e903b07792bd130f4febb655cf08c24c2a091c94f33",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KVdpz6cZWHWubVr4kTAzwjCz6rCrL1pyT8q8YCzoWC3mHpWTS4TFrtq9De819cmSKHyxXkvanrUezqAnFxd1HnTuhvDsD7",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 29,
   "dposIrreversibleBlocknum": 28,
   "blockrootMerkle": {
@@ -15953,8 +16193,12 @@
               ],
               "rawData": "0735864b0000000000ea305500000000001b33366cff669f0fde36b166517970953508c087712d6738f1d98cd538abc42dbea1b21c3358e893d0c6e2f1eb557929ce594f09b05fd1daf01bf69c7543ed93e015d57c537e7d51db0ab91438c6945fad153e96582819b142a40ca0fd000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -16085,7 +16329,9 @@
     "producer": "eosio",
     "previous": "0000001d4efe5183de243fd08dea51ab874edf3106b8ddac9bc611111ec7cb93",
     "transactionMroot": "8ab832c160c1f23ddeb41fd57a68753a95c4674f734b0e886999ce271cad49b4",
-    "actionMroot": "059df235ecf8d9745a8dd38f619449f7d479367620361d3b65cfd54bb7347180"
+    "actionMroot": "059df235ecf8d9745a8dd38f619449f7d479367620361d3b65cfd54bb7347180",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JurR4hEM9keSj1XCVMqz9vnmyZXhQjKfibo1aXk2NfziFqsg7jTGfKmx2iLKtsBenJ8Pkoi7wZsH2YKCdua1cW4HroCYZx",
   "transactions": [
@@ -16110,6 +16356,8 @@
     }
   ],
   "transactionCount": 2,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 30,
   "dposIrreversibleBlocknum": 29,
   "blockrootMerkle": {
@@ -16210,8 +16458,12 @@
               ],
               "rawData": "0835864b0000000000ea305500000000001c20579feb529472ff5da9dce4c02a3666f49921d5c6124b946db66082000000000000000000000000000000000000000000000000000000000000000072a76f74d58733fd9c040e903b07792bd130f4febb655cf08c24c2a091c94f33000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -16513,8 +16765,12 @@
                   "jsonData": "{\"nonce\":\"1\",\"failNested\":0,\"fail\":1,\"account\":\"battlefield1\"}",
                   "rawData": "1052546ea998b33901000131"
                 }
+              ],
+              "extensions": [
               ]
             },
+            "signatures": [
+            ],
             "contextFreeData": [
             ]
           }
@@ -16596,9 +16852,13 @@
     "producer": "eosio",
     "previous": "0000001efdbb2e352bb1f5c0de02858b922062695b9fb2b408c93e36dcd828e6",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "e7d19c91276a0c93c9ab8ae774901ad28e2985e4150779c21dc632a4f2e3d9a5"
+    "actionMroot": "e7d19c91276a0c93c9ab8ae774901ad28e2985e4150779c21dc632a4f2e3d9a5",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JxDMrfTUZboFVxMeeM3xX9KZ9CZ7MvzrcrzEZzj4yizjWpMUNWvo8trBYHwWUpUe8oxQWKteutMAVfp1A36s6z7nbBVSJi",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 31,
   "dposIrreversibleBlocknum": 30,
   "blockrootMerkle": {
@@ -16698,8 +16958,12 @@
               ],
               "rawData": "0935864b0000000000ea305500000000001d4efe5183de243fd08dea51ab874edf3106b8ddac9bc611111ec7cb938ab832c160c1f23ddeb41fd57a68753a95c4674f734b0e886999ce271cad49b4059df235ecf8d9745a8dd38f619449f7d479367620361d3b65cfd54bb7347180000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -16830,7 +17094,9 @@
     "producer": "eosio",
     "previous": "0000001fbef63d0b429e39f4cefc2992500a41421877555b2a7662e1e4ceb207",
     "transactionMroot": "9f96108e03862c61f41f12611631bd51e621504417e1b38a6be5d88b3dbb5feb",
-    "actionMroot": "8e06535bbcbab03b365410891dabab54ca6725a6fd719a0592523287244c7c45"
+    "actionMroot": "8e06535bbcbab03b365410891dabab54ca6725a6fd719a0592523287244c7c45",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Jysq7be4fSMRyRpmyt58wC4sq34X7BhYHMpdFRKDXfDrRrHLxxiAGxRfw2DL444a14G96o1rfQhNjLnNZgAaj76jFJ1Ugi",
   "transactions": [
@@ -16841,6 +17107,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 32,
   "dposIrreversibleBlocknum": 31,
   "blockrootMerkle": {
@@ -16941,8 +17209,12 @@
               ],
               "rawData": "0a35864b0000000000ea305500000000001efdbb2e352bb1f5c0de02858b922062695b9fb2b408c93e36dcd828e60000000000000000000000000000000000000000000000000000000000000000e7d19c91276a0c93c9ab8ae774901ad28e2985e4150779c21dc632a4f2e3d9a5000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -16971,8 +17243,12 @@
               "jsonData": "{\"sent_trx\":\"055e305e1d00de243fd000000100011052546ea998b3390000004875d56f4e011052546ea998b33900000000a8ed32320c1052546ea998b3390100013100\",\"sender_id\":\"22774453838368691923919618716905928584\"}",
               "rawData": "887766554433221188776655443322113e055e305e1d00de243fd000000100011052546ea998b3390000004875d56f4e011052546ea998b33900000000a8ed32320c1052546ea998b3390100013100"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -17441,7 +17717,9 @@
     "producer": "eosio",
     "previous": "0000002025806a84353affbf701c455ee90a0c3c30d4d4b37f535fb22b279d0f",
     "transactionMroot": "cff08ba3143473d37a86bde66fc4de1ff54bca8589e8c9da253dda2155ed8dd5",
-    "actionMroot": "a4edd4491aeaf5cd462b2bafca60512c62ee1b802ca0604b4a56ebb4474fa910"
+    "actionMroot": "a4edd4491aeaf5cd462b2bafca60512c62ee1b802ca0604b4a56ebb4474fa910",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kgbu7Pykmtm1thNP2ognUU22wRB72gGvTcehhUYCRT8poA5ne74D88FUh9hDF321VXaeJ9hXoDKiSwdPqEr9cTDNCbU2JC",
   "transactions": [
@@ -17460,6 +17738,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 33,
   "dposIrreversibleBlocknum": 32,
   "blockrootMerkle": {
@@ -17556,8 +17836,12 @@
               ],
               "rawData": "0b35864b0000000000ea305500000000001fbef63d0b429e39f4cefc2992500a41421877555b2a7662e1e4ceb2079f96108e03862c61f41f12611631bd51e621504417e1b38a6be5d88b3dbb5feb8e06535bbcbab03b365410891dabab54ca6725a6fd719a0592523287244c7c45000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -17733,8 +18017,12 @@
                   "jsonData": "{\"nonce\":\"2\",\"failNested\":1,\"fail\":0,\"account\":\"battlefield1\"}",
                   "rawData": "1052546ea998b33900010132"
                 }
+              ],
+              "extensions": [
               ]
             },
+            "signatures": [
+            ],
             "contextFreeData": [
             ]
           }
@@ -17816,9 +18104,13 @@
     "producer": "eosio",
     "previous": "00000021b9b27d0ebcf7781ff84c793b8051c36fc331f0c94ce8bddd2b387898",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "a0e301907d3e992d03523497b2a46a8b23ec9875c4f0f69510f533c213ffdc3a"
+    "actionMroot": "a0e301907d3e992d03523497b2a46a8b23ec9875c4f0f69510f533c213ffdc3a",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JxiBP3WzTUfz8NwrsftcpJACVcUKB6zHxMVo7AHSZfixogZ888Hm5Tn5QAddQgYL2bvhrEiyaFiSf3Yu716PtFj3zgTYhk",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 34,
   "dposIrreversibleBlocknum": 33,
   "blockrootMerkle": {
@@ -17916,8 +18208,12 @@
               ],
               "rawData": "0c35864b0000000000ea305500000000002025806a84353affbf701c455ee90a0c3c30d4d4b37f535fb22b279d0fcff08ba3143473d37a86bde66fc4de1ff54bca8589e8c9da253dda2155ed8dd5a4edd4491aeaf5cd462b2bafca60512c62ee1b802ca0604b4a56ebb4474fa910000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -18048,7 +18344,9 @@
     "producer": "eosio",
     "previous": "000000227a12c417e4c3a34f5ce63d997599b2549f399e7e3798667e016ed130",
     "transactionMroot": "7f8088a7cb1714b66fb869c4f85b10f031517165ff09394a86220eeb8231174d",
-    "actionMroot": "6e015896b9c5eac9997ae245bdcec8ffb8a79e951329e38866f77367b50a8fe8"
+    "actionMroot": "6e015896b9c5eac9997ae245bdcec8ffb8a79e951329e38866f77367b50a8fe8",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K2bbjm5fMmeNLzJZ2BfrS2YcmCS8XGUtmjHpEGkufXnaneGQXf4HgF7nmruXMGg6HD8GFCFoLfoAkyo4pprQuqPmwYef21",
   "transactions": [
@@ -18059,6 +18357,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 35,
   "dposIrreversibleBlocknum": 34,
   "blockrootMerkle": {
@@ -18156,8 +18456,12 @@
               ],
               "rawData": "0d35864b0000000000ea3055000000000021b9b27d0ebcf7781ff84c793b8051c36fc331f0c94ce8bddd2b3878980000000000000000000000000000000000000000000000000000000000000000a0e301907d3e992d03523497b2a46a8b23ec9875c4f0f69510f533c213ffdc3a000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -18186,8 +18490,12 @@
               "jsonData": "{\"sent_trx\":\"065e305e2000353affbf00000100011052546ea998b3390000004875d56f4e011052546ea998b33900000000a8ed32320c1052546ea998b3390001013200\",\"sender_id\":\"22774453838368691923919618716905928584\"}",
               "rawData": "887766554433221188776655443322113e065e305e2000353affbf00000100011052546ea998b3390000004875d56f4e011052546ea998b33900000000a8ed32320c1052546ea998b3390001013200"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -18734,7 +19042,9 @@
     "producer": "eosio",
     "previous": "00000023973dd88833b6f2fbca03cbfce1c148bcd838816ed2d96fe9e8b32ae2",
     "transactionMroot": "75d7d943deed0914ed873d11b2f32e68e7d268a60b5348e0d00fa7630febcd90",
-    "actionMroot": "fdc3ead169c7fcd405576d0269b0fe76f969fbbe469bfde8f069cabf09cbce7a"
+    "actionMroot": "fdc3ead169c7fcd405576d0269b0fe76f969fbbe469bfde8f069cabf09cbce7a",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K6htfnY2agTK27f6xKStShZJW4cPexK3ALxDvDWMV1YTn57QLqcnWrcw9FgpJtdByJu6H8JVan8XuVm5GCeBEGCbN8fqAp",
   "transactions": [
@@ -18753,6 +19063,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 36,
   "dposIrreversibleBlocknum": 35,
   "blockrootMerkle": {
@@ -18852,8 +19164,12 @@
               ],
               "rawData": "0e35864b0000000000ea30550000000000227a12c417e4c3a34f5ce63d997599b2549f399e7e3798667e016ed1307f8088a7cb1714b66fb869c4f85b10f031517165ff09394a86220eeb8231174d6e015896b9c5eac9997ae245bdcec8ffb8a79e951329e38866f77367b50a8fe8000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -19029,8 +19345,12 @@
                   "jsonData": "{\"nonce\":\"1\",\"failNested\":0,\"fail\":1,\"account\":\"battlefield3\"}",
                   "rawData": "3052546ea998b33901000131"
                 }
+              ],
+              "extensions": [
               ]
             },
+            "signatures": [
+            ],
             "contextFreeData": [
             ]
           }
@@ -19112,9 +19432,13 @@
     "producer": "eosio",
     "previous": "0000002428a1e776af786ad5b7acef1f35216314e6870464a9406bf77089734a",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "6e6945eafe5dee96916bce7a8d87ac3236db96b928d54907eb559e6333af7b1a"
+    "actionMroot": "6e6945eafe5dee96916bce7a8d87ac3236db96b928d54907eb559e6333af7b1a",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KmMzt4v1KV3JLWAQAVPwso2wE5kJitzQcsErv2sWpW29PhxmhEDx6o6ci9jFP6vwM5PDMDVHA9cJNyBxngyfhfpdm9JnEP",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 37,
   "dposIrreversibleBlocknum": 36,
   "blockrootMerkle": {
@@ -19212,8 +19536,12 @@
               ],
               "rawData": "0f35864b0000000000ea3055000000000023973dd88833b6f2fbca03cbfce1c148bcd838816ed2d96fe9e8b32ae275d7d943deed0914ed873d11b2f32e68e7d268a60b5348e0d00fa7630febcd90fdc3ead169c7fcd405576d0269b0fe76f969fbbe469bfde8f069cabf09cbce7a000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -19344,7 +19672,9 @@
     "producer": "eosio",
     "previous": "000000256242fbb2789ceaa0a7696a71bcfeaaf02a7f1d792c47031082c7ad16",
     "transactionMroot": "b4dab8304da66748c7d09fb39cc500e37279a9cf7d09d8c8cb8ca5e99d794749",
-    "actionMroot": "01cfd3715730801efd90324d0522aa5e08ecfe6dc4bcc1cea319e95dedbcb405"
+    "actionMroot": "01cfd3715730801efd90324d0522aa5e08ecfe6dc4bcc1cea319e95dedbcb405",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JySdEZ3ULigyynqVkzP4jfMHSCDUWpt73FpCqiQwSQ9HmsD1Rc73yabSnhaEo65YH1UFPtajsM5CZg7Z1CH6LL3XpLmw1K",
   "transactions": [
@@ -19369,6 +19699,8 @@
     }
   ],
   "transactionCount": 2,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 38,
   "dposIrreversibleBlocknum": 37,
   "blockrootMerkle": {
@@ -19468,8 +19800,12 @@
               ],
               "rawData": "1035864b0000000000ea305500000000002428a1e776af786ad5b7acef1f35216314e6870464a9406bf77089734a00000000000000000000000000000000000000000000000000000000000000006e6945eafe5dee96916bce7a8d87ac3236db96b928d54907eb559e6333af7b1a000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -19498,8 +19834,12 @@
               "jsonData": "{\"sent_trx\":\"085e305e230033b6f2fb00000100013052546ea998b3390000004875d56f4e013052546ea998b33900000000a8ed32320c3052546ea998b3390100013100\",\"sender_id\":\"22774453838368691923919618716905928584\"}",
               "rawData": "887766554433221188776655443322113e085e305e230033b6f2fb00000100013052546ea998b3390000004875d56f4e013052546ea998b33900000000a8ed32320c3052546ea998b3390100013100"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -20296,8 +20636,12 @@
                   "jsonData": "{\"nonce\":\"f\",\"failNested\":0,\"fail\":1,\"account\":\"battlefield3\"}",
                   "rawData": "3052546ea998b33901000166"
                 }
+              ],
+              "extensions": [
               ]
             },
+            "signatures": [
+            ],
             "contextFreeData": [
             ]
           }
@@ -20379,9 +20723,13 @@
     "producer": "eosio",
     "previous": "00000026063681ed230b0b89b88396a090c2671ae9cb24e2885cc38d7c4578eb",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "1aa7ef314c0c9de9c231c10151448ad5cb3672f714e8d6706730d55d81b9761c"
+    "actionMroot": "1aa7ef314c0c9de9c231c10151448ad5cb3672f714e8d6706730d55d81b9761c",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KeXJJue7ndeM49JBAmkvWoLB6Qi6gB2Q9M2HoQxYmuoQp9Ko6aUshemp1ZMePSwzUjKAYCyTbGw7Esf4JqhauvSuVDCD3N",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 39,
   "dposIrreversibleBlocknum": 38,
   "blockrootMerkle": {
@@ -20480,8 +20828,12 @@
               ],
               "rawData": "1135864b0000000000ea30550000000000256242fbb2789ceaa0a7696a71bcfeaaf02a7f1d792c47031082c7ad16b4dab8304da66748c7d09fb39cc500e37279a9cf7d09d8c8cb8ca5e99d79474901cfd3715730801efd90324d0522aa5e08ecfe6dc4bcc1cea319e95dedbcb405000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -20612,7 +20964,9 @@
     "producer": "eosio",
     "previous": "00000027705df61cfb2b6120c33e2cddb158491a48d1c77ebd3ec9eb8c2d6793",
     "transactionMroot": "9ffb66681ab5914b057af8aafc83cbf436507fea6f635cca42bb351d164bd730",
-    "actionMroot": "a88e546a8749416a10124a5c54792fa01deff6e16bbdf128a0b84bfb6a8178de"
+    "actionMroot": "a88e546a8749416a10124a5c54792fa01deff6e16bbdf128a0b84bfb6a8178de",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K7tas7rLFDHvxuqkW5Wh8SxV8Qz9CaxJkRAHAsTfp3eSKE86PAVhXNZCJcVwC1No9xaUaxv2rZJxr8HbeGw7RiqTKjq6AE",
   "transactions": [
@@ -20623,6 +20977,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 40,
   "dposIrreversibleBlocknum": 39,
   "blockrootMerkle": {
@@ -20722,8 +21078,12 @@
               ],
               "rawData": "1235864b0000000000ea3055000000000026063681ed230b0b89b88396a090c2671ae9cb24e2885cc38d7c4578eb00000000000000000000000000000000000000000000000000000000000000001aa7ef314c0c9de9c231c10151448ad5cb3672f714e8d6706730d55d81b9761c000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -20752,8 +21112,12 @@
               "jsonData": "{\"sent_trx\":\"095e305e2500789ceaa000000100013052546ea998b3390000004875d56f4e013052546ea998b33900000000a8ed32320c3052546ea998b3390100016600\",\"sender_id\":\"22774453838368691923919618716905928584\"}",
               "rawData": "887766554433221188776655443322113e095e305e2500789ceaa000000100013052546ea998b3390000004875d56f4e013052546ea998b33900000000a8ed32320c3052546ea998b3390100016600"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -21229,7 +21593,9 @@
     "producer": "eosio",
     "previous": "00000028fb51dffe1828ed2477f14e3980a55ed95082c01b37d5029d7be95460",
     "transactionMroot": "b971b5c77d9dfaedee79c2f54b414d03570ac91d34e1bd8c2713acec7566707b",
-    "actionMroot": "9454474e0d420e3a13b73917fd680f844688df3b27e190dd61a66769abe30391"
+    "actionMroot": "9454474e0d420e3a13b73917fd680f844688df3b27e190dd61a66769abe30391",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KbKraBD4DKXevrizj4aa3EDibm8Z3zzhN2bUxprb791MmR1ZLNAJtkxE19NRXpt78UgiLqe5oDMyDkxo4a3jLsEXSX39pM",
   "transactions": [
@@ -21248,6 +21614,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 41,
   "dposIrreversibleBlocknum": 40,
   "blockrootMerkle": {
@@ -21346,8 +21714,12 @@
               ],
               "rawData": "1335864b0000000000ea3055000000000027705df61cfb2b6120c33e2cddb158491a48d1c77ebd3ec9eb8c2d67939ffb66681ab5914b057af8aafc83cbf436507fea6f635cca42bb351d164bd730a88e546a8749416a10124a5c54792fa01deff6e16bbdf128a0b84bfb6a8178de000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -21523,8 +21895,12 @@
                   "jsonData": "{\"nonce\":\"nf\",\"failNested\":0,\"fail\":1,\"account\":\"battlefield3\"}",
                   "rawData": "3052546ea998b3390100026e66"
                 }
+              ],
+              "extensions": [
               ]
             },
+            "signatures": [
+            ],
             "contextFreeData": [
             ]
           }
@@ -21606,9 +21982,13 @@
     "producer": "eosio",
     "previous": "000000298d2cfd15902e4f59b7946787cb436e574e50eda7f4bf3c1df2bbf0cf",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "88076a7abf5366752b5a68d209ca2aa40bc880c14330490c3f6fe28939a692af"
+    "actionMroot": "88076a7abf5366752b5a68d209ca2aa40bc880c14330490c3f6fe28939a692af",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KZKMnZmpnTjQcY4RJxrSAV8T9HR3vfwPjbwZuPmj5XT8rPa6WZW4f4rdoJ6Y1ATWsaCj1xrU3UYHh5WMNvNrMQcX32KnxZ",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 42,
   "dposIrreversibleBlocknum": 41,
   "blockrootMerkle": {
@@ -21707,8 +22087,12 @@
               ],
               "rawData": "1435864b0000000000ea3055000000000028fb51dffe1828ed2477f14e3980a55ed95082c01b37d5029d7be95460b971b5c77d9dfaedee79c2f54b414d03570ac91d34e1bd8c2713acec7566707b9454474e0d420e3a13b73917fd680f844688df3b27e190dd61a66769abe30391000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -21839,7 +22223,9 @@
     "producer": "eosio",
     "previous": "0000002aa7fe98afe7aebeb768e3fac5ca1512711a756d3f8fe68a6a4292c105",
     "transactionMroot": "cedfb661fdab73e11392b891bc42f00a314a3160a225b29a23332656b686e520",
-    "actionMroot": "117a76d0844db047044343702e40347c78b76bc67e902778a9b549fd817e79a1"
+    "actionMroot": "117a76d0844db047044343702e40347c78b76bc67e902778a9b549fd817e79a1",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KWdvMTrQQbGmgNd4sUgkrdye9ZvuXfgta6VHgGjDXGYN2g8Lka5Pf4a9Czf8PuXBjkcQkD6y152Au4rhUik2z2RmLT3uWE",
   "transactions": [
@@ -21850,6 +22236,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 43,
   "dposIrreversibleBlocknum": 42,
   "blockrootMerkle": {
@@ -21948,8 +22336,12 @@
               ],
               "rawData": "1535864b0000000000ea30550000000000298d2cfd15902e4f59b7946787cb436e574e50eda7f4bf3c1df2bbf0cf000000000000000000000000000000000000000000000000000000000000000088076a7abf5366752b5a68d209ca2aa40bc880c14330490c3f6fe28939a692af000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -21978,8 +22370,12 @@
               "jsonData": "{\"sent_trx\":\"0a5e305e28001828ed2400000100013052546ea998b3390000004875d56f4e013052546ea998b33900000000a8ed32320d3052546ea998b3390100026e6600\",\"sender_id\":\"22774453838368691923919618716905928584\"}",
               "rawData": "887766554433221188776655443322113f0a5e305e28001828ed2400000100013052546ea998b3390000004875d56f4e013052546ea998b33900000000a8ed32320d3052546ea998b3390100026e6600"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -22721,7 +23117,9 @@
     "producer": "eosio",
     "previous": "0000002bfc7fc198c228f65954335dd7654cc1fc950889e656c05cf2ed83a18a",
     "transactionMroot": "72654b1cf74feb95a1fb712e1f61ff5f0bbd8c67cd231cf2577fef0b91cb9baf",
-    "actionMroot": "354686cfaf1736e3dba8118323dd508dff659ffdacf156773a1fa60a6fe701c0"
+    "actionMroot": "354686cfaf1736e3dba8118323dd508dff659ffdacf156773a1fa60a6fe701c0",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kk3woLASY7u4d2hbvxguNVdEomSWyjsHS7CLmjA7eRWFJWDuSCjFmgkZRTawhSoYt3eUs2YKHHX3k5kP4dZVoH2STjMV8U",
   "transactions": [
@@ -22754,6 +23152,8 @@
     }
   ],
   "transactionCount": 2,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 44,
   "dposIrreversibleBlocknum": 43,
   "blockrootMerkle": {
@@ -22854,8 +23254,12 @@
               ],
               "rawData": "1635864b0000000000ea305500000000002aa7fe98afe7aebeb768e3fac5ca1512711a756d3f8fe68a6a4292c105cedfb661fdab73e11392b891bc42f00a314a3160a225b29a23332656b686e520117a76d0844db047044343702e40347c78b76bc67e902778a9b549fd817e79a1000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -23142,6 +23546,8 @@
                   "jsonData": "{\"second\":100,\"first\":102,\"account\":\"battlefield1\"}",
                   "rawData": "1052546ea998b33966000000000000006400000000000000"
                 }
+              ],
+              "extensions": [
               ]
             },
             "signatures": [
@@ -23223,9 +23629,13 @@
     "producer": "eosio",
     "previous": "0000002c0e9ba74439c6083109744fbb6d67ef639eba1528362ceec69a7dce9c",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "e037e1e3a74e579a20fc7fe96e105cb753e1ccfa14fd0194fb66a7efb88c3e24"
+    "actionMroot": "e037e1e3a74e579a20fc7fe96e105cb753e1ccfa14fd0194fb66a7efb88c3e24",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KYqQMthCstMdgF7vxqYqFcLExFgJTMGJFc3ddmUrzFRe9byKajjSNfrf5B5qySWicQvSCFiQjsJERNiTyWG4XxaSgtofec",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 45,
   "dposIrreversibleBlocknum": 44,
   "blockrootMerkle": {
@@ -23324,8 +23734,12 @@
               ],
               "rawData": "1735864b0000000000ea305500000000002bfc7fc198c228f65954335dd7654cc1fc950889e656c05cf2ed83a18a72654b1cf74feb95a1fb712e1f61ff5f0bbd8c67cd231cf2577fef0b91cb9baf354686cfaf1736e3dba8118323dd508dff659ffdacf156773a1fa60a6fe701c0000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -23456,7 +23870,9 @@
     "producer": "eosio",
     "previous": "0000002dff3572608d5b68435ca7d025d53904e715a0d88a4f744a81b81dc62c",
     "transactionMroot": "a8d8e92b8103d473e833db15b3c5f839fb9b3bd73868ead79418d80e2bf344b5",
-    "actionMroot": "31bd03127471f2fe19ea12b22e25a061a9a9281a2ec287993554f273a4f08298"
+    "actionMroot": "31bd03127471f2fe19ea12b22e25a061a9a9281a2ec287993554f273a4f08298",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KYzmRWYfyhcf57qie1XaRumVusY86psWkrTi27Lh5tc5oVLbSDxoopbe5QaX8w95z9qSmwQhhp5AEPA19i6zaJzegsyNDu",
   "transactions": [
@@ -23467,6 +23883,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 46,
   "dposIrreversibleBlocknum": 45,
   "blockrootMerkle": {
@@ -23566,8 +23984,12 @@
               ],
               "rawData": "1835864b0000000000ea305500000000002c0e9ba74439c6083109744fbb6d67ef639eba1528362ceec69a7dce9c0000000000000000000000000000000000000000000000000000000000000000e037e1e3a74e579a20fc7fe96e105cb753e1ccfa14fd0194fb66a7efb88c3e24000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -23806,7 +24228,9 @@
     "producer": "eosio",
     "previous": "0000002e1d6d770996d217ad5f2b1a9982ada4120b48c919f38797aa6a87e635",
     "transactionMroot": "6b9ca401e0cb4394469aacc6473ca3882b117d5286819bfd714bbafe54e95fbf",
-    "actionMroot": "4a996661d35ffb290ea71f83e14bba1b6fd6467f91264c16b6e8686949c4792c"
+    "actionMroot": "4a996661d35ffb290ea71f83e14bba1b6fd6467f91264c16b6e8686949c4792c",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KghpweqgybTr6YmdB8zx1LJ2UHJm4DhYSPRTpYPHq5srPBeRxtJmKA88JQHJGSoqyEvQyFrYFBZvZPvY6Rpe44jugJnMxQ",
   "transactions": [
@@ -23825,6 +24249,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 47,
   "dposIrreversibleBlocknum": 46,
   "blockrootMerkle": {
@@ -23925,8 +24351,12 @@
               ],
               "rawData": "1935864b0000000000ea305500000000002dff3572608d5b68435ca7d025d53904e715a0d88a4f744a81b81dc62ca8d8e92b8103d473e833db15b3c5f839fb9b3bd73868ead79418d80e2bf344b531bd03127471f2fe19ea12b22e25a061a9a9281a2ec287993554f273a4f08298000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -24058,6 +24488,8 @@
                   "jsonData": "{\"from\":\"eosio\",\"to\":\"battlefield1\",\"quantity\":\"1.0000 EOS\",\"memo\":\"push delayed trx\"}",
                   "rawData": "0000000000ea30551052546ea998b339102700000000000004454f530000000010707573682064656c6179656420747278"
                 }
+              ],
+              "extensions": [
               ]
             },
             "signatures": [
@@ -24139,9 +24571,13 @@
     "producer": "eosio",
     "previous": "0000002f7080d0079978e09497125497c5f0c667b03523a6ed76d6af44b88aae",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "c32a6fd26ea23328ca3b98085c9bf1b1396176cd88e22c8e68faa70ff51073d9"
+    "actionMroot": "c32a6fd26ea23328ca3b98085c9bf1b1396176cd88e22c8e68faa70ff51073d9",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K4HDcfuTeytR7fepaT8ZtB6AP4yYjRwNHBgnMiXf3pQKFSpN2qcwugo4sJ6JJ75FVsqdQZHLPAgnVgAEhAqi4P7vzieqYV",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 48,
   "dposIrreversibleBlocknum": 47,
   "blockrootMerkle": {
@@ -24242,8 +24678,12 @@
               ],
               "rawData": "1a35864b0000000000ea305500000000002e1d6d770996d217ad5f2b1a9982ada4120b48c919f38797aa6a87e6356b9ca401e0cb4394469aacc6473ca3882b117d5286819bfd714bbafe54e95fbf4a996661d35ffb290ea71f83e14bba1b6fd6467f91264c16b6e8686949c4792c000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -24374,7 +24814,9 @@
     "producer": "eosio",
     "previous": "00000030d50e7873b5809b518326f8820fa15bfd7a91143f659680afacca730c",
     "transactionMroot": "0e3983d989405f8b29543a9871767f8195312d1475405e08064d4f7189846e06",
-    "actionMroot": "2b94356459c15dd9b5a087b3a7c86bd1f273f194ed65b355730c83d182137c0d"
+    "actionMroot": "2b94356459c15dd9b5a087b3a7c86bd1f273f194ed65b355730c83d182137c0d",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KVGXGoog2MxJHt5HXCfaxnrqxsTrUmzUtm6qULNrEkATx9S9F68Am7zY97yZ3uU94QGdBpvn2qrvp9MLCUiGDu2QUcnins",
   "transactions": [
@@ -24385,6 +24827,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 49,
   "dposIrreversibleBlocknum": 48,
   "blockrootMerkle": {
@@ -24482,8 +24926,12 @@
               ],
               "rawData": "1b35864b0000000000ea305500000000002f7080d0079978e09497125497c5f0c667b03523a6ed76d6af44b88aae0000000000000000000000000000000000000000000000000000000000000000c32a6fd26ea23328ca3b98085c9bf1b1396176cd88e22c8e68faa70ff51073d9000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -24803,7 +25251,9 @@
     "producer": "eosio",
     "previous": "00000031903520ba0863093166f82f5812ca6dfec64b787a909553431fa4bb86",
     "transactionMroot": "3f3a82e6a7219235a72df9168b6ea8bd8c88c09810d7abe05d097c6b4de01a87",
-    "actionMroot": "38cc7b890dbbc45fd7bba464f0547adfc394251e6e6dc4b8e66f3499d883c105"
+    "actionMroot": "38cc7b890dbbc45fd7bba464f0547adfc394251e6e6dc4b8e66f3499d883c105",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KVBWqpkbMHPiS6fLd1jEgecFk6GrQ2wakZhz5zxa55V13ovjscbVpvk9G6xBnx3ufywptyAq156Dkuno5LZxWETCRbPbn9",
   "transactions": [
@@ -24822,6 +25272,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 50,
   "dposIrreversibleBlocknum": 49,
   "blockrootMerkle": {
@@ -24921,8 +25373,12 @@
               ],
               "rawData": "1c35864b0000000000ea3055000000000030d50e7873b5809b518326f8820fa15bfd7a91143f659680afacca730c0e3983d989405f8b29543a9871767f8195312d1475405e08064d4f7189846e062b94356459c15dd9b5a087b3a7c86bd1f273f194ed65b355730c83d182137c0d000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -25190,7 +25646,9 @@
     "producer": "eosio",
     "previous": "00000032c483299f30367705e21bbd876b5ff344a1e976522e5da421af8b1460",
     "transactionMroot": "90280cbe3d8e6422360b67610dd541e85730095c0e5b11fa30830128ab872b5d",
-    "actionMroot": "57cd2f36ea6c9057a4bb13b1923c1b8f72b7e0108ef5bf85076e346fb77d0188"
+    "actionMroot": "57cd2f36ea6c9057a4bb13b1923c1b8f72b7e0108ef5bf85076e346fb77d0188",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KBfNDpgkzEqGEXDeQWsk9ZxyGsUFJ8ZKzfDF33rDgPpBLyAYyfg6ZZ7gbsxorJ51EUo23uK6wz9Lg7FBdpxH8HhiRc7Qhj",
   "transactions": [
@@ -25209,6 +25667,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 51,
   "dposIrreversibleBlocknum": 50,
   "blockrootMerkle": {
@@ -25308,8 +25768,12 @@
               ],
               "rawData": "1d35864b0000000000ea3055000000000031903520ba0863093166f82f5812ca6dfec64b787a909553431fa4bb863f3a82e6a7219235a72df9168b6ea8bd8c88c09810d7abe05d097c6b4de01a8738cc7b890dbbc45fd7bba464f0547adfc394251e6e6dc4b8e66f3499d883c105000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -25441,6 +25905,8 @@
                   "jsonData": "{\"account\":\"battlefield1\"}",
                   "rawData": "1052546ea998b339"
                 }
+              ],
+              "extensions": [
               ]
             },
             "signatures": [
@@ -25522,7 +25988,9 @@
     "producer": "eosio",
     "previous": "000000331cded1472f827ed20657bd5f704711230885942838c1001e8d962cd2",
     "transactionMroot": "156b15c6f38e5981f138a87acc95dddc335300ea65981bbe16f6f6059d85b228",
-    "actionMroot": "8cb0416d4827bb3c3d4b69262e181df4350bd755ec1eeb526e420352e44a6e69"
+    "actionMroot": "8cb0416d4827bb3c3d4b69262e181df4350bd755ec1eeb526e420352e44a6e69",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K4oxKMpQbdphUJ1Kkie2ByPTVNxZBD5egH5DKtRi5gX8QmfNe56iEoG6V94jktnSGZwTZdxzAAgWAfb3jbMYAXoTAnfw5b",
   "transactions": [
@@ -25541,6 +26009,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 52,
   "dposIrreversibleBlocknum": 51,
   "blockrootMerkle": {
@@ -25641,8 +26111,12 @@
               ],
               "rawData": "1e35864b0000000000ea3055000000000032c483299f30367705e21bbd876b5ff344a1e976522e5da421af8b146090280cbe3d8e6422360b67610dd541e85730095c0e5b11fa30830128ab872b5d57cd2f36ea6c9057a4bb13b1923c1b8f72b7e0108ef5bf85076e346fb77d0188000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -25831,8 +26305,12 @@
                   "jsonData": "{\"account\":\"battlefield1\"}",
                   "rawData": "1052546ea998b339"
                 }
+              ],
+              "extensions": [
               ]
             },
+            "signatures": [
+            ],
             "contextFreeData": [
             ]
           }
@@ -25914,7 +26392,9 @@
     "producer": "eosio",
     "previous": "0000003402b23347b81b9a451dc3e401f233b6afaf65cb77334f74e4e367ff29",
     "transactionMroot": "de4772e2c52ec2c174debecb0a2326fc373a7ca698b88be9e38c2ae738fefe12",
-    "actionMroot": "a32dc0b314b327a4e6d94fb0195866bacfe296cdb2c36a116f8d6324aef143b2"
+    "actionMroot": "a32dc0b314b327a4e6d94fb0195866bacfe296cdb2c36a116f8d6324aef143b2",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JzMa39UmzAEuWDtLUBTRsG8GrRYoXxqKdeukd9GGi2uSowwNFtGWTGPPNVWRK89kxiFdyy2c9FaRq6GGDAPR9LJ9aS8P1x",
   "transactions": [
@@ -25933,6 +26413,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 53,
   "dposIrreversibleBlocknum": 52,
   "blockrootMerkle": {
@@ -26032,8 +26514,12 @@
               ],
               "rawData": "1f35864b0000000000ea30550000000000331cded1472f827ed20657bd5f704711230885942838c1001e8d962cd2156b15c6f38e5981f138a87acc95dddc335300ea65981bbe16f6f6059d85b2288cb0416d4827bb3c3d4b69262e181df4350bd755ec1eeb526e420352e44a6e69000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -26165,6 +26651,8 @@
                   "jsonData": "{\"account\":\"battlefield1\"}",
                   "rawData": "1052546ea998b339"
                 }
+              ],
+              "extensions": [
               ]
             },
             "signatures": [
@@ -26246,9 +26734,13 @@
     "producer": "eosio",
     "previous": "000000356c31e5746cf0ab2c41b8e13c9a05448ee0037b49f772a4566ee5eb22",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "39e84457aaaf5384e475999e05feccc4c6b5d410618352eeae6eecdf7d49eb09"
+    "actionMroot": "39e84457aaaf5384e475999e05feccc4c6b5d410618352eeae6eecdf7d49eb09",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KXL342FDFKSV6kpjVTmNeJMTE9Zz4QCJnsAdtumoHBHTALbNbsM6DEKP2nnMdzuDxBRUcy2akZZv9Wdix1Li5H38pPSn3q",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 54,
   "dposIrreversibleBlocknum": 53,
   "blockrootMerkle": {
@@ -26348,8 +26840,12 @@
               ],
               "rawData": "2035864b0000000000ea305500000000003402b23347b81b9a451dc3e401f233b6afaf65cb77334f74e4e367ff29de4772e2c52ec2c174debecb0a2326fc373a7ca698b88be9e38c2ae738fefe12a32dc0b314b327a4e6d94fb0195866bacfe296cdb2c36a116f8d6324aef143b2000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -26480,9 +26976,13 @@
     "producer": "eosio",
     "previous": "000000362f48e59a5de5df3df620fffb0a4be1e69d72d5e694d9962d0bd5169c",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "4d65f1ce742c355e523e302714d61ee3ee05d563e4a5f47df8ad45e05e2e4a34"
+    "actionMroot": "4d65f1ce742c355e523e302714d61ee3ee05d563e4a5f47df8ad45e05e2e4a34",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KV2TdxidnhnTKqwNX1Xvg2g2wjEgyo5pzttT1ZMmTryjtbXDADR3d6n5rJKBtgJbSUipfPhAZpf4tPXeyaQGmeZJUp9XUu",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 55,
   "dposIrreversibleBlocknum": 54,
   "blockrootMerkle": {
@@ -26582,8 +27082,12 @@
               ],
               "rawData": "2135864b0000000000ea30550000000000356c31e5746cf0ab2c41b8e13c9a05448ee0037b49f772a4566ee5eb22000000000000000000000000000000000000000000000000000000000000000039e84457aaaf5384e475999e05feccc4c6b5d410618352eeae6eecdf7d49eb09000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -26714,7 +27218,9 @@
     "producer": "eosio",
     "previous": "00000037ab21a3eb50409f8fb6d500ed459e7316320ee6d8bf1141bb6ad1cba9",
     "transactionMroot": "494c39af8c7a0a5f3484a463bc6352b90f2ed08fa93c74fbd034387a96e6b234",
-    "actionMroot": "15e193c6ac134fcdb59977648d7fc130ca1a351ec62f097735363cb205ba2202"
+    "actionMroot": "15e193c6ac134fcdb59977648d7fc130ca1a351ec62f097735363cb205ba2202",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K8hio2vjXPqXLbxyF3MJ41Cxb2wLsoJbgjMrHFVocDbZ3i63HpAE9adVAHoUXk6TqFFVupWmzgQW8bCaJbjEAVV973BLP6",
   "transactions": [
@@ -26733,6 +27239,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 56,
   "dposIrreversibleBlocknum": 55,
   "blockrootMerkle": {
@@ -26834,8 +27342,12 @@
               ],
               "rawData": "2235864b0000000000ea30550000000000362f48e59a5de5df3df620fffb0a4be1e69d72d5e694d9962d0bd5169c00000000000000000000000000000000000000000000000000000000000000004d65f1ce742c355e523e302714d61ee3ee05d563e4a5f47df8ad45e05e2e4a34000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -27024,8 +27536,12 @@
                   "jsonData": "{\"account\":\"battlefield1\"}",
                   "rawData": "1052546ea998b339"
                 }
+              ],
+              "extensions": [
               ]
             },
+            "signatures": [
+            ],
             "contextFreeData": [
             ]
           }
@@ -27107,9 +27623,13 @@
     "producer": "eosio",
     "previous": "000000384cfd670a12ed4da434a66e3f10a284f0d5111a8fe03a94a9169ea764",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "da8855e7344eb57456309276a9961c6d437d6a072829bf9fcf6358516aa6fc5c"
+    "actionMroot": "da8855e7344eb57456309276a9961c6d437d6a072829bf9fcf6358516aa6fc5c",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K5aDKzgUpaU8toTSRwJyCewaZWWEKt6U2WhqpthcTCzBnLkw3kpnCY2NK5bHogMFPqPUMpNv7YXbaqU9Wbc4mjasPKr5AV",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 57,
   "dposIrreversibleBlocknum": 56,
   "blockrootMerkle": {
@@ -27208,8 +27728,12 @@
               ],
               "rawData": "2335864b0000000000ea3055000000000037ab21a3eb50409f8fb6d500ed459e7316320ee6d8bf1141bb6ad1cba9494c39af8c7a0a5f3484a463bc6352b90f2ed08fa93c74fbd034387a96e6b23415e193c6ac134fcdb59977648d7fc130ca1a351ec62f097735363cb205ba2202000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -27340,7 +27864,9 @@
     "producer": "eosio",
     "previous": "00000039f0f0d3429b19983e73597a9de4a753693645e065317c92be9dc15d15",
     "transactionMroot": "192aa8fc0ca8b8dd1aef884f3c0f610c882f331b7b0afde2008bd02a4a940a2f",
-    "actionMroot": "da230af51c48e8ccabe3cb50bd4f82a590a4d99efb75c551ef08796bfc034c1e"
+    "actionMroot": "da230af51c48e8ccabe3cb50bd4f82a590a4d99efb75c551ef08796bfc034c1e",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Jy4tHtqFViYPrJV7MjqUwh9khtYxWFJwwrp4A1Bhsyyrbn6MAuNDH8bZcXqjS2fyHmp9MSRPz8dMktnxpSjSRYiDGPBMuE",
   "transactions": [
@@ -27359,6 +27885,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 58,
   "dposIrreversibleBlocknum": 57,
   "blockrootMerkle": {
@@ -27459,8 +27987,12 @@
               ],
               "rawData": "2435864b0000000000ea30550000000000384cfd670a12ed4da434a66e3f10a284f0d5111a8fe03a94a9169ea7640000000000000000000000000000000000000000000000000000000000000000da8855e7344eb57456309276a9961c6d437d6a072829bf9fcf6358516aa6fc5c000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -27713,7 +28245,9 @@
     "producer": "eosio",
     "previous": "0000003aaed4f1bd81b9506359779fea051aea9c091d4ae9d1bde871f359fab7",
     "transactionMroot": "e7c5c21e013125861e32c4cdbfed0efe8de4482260319c00397a61119a0be28d",
-    "actionMroot": "48409246cbbd3716ff24efa4e3605f771e3023c0a2906ffecf91d06254289062"
+    "actionMroot": "48409246cbbd3716ff24efa4e3605f771e3023c0a2906ffecf91d06254289062",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kh1AgqpmG2vf8pYS2uWBhEpZKh1xewmC2LUAU492gacN6W6SL6bxZnuCPMXK9GTRid1pdGFXjXkd8DdxCjUUPDwH7Gg9R3",
   "transactions": [
@@ -27732,6 +28266,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 59,
   "dposIrreversibleBlocknum": 58,
   "blockrootMerkle": {
@@ -27832,8 +28368,12 @@
               ],
               "rawData": "2535864b0000000000ea3055000000000039f0f0d3429b19983e73597a9de4a753693645e065317c92be9dc15d15192aa8fc0ca8b8dd1aef884f3c0f610c882f331b7b0afde2008bd02a4a940a2fda230af51c48e8ccabe3cb50bd4f82a590a4d99efb75c551ef08796bfc034c1e000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -28088,9 +28628,13 @@
     "producer": "eosio",
     "previous": "0000003bc7daa7ac4c4062714cff28eb01b300ac07cf996b42384d20c1b7547c",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "6d032d55380200aebf319e011f5052b7233fbfe0b10d840fb4eb00c008333693"
+    "actionMroot": "6d032d55380200aebf319e011f5052b7233fbfe0b10d840fb4eb00c008333693",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kf6iRChdJjkURZigzFTK41CpRPjMmeEDPuWZmHvwwPVdKiSe8p6xmv3qrtc81RU6s13FudZP9cftwzWU4AWP7ThZMTiPH8",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 60,
   "dposIrreversibleBlocknum": 59,
   "blockrootMerkle": {
@@ -28191,8 +28735,12 @@
               ],
               "rawData": "2635864b0000000000ea305500000000003aaed4f1bd81b9506359779fea051aea9c091d4ae9d1bde871f359fab7e7c5c21e013125861e32c4cdbfed0efe8de4482260319c00397a61119a0be28d48409246cbbd3716ff24efa4e3605f771e3023c0a2906ffecf91d06254289062000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -28323,7 +28871,9 @@
     "producer": "eosio",
     "previous": "0000003c7c36a57ececc895a068455a67b3e3a910571135b38b840ab5fcbd93b",
     "transactionMroot": "de5f330665a4ff620f4dda069504ca6500a4240c79a91ec01946a39175a21127",
-    "actionMroot": "008cb70c1715715e30e739a26228e847704521c23e0cbb3048f90e0141a74604"
+    "actionMroot": "008cb70c1715715e30e739a26228e847704521c23e0cbb3048f90e0141a74604",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kd3buPHvtYxLCJbN89NYdwYwRS5eyNnF29Djx5FX7xSdm25hzfXLc4howZTugb5LbadGC5uzhQLsinteddsUq5WsBVqfWG",
   "transactions": [
@@ -28342,6 +28892,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 61,
   "dposIrreversibleBlocknum": 60,
   "blockrootMerkle": {
@@ -28442,8 +28994,12 @@
               ],
               "rawData": "2735864b0000000000ea305500000000003bc7daa7ac4c4062714cff28eb01b300ac07cf996b42384d20c1b7547c00000000000000000000000000000000000000000000000000000000000000006d032d55380200aebf319e011f5052b7233fbfe0b10d840fb4eb00c008333693000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -28677,7 +29233,9 @@
     "producer": "eosio",
     "previous": "0000003d27cbc2f6ab781addaece35fe5aa4156244cfc3dd08e25e3f3155407a",
     "transactionMroot": "fb4c4b97fedae1abebaee616fadf9bea14a1bb04e1c36fcd528ea5c823ae6cad",
-    "actionMroot": "9709b4e8bdc5d33a48eb77ab593c2f3fbb67908fa978ed5c53351c7588980ba6"
+    "actionMroot": "9709b4e8bdc5d33a48eb77ab593c2f3fbb67908fa978ed5c53351c7588980ba6",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KhzxjiggNiMSxAUnXxLWx4gVQDyxHiVvp6gLrrDyZFpMQaGzHXCcQVsED3q8i5NoHBnS3bTPtXyzfTqAB9tTAA26hAXTHd",
   "transactions": [
@@ -28696,6 +29254,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 62,
   "dposIrreversibleBlocknum": 61,
   "blockrootMerkle": {
@@ -28797,8 +29357,12 @@
               ],
               "rawData": "2835864b0000000000ea305500000000003c7c36a57ececc895a068455a67b3e3a910571135b38b840ab5fcbd93bde5f330665a4ff620f4dda069504ca6500a4240c79a91ec01946a39175a21127008cb70c1715715e30e739a26228e847704521c23e0cbb3048f90e0141a74604000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -29032,9 +29596,13 @@
     "producer": "eosio",
     "previous": "0000003eb9f467d355cf14331d472ebea577dd7a060b19a3f1f3f6e732d6abbe",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "28cce612f1fadb169dfc3e3b861be0e6afe1d21138d55d7fae5f68339162872d"
+    "actionMroot": "28cce612f1fadb169dfc3e3b861be0e6afe1d21138d55d7fae5f68339162872d",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KcLYuc14VtT2B6xnAoHBirkFaXZMCevaaspfrrGUQvwnahYyE4hZdrNEDG8by99jgoA6zUj5aD736JQijdYdfwG9rabUKc",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 63,
   "dposIrreversibleBlocknum": 62,
   "blockrootMerkle": {
@@ -29135,8 +29703,12 @@
               ],
               "rawData": "2935864b0000000000ea305500000000003d27cbc2f6ab781addaece35fe5aa4156244cfc3dd08e25e3f3155407afb4c4b97fedae1abebaee616fadf9bea14a1bb04e1c36fcd528ea5c823ae6cad9709b4e8bdc5d33a48eb77ab593c2f3fbb67908fa978ed5c53351c7588980ba6000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -29267,7 +29839,9 @@
     "producer": "eosio",
     "previous": "0000003f74f66d781092c1a613294facaf4b9aa765943f86bf2e4d60678c275f",
     "transactionMroot": "6ac471d66345b1b44fea8b5f7817abd6e8465e0a91665ea50af410822f4a7ea0",
-    "actionMroot": "5f35d53aec87bc6dac8d7be0898e55bede9d26793bc0e4b9842ee4b55805a047"
+    "actionMroot": "5f35d53aec87bc6dac8d7be0898e55bede9d26793bc0e4b9842ee4b55805a047",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kdh46YwY8qp3fjemRw8PXfTcW8sss1Yw9MBM66zuicN8JXr4DugzvgD3noBo1ezNQ3gadkGokRvLT5T39WCbgY9GC32szz",
   "transactions": [
@@ -29286,6 +29860,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 64,
   "dposIrreversibleBlocknum": 63,
   "blockrootMerkle": {
@@ -29388,8 +29964,12 @@
               ],
               "rawData": "2a35864b0000000000ea305500000000003eb9f467d355cf14331d472ebea577dd7a060b19a3f1f3f6e732d6abbe000000000000000000000000000000000000000000000000000000000000000028cce612f1fadb169dfc3e3b861be0e6afe1d21138d55d7fae5f68339162872d000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -29642,9 +30222,13 @@
     "producer": "eosio",
     "previous": "00000040810502004883a2fd81886700945dfe5a74d8df3a99c9747b94e1e4dc",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "8d14904c207e2ee52d0b8040ffa0a90715df46a78eb12cb0114b6ea8c0e5e142"
+    "actionMroot": "8d14904c207e2ee52d0b8040ffa0a90715df46a78eb12cb0114b6ea8c0e5e142",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kia8hkEfia4Bq69ra6QN8dNU1aKYDK6ENLhEQ4oZfSA3XqWYH13cVwz6PSTbgBivbkwb975siqHSAiPV4VrSCMVrHg3WEg",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 65,
   "dposIrreversibleBlocknum": 64,
   "blockrootMerkle": {
@@ -29740,8 +30324,12 @@
               ],
               "rawData": "2b35864b0000000000ea305500000000003f74f66d781092c1a613294facaf4b9aa765943f86bf2e4d60678c275f6ac471d66345b1b44fea8b5f7817abd6e8465e0a91665ea50af410822f4a7ea05f35d53aec87bc6dac8d7be0898e55bede9d26793bc0e4b9842ee4b55805a047000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -29872,7 +30460,9 @@
     "producer": "eosio",
     "previous": "0000004157dcfcea8fcecc48628e0d9bb2d1bbf916b7516bb3c1605ec9ebe551",
     "transactionMroot": "792e1fb1c5d1d535c54b0400c459ac8ff4fecaf17d008da645b200cb1b666fd7",
-    "actionMroot": "4bb04b3c3505357329d8c0b020cb11af5060a8f958221e471dbd48dbb088980c"
+    "actionMroot": "4bb04b3c3505357329d8c0b020cb11af5060a8f958221e471dbd48dbb088980c",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K2W5PQxAWJTzr2F537S7mnk2p4Hun1YHyeL8jzXyeEs3yNTMT59nKprtGeGYm46mAMx8UG9i3WNrc4dmjyn5iWBAvad5X5",
   "transactions": [
@@ -29891,6 +30481,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 66,
   "dposIrreversibleBlocknum": 65,
   "blockrootMerkle": {
@@ -29989,8 +30581,12 @@
               ],
               "rawData": "2c35864b0000000000ea3055000000000040810502004883a2fd81886700945dfe5a74d8df3a99c9747b94e1e4dc00000000000000000000000000000000000000000000000000000000000000008d14904c207e2ee52d0b8040ffa0a90715df46a78eb12cb0114b6ea8c0e5e142000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -30638,9 +31234,13 @@
     "producer": "eosio",
     "previous": "000000425987800c65e0ba8408102b82c3668e6e0a69ceff312cb83d383e7ad1",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "ed6a355a9d09c58c5b869e96c50e133f1d61d7510a18ad6be8629b0800837c97"
+    "actionMroot": "ed6a355a9d09c58c5b869e96c50e133f1d61d7510a18ad6be8629b0800837c97",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KA2rJPyjMMB1QvZVvx2o1WNErFqvzZBrb1JQxVneyRsaZ7ZKVwCtSvDGBfcRJrbbpxepjaSTbVGUYAQeTbCGY5EbEaBkSy",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 67,
   "dposIrreversibleBlocknum": 66,
   "blockrootMerkle": {
@@ -30738,8 +31338,12 @@
               ],
               "rawData": "2d35864b0000000000ea305500000000004157dcfcea8fcecc48628e0d9bb2d1bbf916b7516bb3c1605ec9ebe551792e1fb1c5d1d535c54b0400c459ac8ff4fecaf17d008da645b200cb1b666fd74bb04b3c3505357329d8c0b020cb11af5060a8f958221e471dbd48dbb088980c000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -30870,7 +31474,9 @@
     "producer": "eosio",
     "previous": "00000043e8656ac6dc26f230d1e586b9324d67aac27973f7ffeea5a9740fd44c",
     "transactionMroot": "aca22e77f4d9f32051021d381e386554a2f5fe33c0702f4664f20624dcc6a80d",
-    "actionMroot": "6619f994f29b00140677a8423f79d781a6f00e215b9f368e64b34af84701637b"
+    "actionMroot": "6619f994f29b00140677a8423f79d781a6f00e215b9f368e64b34af84701637b",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K25f45vpxsR143Q4NrsUWrWpCqoid6t3cwgfUzcVYeBgfYruyC7JUqW8mx8GxJ9omPvDpWS4GR9r73ko2XrmqwEGgiqQFp",
   "transactions": [
@@ -30889,6 +31495,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 68,
   "dposIrreversibleBlocknum": 67,
   "blockrootMerkle": {
@@ -30988,8 +31596,12 @@
               ],
               "rawData": "2e35864b0000000000ea30550000000000425987800c65e0ba8408102b82c3668e6e0a69ceff312cb83d383e7ad10000000000000000000000000000000000000000000000000000000000000000ed6a355a9d09c58c5b869e96c50e133f1d61d7510a18ad6be8629b0800837c97000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -31308,7 +31920,9 @@
     "producer": "eosio",
     "previous": "000000445db752a535001c0a26a071707082f934cd7cbeb07b7e01791b900c87",
     "transactionMroot": "9938407a5a4aa49e6ee4ac32887df9a7d4e1c9aef1d8e753a15843de48594aee",
-    "actionMroot": "249e841b94440577ed0ecb38ee7cceb41622d54c9c2e30297779c42390517f86"
+    "actionMroot": "249e841b94440577ed0ecb38ee7cceb41622d54c9c2e30297779c42390517f86",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KfkUP7NYttEQDx3JMDVS3s4CKDU1J8FCLmn14N1EoibNWJHX61vKcSi3bT6HpD2GR3jN8Cby5RkHMWmgUajqz5u2dRknpQ",
   "transactions": [
@@ -31327,6 +31941,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 69,
   "dposIrreversibleBlocknum": 68,
   "blockrootMerkle": {
@@ -31425,8 +32041,12 @@
               ],
               "rawData": "2f35864b0000000000ea3055000000000043e8656ac6dc26f230d1e586b9324d67aac27973f7ffeea5a9740fd44caca22e77f4d9f32051021d381e386554a2f5fe33c0702f4664f20624dcc6a80d6619f994f29b00140677a8423f79d781a6f00e215b9f368e64b34af84701637b000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -31618,6 +32238,8 @@
     "previous": "000000450ead8360a554495cd366b135310729bad215e65a7a311e3b397b0dbb",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "e37eacdc59b00a91d0447e6cb5a5ea3a635dc5bf07aca187c07f2bdc953a1391",
+    "headerExtensions": [
+    ],
     "newProducersV1": {
       "version": 1,
       "producers": [
@@ -31629,6 +32251,8 @@
     }
   },
   "producerSignature": "SIG_K1_Khv7ve1XLwr8tPXrvKtb3KBjXenpq5AkEbB816URJ943aRggGshVji6cT5NvVnpkzw8bYSax8VhYCj7sLy6UTjLgZ4HJ6A",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 70,
   "dposIrreversibleBlocknum": 69,
   "blockrootMerkle": {
@@ -31744,8 +32368,12 @@
               ],
               "rawData": "3035864b0000000000ea30550000000000445db752a535001c0a26a071707082f934cd7cbeb07b7e01791b900c879938407a5a4aa49e6ee4ac32887df9a7d4e1c9aef1d8e753a15843de48594aee249e841b94440577ed0ecb38ee7cceb41622d54c9c2e30297779c42390517f86000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -31863,9 +32491,13 @@
     "producer": "eosio",
     "previous": "00000046cc3197e48c02a209ae39b88d19e33ccbb9f22afe555ebc3ad35357a0",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
-    "actionMroot": "548febf894ffd8d741535fa29090ff678510db19ca5e459a850ef0565c4c1c40"
+    "actionMroot": "548febf894ffd8d741535fa29090ff678510db19ca5e459a850ef0565c4c1c40",
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K7AWSQANgE5KzcFJegCnvzahr1vS4Zzn49WfCNg8BmhuD86awoNKCy414L4ZzHs4YVX3x56TtDoHxFyqpX96Vn7EUdFJbE",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 71,
   "dposIrreversibleBlocknum": 70,
   "blockrootMerkle": {
@@ -31969,8 +32601,12 @@
               ],
               "rawData": "3135864b0000000000ea30550000000000450ead8360a554495cd366b135310729bad215e65a7a311e3b397b0dbb0000000000000000000000000000000000000000000000000000000000000000e37eacdc59b00a91d0447e6cb5a5ea3a635dc5bf07aca187c07f2bdc953a1391000000000101000000010000000008ea305500023cd6a339e452311cb809c71d6652f67c388579004128aee87f623d201e61170e00"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -32090,9 +32726,13 @@
     "previous": "000000476fd5e3230c01a66b2542943683c8823f2f4950885b0cb5102055525e",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "7b5a94616b31f328d0124fdae0cb8822f185efae707499594733289941cd2e0b",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KanQhGARSCexFjGhiXt1NbzutG7K7DVnVnerdonenLZmQjB4qG7z2tdi3SsMDuoAkfPoFkeDa3yi8E1PK9e9R3jsvwUMHW",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 72,
   "dposIrreversibleBlocknum": 71,
   "blockrootMerkle": {
@@ -32197,8 +32837,12 @@
               ],
               "rawData": "3235864b0000000000ea3055000000000046cc3197e48c02a209ae39b88d19e33ccbb9f22afe555ebc3ad35357a00000000000000000000000000000000000000000000000000000000000000000548febf894ffd8d741535fa29090ff678510db19ca5e459a850ef0565c4c1c40000000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -32318,9 +32962,13 @@
     "previous": "00000048c3e821313433bfda4b637b7c80078be45c0e3206e26b3085a4640981",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "9d46ae4278871a1693751451e68ac1974b563b551744fbb0e90372d01ee6cd60",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KWqotqD1Fh8PRaiguBWgR6VD7EevQmcvgSWeSsC6QgqBa9wNAKZB4bDzPCR62bFSs1L2T9XZ9GqUTkgdRZnHCB6GbevV5X",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 73,
   "dposIrreversibleBlocknum": 72,
   "blockrootMerkle": {
@@ -32423,8 +33071,12 @@
               ],
               "rawData": "3335864b0000000008ea30550000000000476fd5e3230c01a66b2542943683c8823f2f4950885b0cb5102055525e00000000000000000000000000000000000000000000000000000000000000007b5a94616b31f328d0124fdae0cb8822f185efae707499594733289941cd2e0b010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -32544,9 +33196,13 @@
     "previous": "0000004959ac90b7401dc115fd708e58aee9578df0430b747638076df5d0be00",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "1e914182a203d8523a776d14771bc6c3568759d97adb8bb3057ebf7c51fae538",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K9x5KnRBquaxnUbi32oSUuDvxGftB1t5GFqs5FPGxwaGueE7q8DeA7JsLHvaFRWSpLRNNrWm6VdHcVstCdGP6gCwkKhL4L",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 74,
   "dposIrreversibleBlocknum": 73,
   "blockrootMerkle": {
@@ -32650,8 +33306,12 @@
               ],
               "rawData": "3435864b0000000008ea3055000000000048c3e821313433bfda4b637b7c80078be45c0e3206e26b3085a464098100000000000000000000000000000000000000000000000000000000000000009d46ae4278871a1693751451e68ac1974b563b551744fbb0e90372d01ee6cd60010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -32771,7 +33431,9 @@
     "previous": "0000004ac945a64fd15ccf576baa137a6086e6ad55a8a7dfc7712a8559597a16",
     "transactionMroot": "7d147c7f559cc675436ef00ae0752191842b379d0d3c274e0dbb220f5ace23ee",
     "actionMroot": "36cfb6ba97c358eedd60cb70b4092f9cc0151da70d35c6ce4b6bbc710dff584e",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KaTp6drmTg1zFkc8ADuhhWETEdgbs26zs8nrq7SQm5kGCHWsPjCcoPWJBctx9BkPLc7fMFJTcXfqRAt3ijAVpKYphibJyV",
   "transactions": [
@@ -32790,6 +33452,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 75,
   "dposIrreversibleBlocknum": 74,
   "blockrootMerkle": {
@@ -32895,8 +33559,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"1e914182a203d8523a776d14771bc6c3568759d97adb8bb3057ebf7c51fae538\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000004959ac90b7401dc115fd708e58aee9578df0430b747638076df5d0be00\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086645}}",
               "rawData": "3535864b0000000008ea305500000000004959ac90b7401dc115fd708e58aee9578df0430b747638076df5d0be0000000000000000000000000000000000000000000000000000000000000000001e914182a203d8523a776d14771bc6c3568759d97adb8bb3057ebf7c51fae538010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -33176,9 +33844,13 @@
     "previous": "0000004b9e3ee5ae06c0d2b326011b2b54c10b191e2c9eae0d273a98271b639b",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "afd15686b0fd9c39f01b4a4734a92e94e58275aff398c25c975b91c5a50244a7",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K6bKj8D1Rd5AqxCLY7pM6vwgh2UEdQNDvZ7BK1TU1uU12zaUuQxXQSgVT5DxTPh6rPdeF316omHmwsHUMudejNBtTFeqKs",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 76,
   "dposIrreversibleBlocknum": 75,
   "blockrootMerkle": {
@@ -33284,8 +33956,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"36cfb6ba97c358eedd60cb70b4092f9cc0151da70d35c6ce4b6bbc710dff584e\",\"transaction_mroot\":\"7d147c7f559cc675436ef00ae0752191842b379d0d3c274e0dbb220f5ace23ee\",\"previous\":\"0000004ac945a64fd15ccf576baa137a6086e6ad55a8a7dfc7712a8559597a16\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086646}}",
               "rawData": "3635864b0000000008ea305500000000004ac945a64fd15ccf576baa137a6086e6ad55a8a7dfc7712a8559597a167d147c7f559cc675436ef00ae0752191842b379d0d3c274e0dbb220f5ace23ee36cfb6ba97c358eedd60cb70b4092f9cc0151da70d35c6ce4b6bbc710dff584e010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -33497,9 +34173,13 @@
     "previous": "0000004cdae44e8859e06e42e30d18edd65e9b00ff1a91fcf84ac27f8e82c942",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "502800cc1409a35cc561b9435746bbb4a450bb8ba224c455fedba19aaafc20b6",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K16TgRy1T4F2HYhb7mWy6o5nVUJ3S9u24HgQQ1H2w1eseVRDfxjEpir3khnMwQrBH3CbgeYPb2NFweN6JV77xDkCPJJfsZ",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 77,
   "dposIrreversibleBlocknum": 76,
   "blockrootMerkle": {
@@ -33604,8 +34284,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"afd15686b0fd9c39f01b4a4734a92e94e58275aff398c25c975b91c5a50244a7\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000004b9e3ee5ae06c0d2b326011b2b54c10b191e2c9eae0d273a98271b639b\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086647}}",
               "rawData": "3735864b0000000008ea305500000000004b9e3ee5ae06c0d2b326011b2b54c10b191e2c9eae0d273a98271b639b0000000000000000000000000000000000000000000000000000000000000000afd15686b0fd9c39f01b4a4734a92e94e58275aff398c25c975b91c5a50244a7010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -33769,6 +34453,8 @@
     ]
   },
   "producerSignature": "SIG_K1_K3HRGPuiKEmq4dTvr8yk9dydqENX1Gh9bLh77HJFv7vQY7LLu57K9DGGTkPoG7KKqQGhnYXWRN9n5WpJLE8J7fAoKCAUcz",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 78,
   "dposIrreversibleBlocknum": 77,
   "blockrootMerkle": {
@@ -33875,8 +34561,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"502800cc1409a35cc561b9435746bbb4a450bb8ba224c455fedba19aaafc20b6\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000004cdae44e8859e06e42e30d18edd65e9b00ff1a91fcf84ac27f8e82c942\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086648}}",
               "rawData": "3835864b0000000008ea305500000000004cdae44e8859e06e42e30d18edd65e9b00ff1a91fcf84ac27f8e82c9420000000000000000000000000000000000000000000000000000000000000000502800cc1409a35cc561b9435746bbb4a450bb8ba224c455fedba19aaafc20b6010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -34055,9 +34745,13 @@
     "previous": "0000004e4ee7c0381206c9343afee68df278e4a3d5e5a8444ae80b57921d606a",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "2ed6aa662f63e5a96c115363837ba8bc03875a7d85c90bbf635810f15171e2e7",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JuX9syfVuXHVD9xyjTVcr583H4h45c8Hd3zhPHhXCxyc4zkhfPzbaWaGFK5S4VnbQS1Nribg5dyM87nsWEiUYFaGQiD5DH",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 79,
   "dposIrreversibleBlocknum": 78,
   "blockrootMerkle": {
@@ -34164,8 +34858,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"49b86db92b0b79ef1429aae42e3ab3424921fac7b5fdd04497e3fef6f3e141b7\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000004d0a0fd2e0cb1d0027b18e49748b8d348578b1094656b143807195e890\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086649}}",
               "rawData": "3935864b0000000008ea305500000000004d0a0fd2e0cb1d0027b18e49748b8d348578b1094656b143807195e890000000000000000000000000000000000000000000000000000000000000000049b86db92b0b79ef1429aae42e3ab3424921fac7b5fdd04497e3fef6f3e141b7010000000001000021010ec7e080177b2c02b278d5088611686b49d739925a92d9bfcacd7fc6b74053bd"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -34321,7 +35019,9 @@
     "previous": "0000004f5bc1490b571e3f7285b79fbfb9140c208c59a673211f993fb76e6777",
     "transactionMroot": "79da214b67c1ad8d9090bbb8e41c9a41dfc0900a4209d1f22fae9f6b2e842f85",
     "actionMroot": "478dc2966ccea3783ebb1373cdd568610a663da828fdd7a64921500b20d99a33",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KVMEJd7gr3CSNBRbPnBwEube53vfgGjYDdT3HUcwww8GZnjzBcsb6rg3fK2n9Mjg7nrAwfkK8hWeMWmurzWbNLhuh8KuPM",
   "transactions": [
@@ -34340,6 +35040,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 80,
   "dposIrreversibleBlocknum": 79,
   "blockrootMerkle": {
@@ -34448,8 +35150,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"2ed6aa662f63e5a96c115363837ba8bc03875a7d85c90bbf635810f15171e2e7\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000004e4ee7c0381206c9343afee68df278e4a3d5e5a8444ae80b57921d606a\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086650}}",
               "rawData": "3a35864b0000000008ea305500000000004e4ee7c0381206c9343afee68df278e4a3d5e5a8444ae80b57921d606a00000000000000000000000000000000000000000000000000000000000000002ed6aa662f63e5a96c115363837ba8bc03875a7d85c90bbf635810f15171e2e7010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -34765,9 +35471,13 @@
     "previous": "00000050dfcee5231f603b709bf4ebf693e584cdbef093c6fa531d44348d0978",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "6eba41ee452ec407c29105f178f8ef86b6e3a7185c44b97e60c1280704585888",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K8gkBQGWjjjcT663Bqg4LCTzoAerwrdToX2mKRpznQVcZRNtqiXMxu9Cf582SdSsAst717HC3erhNyhAUSBpnFroBWU81Z",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 81,
   "dposIrreversibleBlocknum": 80,
   "blockrootMerkle": {
@@ -34872,8 +35582,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"478dc2966ccea3783ebb1373cdd568610a663da828fdd7a64921500b20d99a33\",\"transaction_mroot\":\"79da214b67c1ad8d9090bbb8e41c9a41dfc0900a4209d1f22fae9f6b2e842f85\",\"previous\":\"0000004f5bc1490b571e3f7285b79fbfb9140c208c59a673211f993fb76e6777\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086651}}",
               "rawData": "3b35864b0000000008ea305500000000004f5bc1490b571e3f7285b79fbfb9140c208c59a673211f993fb76e677779da214b67c1ad8d9090bbb8e41c9a41dfc0900a4209d1f22fae9f6b2e842f85478dc2966ccea3783ebb1373cdd568610a663da828fdd7a64921500b20d99a33010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -35029,9 +35743,13 @@
     "previous": "0000005135c87748154f0fff6b0bdd0cefb764aaea39372fe13691266edcf537",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "201b5eae08fd37ea7a69c8e6ccbc553f4a3792c91a89b32ba0433261f75bfcbb",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K2AuBsiv34BAdjQn5CPPwCy1tD2bS5nyUPU9gnEhQBRrhfLWWhWHe2oXQzVTLK2svFW46MChheU7SWMfQMGkDGiYb3DEks",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 82,
   "dposIrreversibleBlocknum": 81,
   "blockrootMerkle": {
@@ -35137,8 +35855,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"6eba41ee452ec407c29105f178f8ef86b6e3a7185c44b97e60c1280704585888\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"00000050dfcee5231f603b709bf4ebf693e584cdbef093c6fa531d44348d0978\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086652}}",
               "rawData": "3c35864b0000000008ea3055000000000050dfcee5231f603b709bf4ebf693e584cdbef093c6fa531d44348d097800000000000000000000000000000000000000000000000000000000000000006eba41ee452ec407c29105f178f8ef86b6e3a7185c44b97e60c1280704585888010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -35294,9 +36016,13 @@
     "previous": "0000005233c695382a4e542289cef92b8368c6d77db6007c65f490898bda2884",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "2c7ce49bdb33fe33a8f0ff21c684155ee8ac90fb9c0ac84483b3b675378dce35",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K9mZJAPwCY5PbfMWPuSEuyrh4Jbph1QfHRASK2w5iK4WWhU6o5kgnXzXxjtB2Caxm55e2kvFdLjM4vss5rJokBr3ZDr3T1",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 83,
   "dposIrreversibleBlocknum": 82,
   "blockrootMerkle": {
@@ -35402,8 +36128,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"201b5eae08fd37ea7a69c8e6ccbc553f4a3792c91a89b32ba0433261f75bfcbb\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000005135c87748154f0fff6b0bdd0cefb764aaea39372fe13691266edcf537\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086653}}",
               "rawData": "3d35864b0000000008ea305500000000005135c87748154f0fff6b0bdd0cefb764aaea39372fe13691266edcf5370000000000000000000000000000000000000000000000000000000000000000201b5eae08fd37ea7a69c8e6ccbc553f4a3792c91a89b32ba0433261f75bfcbb010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -35559,9 +36289,13 @@
     "previous": "000000530112b3860b52ee432ce14241f2898fcdbaaa3df788109032e3507829",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "52aa673119f615da834eca075fa19be14511e9f2aa49c721ef5b3101a531880d",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K8rTHqKeQqc9jEaxZLLS5r2SBbLqwS4EwUByme4UhqrNdxs9hBM8bW3W6z79E3N3o96JQrTxfrH3X5W13E1NojXRbyjxv9",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 84,
   "dposIrreversibleBlocknum": 83,
   "blockrootMerkle": {
@@ -35668,8 +36402,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"2c7ce49bdb33fe33a8f0ff21c684155ee8ac90fb9c0ac84483b3b675378dce35\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000005233c695382a4e542289cef92b8368c6d77db6007c65f490898bda2884\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086654}}",
               "rawData": "3e35864b0000000008ea305500000000005233c695382a4e542289cef92b8368c6d77db6007c65f490898bda288400000000000000000000000000000000000000000000000000000000000000002c7ce49bdb33fe33a8f0ff21c684155ee8ac90fb9c0ac84483b3b675378dce35010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -35825,7 +36563,9 @@
     "previous": "000000540e8f7a57c34179198e352b0f69eeadd72457119a5280df2aa7879bd6",
     "transactionMroot": "588a9498f6f2ab5534b3528221fbd3b802851c7bf1fc00dfee28422198630e49",
     "actionMroot": "c9982a39b344f562bb52a205ecc5a1d21a8ee8c08e0099c8bc1effe28347675e",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KWwRnHdNh15QfW9pfdzQHWrK5WB4PsX4Khhm5c7X8WMF78kE5sysT5S76FtBngM8L1qv9618BRKX3VFLcSdBgcY1jXaVhF",
   "transactions": [
@@ -35858,6 +36598,8 @@
     }
   ],
   "transactionCount": 2,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 85,
   "dposIrreversibleBlocknum": 84,
   "blockrootMerkle": {
@@ -35964,8 +36706,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"52aa673119f615da834eca075fa19be14511e9f2aa49c721ef5b3101a531880d\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"000000530112b3860b52ee432ce14241f2898fcdbaaa3df788109032e3507829\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086655}}",
               "rawData": "3f35864b0000000008ea30550000000000530112b3860b52ee432ce14241f2898fcdbaaa3df788109032e3507829000000000000000000000000000000000000000000000000000000000000000052aa673119f615da834eca075fa19be14511e9f2aa49c721ef5b3101a531880d010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -36423,6 +37169,8 @@
     }
   ],
   "transactionCount": 2,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 86,
   "dposIrreversibleBlocknum": 85,
   "blockrootMerkle": {
@@ -36532,8 +37280,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"c9982a39b344f562bb52a205ecc5a1d21a8ee8c08e0099c8bc1effe28347675e\",\"transaction_mroot\":\"588a9498f6f2ab5534b3528221fbd3b802851c7bf1fc00dfee28422198630e49\",\"previous\":\"000000540e8f7a57c34179198e352b0f69eeadd72457119a5280df2aa7879bd6\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086656}}",
               "rawData": "4035864b0000000008ea30550000000000540e8f7a57c34179198e352b0f69eeadd72457119a5280df2aa7879bd6588a9498f6f2ab5534b3528221fbd3b802851c7bf1fc00dfee28422198630e49c9982a39b344f562bb52a205ecc5a1d21a8ee8c08e0099c8bc1effe28347675e010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -37023,6 +37775,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 87,
   "dposIrreversibleBlocknum": 86,
   "blockrootMerkle": {
@@ -37134,8 +37888,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"bc1f993118e4e8b7e671450c1c0339811a4c8afa04641a3547bf7a222dfebca4\",\"transaction_mroot\":\"f859692dbe46668e59aa206dacf202986a91584b633f2344980eb1e1e0ee8ae7\",\"previous\":\"000000552bdb637ccece569821ccbb14d94d96bc9a64848f47a81768e8843bbc\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086657}}",
               "rawData": "4135864b0000000008ea30550000000000552bdb637ccece569821ccbb14d94d96bc9a64848f47a81768e8843bbcf859692dbe46668e59aa206dacf202986a91584b633f2344980eb1e1e0ee8ae7bc1f993118e4e8b7e671450c1c0339811a4c8afa04641a3547bf7a222dfebca4010000000001000041021a99a59d87e06e09ec5b028a9cbb7749b4a5ad8819004365d02dc4379a8b72412652f5f96006294109b3dd0bbde63693f55324af452b799ee137a81a905eed25"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -37519,6 +38277,8 @@
     }
   ],
   "transactionCount": 2,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 88,
   "dposIrreversibleBlocknum": 87,
   "blockrootMerkle": {
@@ -37630,8 +38390,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"b49df9fc33dd0e9dd151b5b4f3a1c940c980bdf35d3b66fbb2d4f01075c99a50\",\"transaction_mroot\":\"69f9f1b5782c4439d00cf68e4bf13690704832f7d23414d7fdbcf0de66a7d478\",\"previous\":\"00000056cdde2c9f0dc1b6360d08ac54f128f6382103137afb177833fa3c8dad\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086658}}",
               "rawData": "4235864b0000000008ea3055000000000056cdde2c9f0dc1b6360d08ac54f128f6382103137afb177833fa3c8dad69f9f1b5782c4439d00cf68e4bf13690704832f7d23414d7fdbcf0de66a7d478b49df9fc33dd0e9dd151b5b4f3a1c940c980bdf35d3b66fbb2d4f01075c99a5001000000000100004102299dcb6af692324b899b39f16d5a530a33062804e41f09dc97e9f156b4476707ef43112c6543b88db2283a2e077278c315ae2c84719a8b25f25cc88565fbea99"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -38114,6 +38878,8 @@
     }
   ],
   "transactionCount": 2,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 89,
   "dposIrreversibleBlocknum": 88,
   "blockrootMerkle": {
@@ -38225,8 +38991,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"1cfb59bbb5114ef6791f7d39cbc24f94e3b6154159fae8d81f8847c28c9a6daf\",\"transaction_mroot\":\"e12cc716c0d1be2810ab0e315f587c693d16080bd93243efb06212d66b8d5dc8\",\"previous\":\"00000057485fb039cccfdb77e46377f6d2af6ca9bbccefac81e017af6890a948\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086659}}",
               "rawData": "4335864b0000000008ea3055000000000057485fb039cccfdb77e46377f6d2af6ca9bbccefac81e017af6890a948e12cc716c0d1be2810ab0e315f587c693d16080bd93243efb06212d66b8d5dc81cfb59bbb5114ef6791f7d39cbc24f94e3b6154159fae8d81f8847c28c9a6daf010000000001000021014a90c00d55454dc5b059055ca213579c6ea856967712a56017487886a4d4cc0f"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -38730,6 +39500,8 @@
     }
   ],
   "transactionCount": 2,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 90,
   "dposIrreversibleBlocknum": 89,
   "blockrootMerkle": {
@@ -38844,8 +39616,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"a213630bc2d44b4dbfb91d4fb13bcf0da0a9740cce4adc16c3a0dea5142d5c54\",\"transaction_mroot\":\"dc2c2bf7ff1a392b6b958b09580e965dc390b0bfb55e8d0257241986c0a50840\",\"previous\":\"000000586fdcd6cbe3e1ed4257f27386df9fd1da1e4409c81a25da72564455de\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086660}}",
               "rawData": "4435864b0000000008ea30550000000000586fdcd6cbe3e1ed4257f27386df9fd1da1e4409c81a25da72564455dedc2c2bf7ff1a392b6b958b09580e965dc390b0bfb55e8d0257241986c0a50840a213630bc2d44b4dbfb91d4fb13bcf0da0a9740cce4adc16c3a0dea5142d5c54010000000001000041024e7bf348da00a945489b2a681749eb56f5de00b900014e137ddae39f48f69d674fca8bd82bbd181e714e283f83e1b45d95ca5af40fb89ad3977b653c448f78c2"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -39335,6 +40111,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 91,
   "dposIrreversibleBlocknum": 90,
   "blockrootMerkle": {
@@ -39451,8 +40229,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"fa463c8610bf72f89eaa3c6374ca487ccb8adcdff38eaaa72376fe6aacb6dfb2\",\"transaction_mroot\":\"97a9b176ab64282c658be389d6b0e2b2a48b06a8c78d7e3759b7eda7613515a5\",\"previous\":\"000000596979e4135398c9e891d724e54adffbb3e6325f237a075fd0449faf98\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086661}}",
               "rawData": "4535864b0000000008ea30550000000000596979e4135398c9e891d724e54adffbb3e6325f237a075fd0449faf9897a9b176ab64282c658be389d6b0e2b2a48b06a8c78d7e3759b7eda7613515a5fa463c8610bf72f89eaa3c6374ca487ccb8adcdff38eaaa72376fe6aacb6dfb20100000000010000410268dcaa34c0517d19666e6b33add67351d8c5f69e999ca1e37931bc410a2974288ba52fe7a3956c5cd3a656a3174b931d3bb2abb45578befc59f283ecd816a405"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -39794,6 +40576,8 @@
     ]
   },
   "producerSignature": "SIG_K1_K7sXNwciUVV92Vpn3CvmHQV5FmWZTgQeZ5Y2qSF99LGFdv1bg3BHCUhakWUDVfqrDdemh7iaTQFEvDkR3TXF9PrqbJkXFn",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 92,
   "dposIrreversibleBlocknum": 91,
   "blockrootMerkle": {
@@ -39911,8 +40695,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"2201e7069300661718114195e504f2a3bb7bd5f7c372d1ae510947dea329119e\",\"transaction_mroot\":\"b38dded23d7156c12598a9145f4cf0427676bdf244354dee3384d9d1199b459a\",\"previous\":\"0000005ad9ff6c25800be2d1ff22a027bb7887b2f77bce05362281359f031ee5\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086662}}",
               "rawData": "4635864b0000000008ea305500000000005ad9ff6c25800be2d1ff22a027bb7887b2f77bce05362281359f031ee5b38dded23d7156c12598a9145f4cf0427676bdf244354dee3384d9d1199b459a2201e7069300661718114195e504f2a3bb7bd5f7c372d1ae510947dea329119e01000000000100004102ad9e3d8f650687709fd68f4b90b41f7d825a365b02c23a636cef88ac2ac00c43e0fb64b1085cc5538970158d05a009c24e276fb94e1a0bf6a528b48fbc4ff526"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -40092,9 +40880,13 @@
     "previous": "0000005c9cbe6af0a84c13b1603800c1499547dfb9360f1b6b4b61607e681505",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "e8bbc97c6ab0061186eef24a7f3b869f948e4d4415c40807d0e8ca33ce378efd",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JxTErcQ9gBFxKxYNx3T36adXL8ePpqeTnDL6RPDhd5PMXWwjSsseeTqVRatjrbPthmHKMrc1F3sFjheGKyfWR2Ko8xSWEa",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 93,
   "dposIrreversibleBlocknum": 92,
   "blockrootMerkle": {
@@ -40211,8 +41003,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"06debca2a376f2c4538842d706053e0755930e98f7ba9a8a615df702c0e5df17\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000005b2b03dd95328bb37ca1dc3d5f0b082761f76227a35e87703243e2a3a7\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086663}}",
               "rawData": "4735864b0000000008ea305500000000005b2b03dd95328bb37ca1dc3d5f0b082761f76227a35e87703243e2a3a7000000000000000000000000000000000000000000000000000000000000000006debca2a376f2c4538842d706053e0755930e98f7ba9a8a615df702c0e5df1701000000000100002101f0af56d2c5a48d60a4a5b5c903edfb7db3a736a94ed589d0b797df33ff9d3e1d"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -40368,9 +41164,13 @@
     "previous": "0000005d5e7a406177c8cd655d1bfd042c5d1af89ceabb172a6ac74dd95926b2",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "a478852d3755cd9eca8d2a0ce1ccf1060210a3dd1737f9fc94ad93b1753278ac",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JzfPHQKQEuW92c4UyM4SUpswJwkM55GCkYejjkf2FhkBRm3HHuxZHEiyw94ybheqDY2uFrUXoiLEMZCunKLn2nhq4W4C3H",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 94,
   "dposIrreversibleBlocknum": 93,
   "blockrootMerkle": {
@@ -40488,8 +41288,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"e8bbc97c6ab0061186eef24a7f3b869f948e4d4415c40807d0e8ca33ce378efd\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000005c9cbe6af0a84c13b1603800c1499547dfb9360f1b6b4b61607e681505\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086664}}",
               "rawData": "4835864b0000000008ea305500000000005c9cbe6af0a84c13b1603800c1499547dfb9360f1b6b4b61607e6815050000000000000000000000000000000000000000000000000000000000000000e8bbc97c6ab0061186eef24a7f3b869f948e4d4415c40807d0e8ca33ce378efd010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -40645,9 +41449,13 @@
     "previous": "0000005eeea1494e3328a83ca11e075c9d81fc1026462782bc28dde8ffb295d5",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "7806bc1513609189b0f056cd93a500ded27dd0d4d1e857650a5a0f1bb685445c",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KV7Dp3XsK6NbpgzCJhYdBprfM2vAja99G4viCx33zM6b5utSR3sBQMefMZmmsPEULkkoNvPXZpyoJDbzDkhrEm6V1NUmMd",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 95,
   "dposIrreversibleBlocknum": 94,
   "blockrootMerkle": {
@@ -40765,8 +41573,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"a478852d3755cd9eca8d2a0ce1ccf1060210a3dd1737f9fc94ad93b1753278ac\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000005d5e7a406177c8cd655d1bfd042c5d1af89ceabb172a6ac74dd95926b2\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086665}}",
               "rawData": "4935864b0000000008ea305500000000005d5e7a406177c8cd655d1bfd042c5d1af89ceabb172a6ac74dd95926b20000000000000000000000000000000000000000000000000000000000000000a478852d3755cd9eca8d2a0ce1ccf1060210a3dd1737f9fc94ad93b1753278ac010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -40922,9 +41734,13 @@
     "previous": "0000005f5af43fd436c106309cec01d394d6b1ec66dfb194def49ef81fa0901c",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "3dd7b7bc77c517c4d50103625d90fbe0a7bf1a6565c1e66f81e7387d1a11be9a",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KYnLa6WWB6Z5ePTPUn5qsnMKzMVHWBKww4omQKQpNbtbFK5q3Mf4y9AFxQUYykCicwEi7nQN1MeqmX8qGUE4NdADdJrmTH",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 96,
   "dposIrreversibleBlocknum": 95,
   "blockrootMerkle": {
@@ -41043,8 +41859,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"7806bc1513609189b0f056cd93a500ded27dd0d4d1e857650a5a0f1bb685445c\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000005eeea1494e3328a83ca11e075c9d81fc1026462782bc28dde8ffb295d5\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086666}}",
               "rawData": "4a35864b0000000008ea305500000000005eeea1494e3328a83ca11e075c9d81fc1026462782bc28dde8ffb295d500000000000000000000000000000000000000000000000000000000000000007806bc1513609189b0f056cd93a500ded27dd0d4d1e857650a5a0f1bb685445c010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -41200,9 +42020,13 @@
     "previous": "00000060416031257e0e12ef1c81d0bdf5db4ee57ebdce213cbb96c631280855",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "6924d5e3fc2937995e2fa4a2dc04101d885f4d200882369c501101b143a38e50",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K7b4S4z9FzPZV67ZxiLa7aFy5qXi8PTenJHxcSXfHmDASRcp9wEeShAGmFzrTHA3cABSR6WBwg2M9jzP4csi6q3yv9CC9X",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 97,
   "dposIrreversibleBlocknum": 96,
   "blockrootMerkle": {
@@ -41317,8 +42141,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"3dd7b7bc77c517c4d50103625d90fbe0a7bf1a6565c1e66f81e7387d1a11be9a\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000005f5af43fd436c106309cec01d394d6b1ec66dfb194def49ef81fa0901c\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086667}}",
               "rawData": "4b35864b0000000008ea305500000000005f5af43fd436c106309cec01d394d6b1ec66dfb194def49ef81fa0901c00000000000000000000000000000000000000000000000000000000000000003dd7b7bc77c517c4d50103625d90fbe0a7bf1a6565c1e66f81e7387d1a11be9a010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -41474,7 +42302,9 @@
     "previous": "000000612ae2caab31faf1df4b92416ab97c3c87558b447491a402d3dca18ec2",
     "transactionMroot": "ec7616bfa4e231aaf459e6e8e6beb325f0f6bd76048d0e21af71d6dc0b1ece3e",
     "actionMroot": "4e5a420cfdf54cbe2cffdd1272a3c312974d9263398026fcddb55f9f5f80046a",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KW8j1phcYxjBgtjcHcFyuDjLHQMNn6CWzZFds4niG8piq45iKNUe73tDk8crZzCP5D1GYiGmAy5SfA7CahzXwMxsJ4Po8Q",
   "transactions": [
@@ -41493,6 +42323,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 98,
   "dposIrreversibleBlocknum": 97,
   "blockrootMerkle": {
@@ -41609,8 +42441,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"6924d5e3fc2937995e2fa4a2dc04101d885f4d200882369c501101b143a38e50\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"00000060416031257e0e12ef1c81d0bdf5db4ee57ebdce213cbb96c631280855\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086668}}",
               "rawData": "4c35864b0000000008ea3055000000000060416031257e0e12ef1c81d0bdf5db4ee57ebdce213cbb96c63128085500000000000000000000000000000000000000000000000000000000000000006924d5e3fc2937995e2fa4a2dc04101d885f4d200882369c501101b143a38e50010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -42713,7 +43549,9 @@
     "previous": "000000620ab88c947dfed48117d4374ae8a9eb49f521ed7b743f2c5d3b107d40",
     "transactionMroot": "c8a158398b56edc5b86ae9bffb86a147fd1bcbfaf0aba98f262910b4f5df7da4",
     "actionMroot": "6ad1fc74977a0d4946598aff43b16d92bb72808f8ac81eb1d3eab0a58e2bbe6e",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K9bKezVMTaJDDH8KjouPsHxiPaXSMoJU8BmMDQXSZtvQCNtuu6TCHLqvg1MdDaSGWE41tPKhkmDRSJfkUZEBDzNPwUCtYk",
   "transactions": [
@@ -42732,6 +43570,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 99,
   "dposIrreversibleBlocknum": 98,
   "blockrootMerkle": {
@@ -42848,8 +43688,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"4e5a420cfdf54cbe2cffdd1272a3c312974d9263398026fcddb55f9f5f80046a\",\"transaction_mroot\":\"ec7616bfa4e231aaf459e6e8e6beb325f0f6bd76048d0e21af71d6dc0b1ece3e\",\"previous\":\"000000612ae2caab31faf1df4b92416ab97c3c87558b447491a402d3dca18ec2\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086669}}",
               "rawData": "4d35864b0000000008ea30550000000000612ae2caab31faf1df4b92416ab97c3c87558b447491a402d3dca18ec2ec7616bfa4e231aaf459e6e8e6beb325f0f6bd76048d0e21af71d6dc0b1ece3e4e5a420cfdf54cbe2cffdd1272a3c312974d9263398026fcddb55f9f5f80046a010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -43217,9 +44061,13 @@
     "previous": "000000632f9a7da844787d7334c5ed3779db8ccee21d038fe1a30980e7b9dab7",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "8076118c4daf6a11ae8bba00d4845a235f221df478555fac8faf38540c78fa7e",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KkpUGJEAZsseW7CjnfsZ4neRvTd1zszp7C41ZTyFjaYGGb4NU8e6m1fjTM1AfZMTNL48dwxURNZyuJbJ12Ub7wR7tpdEdb",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 100,
   "dposIrreversibleBlocknum": 99,
   "blockrootMerkle": {
@@ -43336,8 +44184,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"6ad1fc74977a0d4946598aff43b16d92bb72808f8ac81eb1d3eab0a58e2bbe6e\",\"transaction_mroot\":\"c8a158398b56edc5b86ae9bffb86a147fd1bcbfaf0aba98f262910b4f5df7da4\",\"previous\":\"000000620ab88c947dfed48117d4374ae8a9eb49f521ed7b743f2c5d3b107d40\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086670}}",
               "rawData": "4e35864b0000000008ea30550000000000620ab88c947dfed48117d4374ae8a9eb49f521ed7b743f2c5d3b107d40c8a158398b56edc5b86ae9bffb86a147fd1bcbfaf0aba98f262910b4f5df7da46ad1fc74977a0d4946598aff43b16d92bb72808f8ac81eb1d3eab0a58e2bbe6e010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -43493,9 +44345,13 @@
     "previous": "00000064640dd8db156edd1d3eae25a5cc1f7419d83183cc9fbc6a614fa2b0a9",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "ba11efdd4eb0752095e40c44d07e7bdf3186b2a28534a8a8536e1411244d4cba",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K6hwfcf8WzwnZmdTzzpjPHi8HvxebYTmaEbpPFMymYR3eGBFgsdof3VX64gpMwKgMYykdV8GKqwoBHKqByq9Z2ZSwAKPrZ",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 101,
   "dposIrreversibleBlocknum": 100,
   "blockrootMerkle": {
@@ -43611,8 +44467,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"8076118c4daf6a11ae8bba00d4845a235f221df478555fac8faf38540c78fa7e\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"000000632f9a7da844787d7334c5ed3779db8ccee21d038fe1a30980e7b9dab7\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086671}}",
               "rawData": "4f35864b0000000008ea30550000000000632f9a7da844787d7334c5ed3779db8ccee21d038fe1a30980e7b9dab700000000000000000000000000000000000000000000000000000000000000008076118c4daf6a11ae8bba00d4845a235f221df478555fac8faf38540c78fa7e010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -43768,9 +44628,13 @@
     "previous": "00000065f1f5416478f98dba55903da1057150f17841aa4ca3d12cb50cc0f718",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "ed586d2b78af98ff6cdfed29d6230339b29e551484be198993aa89a30c55621d",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kfd4S28AnwTFYyZ3aWf9jVProjah1QtWCVZMC1vcM6583ZUWn3bjgahpPafayGAsptt9s21HyWQvdprsTT7XRonCd3F1Ek",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 102,
   "dposIrreversibleBlocknum": 101,
   "blockrootMerkle": {
@@ -43887,8 +44751,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"ba11efdd4eb0752095e40c44d07e7bdf3186b2a28534a8a8536e1411244d4cba\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"00000064640dd8db156edd1d3eae25a5cc1f7419d83183cc9fbc6a614fa2b0a9\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086672}}",
               "rawData": "5035864b0000000008ea3055000000000064640dd8db156edd1d3eae25a5cc1f7419d83183cc9fbc6a614fa2b0a90000000000000000000000000000000000000000000000000000000000000000ba11efdd4eb0752095e40c44d07e7bdf3186b2a28534a8a8536e1411244d4cba010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -44044,9 +44912,13 @@
     "previous": "00000066e106ad0abd0e3110358be5e20e65dd251a47e2bc98307078f3d01b69",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "c2e643b79948bf9a0d81608eb44f360da21e3d34d06dcdfcf36cc400f762763c",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kja9BGx6y4BRbEVLR9GQgBfJPaeBxnGj9vxvkBDUSHUmEnWwwJqm36y4NVy3UzncPDpuSzrVYsuzwU3FGcL1e1GvQGQs2T",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 103,
   "dposIrreversibleBlocknum": 102,
   "blockrootMerkle": {
@@ -44163,8 +45035,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"ed586d2b78af98ff6cdfed29d6230339b29e551484be198993aa89a30c55621d\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"00000065f1f5416478f98dba55903da1057150f17841aa4ca3d12cb50cc0f718\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086673}}",
               "rawData": "5135864b0000000008ea3055000000000065f1f5416478f98dba55903da1057150f17841aa4ca3d12cb50cc0f7180000000000000000000000000000000000000000000000000000000000000000ed586d2b78af98ff6cdfed29d6230339b29e551484be198993aa89a30c55621d010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -44320,9 +45196,13 @@
     "previous": "00000067f408cb0a2e4068f9046d63ba463f14c0918564de6aadceb813eae116",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "a597044af7b142d4336f0ae6fc73fbe8a4a93f5280b07ff14d013f272d881d43",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K9rPpKTDRhmGSbZWdDcaMEvpjqbpQ3yGruWEXx6Z9sR5WrG7Jr15HtdgRQ4zUFCBm2eEhBEXbwYcSanYsrGwHkpKhTsWeQ",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 104,
   "dposIrreversibleBlocknum": 103,
   "blockrootMerkle": {
@@ -44440,8 +45320,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"c2e643b79948bf9a0d81608eb44f360da21e3d34d06dcdfcf36cc400f762763c\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"00000066e106ad0abd0e3110358be5e20e65dd251a47e2bc98307078f3d01b69\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086674}}",
               "rawData": "5235864b0000000008ea3055000000000066e106ad0abd0e3110358be5e20e65dd251a47e2bc98307078f3d01b690000000000000000000000000000000000000000000000000000000000000000c2e643b79948bf9a0d81608eb44f360da21e3d34d06dcdfcf36cc400f762763c010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -44597,9 +45481,13 @@
     "previous": "00000068045f6451e9094051c3f690d7476f8653cfb12a3fa1a8ea09e5573439",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "a448da37023d95eec1fdf1af667e1a4d2eeeecf71dd5934c52204e9b7ce6c914",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KXaXnMyZC7tygxK4fvNsMT4GnB78f1krDdZ2uTXGCPov12AYScsccjGtiYzg1Wq27mDEr17MFZsbxLfmvK9dSoAikEpt8k",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 105,
   "dposIrreversibleBlocknum": 104,
   "blockrootMerkle": {
@@ -44715,8 +45603,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"a597044af7b142d4336f0ae6fc73fbe8a4a93f5280b07ff14d013f272d881d43\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"00000067f408cb0a2e4068f9046d63ba463f14c0918564de6aadceb813eae116\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086675}}",
               "rawData": "5335864b0000000008ea3055000000000067f408cb0a2e4068f9046d63ba463f14c0918564de6aadceb813eae1160000000000000000000000000000000000000000000000000000000000000000a597044af7b142d4336f0ae6fc73fbe8a4a93f5280b07ff14d013f272d881d43010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -44872,9 +45764,13 @@
     "previous": "000000696826620447ff534eeb2521e984824f37a6f89e8e0a7a6b5df367eeff",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "619e05f6a0f8cc0e543653e1ba63cb3fe3f745ebe8b764a8f8804ec99ea98564",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K62CQNWLhWaba3Q1dRyMmnmNuA3WuXuxV2pWrhB2dx35XLRHgUSxSMGQTmMVLCw6B2G52CtYor3MCbrU3HWErELiYsCdPa",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 106,
   "dposIrreversibleBlocknum": 105,
   "blockrootMerkle": {
@@ -44991,8 +45887,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"a448da37023d95eec1fdf1af667e1a4d2eeeecf71dd5934c52204e9b7ce6c914\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"00000068045f6451e9094051c3f690d7476f8653cfb12a3fa1a8ea09e5573439\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086676}}",
               "rawData": "5435864b0000000008ea3055000000000068045f6451e9094051c3f690d7476f8653cfb12a3fa1a8ea09e55734390000000000000000000000000000000000000000000000000000000000000000a448da37023d95eec1fdf1af667e1a4d2eeeecf71dd5934c52204e9b7ce6c914010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -45148,9 +46048,13 @@
     "previous": "0000006a98ee0b7d7d7c3c376a3e49428609d6261521d00799aba58a84abcc7c",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "cbab6dd513f454c3193ba789310765baa96fc9140822fa23040576f5b2e93310",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KaWv6KugnrjPG8zviMu4yZfZm5NoqNsGV673ZJfkqyjhJ9mYycDvn79bajKkXZMXYMczfrB3C8e7vEj926SerhB41wtwCE",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 107,
   "dposIrreversibleBlocknum": 106,
   "blockrootMerkle": {
@@ -45267,8 +46171,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"619e05f6a0f8cc0e543653e1ba63cb3fe3f745ebe8b764a8f8804ec99ea98564\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"000000696826620447ff534eeb2521e984824f37a6f89e8e0a7a6b5df367eeff\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086677}}",
               "rawData": "5535864b0000000008ea30550000000000696826620447ff534eeb2521e984824f37a6f89e8e0a7a6b5df367eeff0000000000000000000000000000000000000000000000000000000000000000619e05f6a0f8cc0e543653e1ba63cb3fe3f745ebe8b764a8f8804ec99ea98564010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -45424,9 +46332,13 @@
     "previous": "0000006bc74dd5fb57847d589cddc576314824540041c4d2dc7a1226b4bf5905",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "f6c721f70f98b7ac930dbe1dde6d101d9ad0c293a68715476a65da5d8f32bf73",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KWs4PXnJzm9NNGPEpF133JYmtzKRdUrYba9G6VaE13VRcmG5LKXw8fLrAJsK9rmYkBSo16kcAzmMKcck6M7kuC7QW6arxa",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 108,
   "dposIrreversibleBlocknum": 107,
   "blockrootMerkle": {
@@ -45544,8 +46456,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"cbab6dd513f454c3193ba789310765baa96fc9140822fa23040576f5b2e93310\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000006a98ee0b7d7d7c3c376a3e49428609d6261521d00799aba58a84abcc7c\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086678}}",
               "rawData": "5635864b0000000008ea305500000000006a98ee0b7d7d7c3c376a3e49428609d6261521d00799aba58a84abcc7c0000000000000000000000000000000000000000000000000000000000000000cbab6dd513f454c3193ba789310765baa96fc9140822fa23040576f5b2e93310010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -45701,9 +46617,13 @@
     "previous": "0000006cb5b720d2f7014cc4d21ab910b7ca2ac3aa0219d8f6bde45992fb0c03",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "aae323fb729d74c88b9bbeb6af937b8fc8f58c55668d3a6f93cad6253a3c1a5b",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KXW9FH1MSkbLyCBv85eQX2P4C1rBVrFrLNKgW2Ra2hjFAF4i3w46FiEDLcHnht74RWptAwcGsuUBjj7gUbXoHDwVxmN2CM",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 109,
   "dposIrreversibleBlocknum": 108,
   "blockrootMerkle": {
@@ -45820,8 +46740,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"f6c721f70f98b7ac930dbe1dde6d101d9ad0c293a68715476a65da5d8f32bf73\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000006bc74dd5fb57847d589cddc576314824540041c4d2dc7a1226b4bf5905\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086679}}",
               "rawData": "5735864b0000000008ea305500000000006bc74dd5fb57847d589cddc576314824540041c4d2dc7a1226b4bf59050000000000000000000000000000000000000000000000000000000000000000f6c721f70f98b7ac930dbe1dde6d101d9ad0c293a68715476a65da5d8f32bf73010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -45977,9 +46901,13 @@
     "previous": "0000006db6453eefd1921e0e6ebbac05a4d398842d03b185083840fdb64efbdd",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "5df275b0af5caaa3fb914308e02b6f5b644bb98bb086c3d67a096135e88fefd0",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KBSDfukP2bMN7zUtBWEuNkoxtiL95Ky5aZGRCA35b4hTyZxuRqpSXszGHbnVqT7iuGkHyCcYodXY2uF92j79RQ2NhPfugu",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 110,
   "dposIrreversibleBlocknum": 109,
   "blockrootMerkle": {
@@ -46097,8 +47025,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"aae323fb729d74c88b9bbeb6af937b8fc8f58c55668d3a6f93cad6253a3c1a5b\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000006cb5b720d2f7014cc4d21ab910b7ca2ac3aa0219d8f6bde45992fb0c03\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086680}}",
               "rawData": "5835864b0000000008ea305500000000006cb5b720d2f7014cc4d21ab910b7ca2ac3aa0219d8f6bde45992fb0c030000000000000000000000000000000000000000000000000000000000000000aae323fb729d74c88b9bbeb6af937b8fc8f58c55668d3a6f93cad6253a3c1a5b010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -46254,9 +47186,13 @@
     "previous": "0000006eda78f69236b3dcb5e86f45f047a3e8c33c58e78a59960e469f903147",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "58ee88d277ff3f24711e76c1a8f23aa8b7c0bc3b9c8dd4054dd64550ab9f70d4",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KZv17usgtGzxks1Kr7yfBh5y8pV5fAUKesCCQYQaYhV6p3mDxEjTCJwDXJkNwN1v15cj3Ha4dGDxKNUyoSMVtqjbfQQCN2",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 111,
   "dposIrreversibleBlocknum": 110,
   "blockrootMerkle": {
@@ -46374,8 +47310,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"5df275b0af5caaa3fb914308e02b6f5b644bb98bb086c3d67a096135e88fefd0\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000006db6453eefd1921e0e6ebbac05a4d398842d03b185083840fdb64efbdd\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086681}}",
               "rawData": "5935864b0000000008ea305500000000006db6453eefd1921e0e6ebbac05a4d398842d03b185083840fdb64efbdd00000000000000000000000000000000000000000000000000000000000000005df275b0af5caaa3fb914308e02b6f5b644bb98bb086c3d67a096135e88fefd0010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -46531,9 +47471,13 @@
     "previous": "0000006f9fead51200f2ed812adb6f0d1686c7f89f9406c95b4765eca43a98c4",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "6cc79d75a9c92859c3dccc2ede013ecaf05dc5ddbd00b4af81d9140e828b27fe",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Km1UtzCE5dUMWnchi5BhSqyNuwMAdEyoeByr2jgdup62HrdzC1zbwSbaw1waF3n4ApguRqN9Q2eK6vLTuqhEJC3xotEUxB",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 112,
   "dposIrreversibleBlocknum": 111,
   "blockrootMerkle": {
@@ -46652,8 +47596,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"58ee88d277ff3f24711e76c1a8f23aa8b7c0bc3b9c8dd4054dd64550ab9f70d4\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000006eda78f69236b3dcb5e86f45f047a3e8c33c58e78a59960e469f903147\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086682}}",
               "rawData": "5a35864b0000000008ea305500000000006eda78f69236b3dcb5e86f45f047a3e8c33c58e78a59960e469f903147000000000000000000000000000000000000000000000000000000000000000058ee88d277ff3f24711e76c1a8f23aa8b7c0bc3b9c8dd4054dd64550ab9f70d4010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -46809,9 +47757,13 @@
     "previous": "00000070d37fefbd994bda1c35be7528b871f651e3743a17f70a65995a25782b",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "a890d530f941f3d91f4624968f61fa43b7fbe3606b222797c433c95a4ecc8d1f",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K7JqrbuvbCCbosjPWbHKuxH3tCEnxDY8dzXW68TxhRU8Uoo1eBNcSUFger3Kef55q9Ue4gP7dkx7Ahf8CBGDLsjnSpqg2a",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 113,
   "dposIrreversibleBlocknum": 112,
   "blockrootMerkle": {
@@ -46927,8 +47879,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"6cc79d75a9c92859c3dccc2ede013ecaf05dc5ddbd00b4af81d9140e828b27fe\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000006f9fead51200f2ed812adb6f0d1686c7f89f9406c95b4765eca43a98c4\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086683}}",
               "rawData": "5b35864b0000000008ea305500000000006f9fead51200f2ed812adb6f0d1686c7f89f9406c95b4765eca43a98c400000000000000000000000000000000000000000000000000000000000000006cc79d75a9c92859c3dccc2ede013ecaf05dc5ddbd00b4af81d9140e828b27fe010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -47084,9 +48040,13 @@
     "previous": "00000071783c1cf6179c8a24f3b9b679dae176a4cc6ea1f0a626bb412005bf93",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "52de54694dfdc17ccbf3b54edeb755cc72bf4090c0aaa721805e38a681b17f59",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KkikHnftV6qXgDQBgbsHtu9S7CpP2fPo4myB4pxsaJWL6NBFdJ2kG4QeEkYNNuTWXZHwLqPd84eGq1ES9Vqg97oxGwdovf",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 114,
   "dposIrreversibleBlocknum": 113,
   "blockrootMerkle": {
@@ -47203,8 +48163,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"a890d530f941f3d91f4624968f61fa43b7fbe3606b222797c433c95a4ecc8d1f\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"00000070d37fefbd994bda1c35be7528b871f651e3743a17f70a65995a25782b\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086684}}",
               "rawData": "5c35864b0000000008ea3055000000000070d37fefbd994bda1c35be7528b871f651e3743a17f70a65995a25782b0000000000000000000000000000000000000000000000000000000000000000a890d530f941f3d91f4624968f61fa43b7fbe3606b222797c433c95a4ecc8d1f010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -47360,9 +48324,13 @@
     "previous": "00000072a404e2830ec53ac2d5c6c891c34d98134eae035f23b7b8e1d71e08e4",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "e49e7d4a5b55c675cb059d8f40b2721ce60108b5c4a32cddeb02ff2b020e39e2",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K7sWcwVi8dSybNmD1hFo8J4qBNqMbFuzAanehDktj7U6Y3uab2MrRB96fUGpHJSQopu4ZQZwFeP7sJqmV3PQyke9JQGnVJ",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 115,
   "dposIrreversibleBlocknum": 114,
   "blockrootMerkle": {
@@ -47479,8 +48447,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"52de54694dfdc17ccbf3b54edeb755cc72bf4090c0aaa721805e38a681b17f59\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"00000071783c1cf6179c8a24f3b9b679dae176a4cc6ea1f0a626bb412005bf93\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086685}}",
               "rawData": "5d35864b0000000008ea3055000000000071783c1cf6179c8a24f3b9b679dae176a4cc6ea1f0a626bb412005bf93000000000000000000000000000000000000000000000000000000000000000052de54694dfdc17ccbf3b54edeb755cc72bf4090c0aaa721805e38a681b17f59010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -47636,9 +48608,13 @@
     "previous": "00000073c2d986ffc662d4637bfcee2ac3ba4d57d8055bae43c43f58656c2157",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "2989cc6cf84bdd85b6bb3949b3851c2e55275905e5435fa041c4c70597693605",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K26pbPPkJFUy5F4ZZsMJ9uq2FkVkzwaxreAsRxrtftWzXLHXM4kqV3mCQLm5AeVXTncFVANzhtMDpsBSD8eqCCep5zvpNu",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 116,
   "dposIrreversibleBlocknum": 115,
   "blockrootMerkle": {
@@ -47756,8 +48732,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"e49e7d4a5b55c675cb059d8f40b2721ce60108b5c4a32cddeb02ff2b020e39e2\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"00000072a404e2830ec53ac2d5c6c891c34d98134eae035f23b7b8e1d71e08e4\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086686}}",
               "rawData": "5e35864b0000000008ea3055000000000072a404e2830ec53ac2d5c6c891c34d98134eae035f23b7b8e1d71e08e40000000000000000000000000000000000000000000000000000000000000000e49e7d4a5b55c675cb059d8f40b2721ce60108b5c4a32cddeb02ff2b020e39e2010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -47913,7 +48893,9 @@
     "previous": "00000074e25c016146dab9f0e934703d82b5baff73abd8cd9b07b10e8ae50cbd",
     "transactionMroot": "cc4d620ba3b7252e13aefe76857452bd4f2f801e2c0a4fc6ac20bc240fd5559a",
     "actionMroot": "a1fda236bb27b33bc6bdc5b8347693d4041aeb4420b4242d04205a3ed170a6ae",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K2peTVMStaPB26hCAd9BjkEuMo2xqxBMEd6LB7vDkA2zNhMKL8bYe4axBmPvDvt1f3Lkpr7oJVSLsnyVn6Bk9JCTEehtD5",
   "transactions": [
@@ -47932,6 +48914,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 117,
   "dposIrreversibleBlocknum": 116,
   "blockrootMerkle": {
@@ -48049,8 +49033,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"2989cc6cf84bdd85b6bb3949b3851c2e55275905e5435fa041c4c70597693605\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"00000073c2d986ffc662d4637bfcee2ac3ba4d57d8055bae43c43f58656c2157\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086687}}",
               "rawData": "5f35864b0000000008ea3055000000000073c2d986ffc662d4637bfcee2ac3ba4d57d8055bae43c43f58656c215700000000000000000000000000000000000000000000000000000000000000002989cc6cf84bdd85b6bb3949b3851c2e55275905e5435fa041c4c70597693605010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -48415,9 +49403,13 @@
     "previous": "000000753fbdab996a917680812a67f835863c07c8023ba069e60fd8bbb72120",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "ee423eabe4ec120b994363c49023348fe5dd483d21221f0434da8d1a372bbe28",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KiANthcWLTMYPpPVSt4msgGFwgBBKtuUgBFjtoa8vKSVbvGncbvDMhcB4wxnsifiavPQpPN8hphJokgpoPJ2vPNKFS8ohH",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 118,
   "dposIrreversibleBlocknum": 117,
   "blockrootMerkle": {
@@ -48535,8 +49527,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":1,\"action_mroot\":\"a1fda236bb27b33bc6bdc5b8347693d4041aeb4420b4242d04205a3ed170a6ae\",\"transaction_mroot\":\"cc4d620ba3b7252e13aefe76857452bd4f2f801e2c0a4fc6ac20bc240fd5559a\",\"previous\":\"00000074e25c016146dab9f0e934703d82b5baff73abd8cd9b07b10e8ae50cbd\",\"confirmed\":0,\"producer\":\"eosio2\",\"timestamp\":1267086688}}",
               "rawData": "6035864b0000000008ea3055000000000074e25c016146dab9f0e934703d82b5baff73abd8cd9b07b10e8ae50cbdcc4d620ba3b7252e13aefe76857452bd4f2f801e2c0a4fc6ac20bc240fd5559aa1fda236bb27b33bc6bdc5b8347693d4041aeb4420b4242d04205a3ed170a6ae010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -48692,7 +49688,9 @@
     "previous": "00000076846a4e4b8ef19a5e8ffecc6490627dcf2f11a1a588200a91bcf0fe90",
     "transactionMroot": "d2e40bb9d2b81423b71ecb117862872ba7b278aa3dc65fee24db41319021fc63",
     "actionMroot": "866bc3d0f15588b0cae7de1c00387409f975f9139816cb968f3701ac1990e321",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KgyUoo8k7PmhC5kLrN493TJYhUCjCsrkYzyLY2d8v1fq1jxo82ZeWCFBR9suvwMAPXogQQW4rDcvcZSLRwhDEn9AsmTBBa",
   "transactions": [
@@ -48711,6 +49709,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 119,
   "dposIrreversibleBlocknum": 118,
   "blockrootMerkle": {
@@ -48828,8 +49828,12 @@
               ],
               "rawData": "6135864b0000000008ea30550000000000753fbdab996a917680812a67f835863c07c8023ba069e60fd8bbb721200000000000000000000000000000000000000000000000000000000000000000ee423eabe4ec120b994363c49023348fe5dd483d21221f0434da8d1a372bbe28010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -49145,9 +50149,13 @@
     "previous": "00000077f8ccf424bdee676fd7b4b68945a47af4d788ceb51595cce9bcb23005",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "8a4f032f48ad64e4dbb9045f5407cea54374b628a29b7180117b2e95cd2c0543",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KYQFn1obAmqzs2XgyPpoSKb7RhoSgZ2nwbKMeZaa8TKx869KhVMgkJTHWgRvjXrCZPXDbMZ3XUUrAf7nxdQEm9BDvo2fxN",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 120,
   "dposIrreversibleBlocknum": 119,
   "blockrootMerkle": {
@@ -49265,8 +50273,12 @@
               ],
               "rawData": "6235864b0000000008ea3055000000000076846a4e4b8ef19a5e8ffecc6490627dcf2f11a1a588200a91bcf0fe90d2e40bb9d2b81423b71ecb117862872ba7b278aa3dc65fee24db41319021fc63866bc3d0f15588b0cae7de1c00387409f975f9139816cb968f3701ac1990e321010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -49386,7 +50398,9 @@
     "previous": "000000788cfb73f86d5aa3a2c94a2c165ae286529378823140aa34b9664b686d",
     "transactionMroot": "b64e966c127a0da9d457acdda1aa3f154f27457fb97db4d77ed5318972386324",
     "actionMroot": "f309973c75752edafeaff964c9b4e282198389598553bf3c27c71bbb93048c14",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_K14gXPPf4Gb5bMbYkW8MA15NrhNNhcCRkVFyr5u3hfb6cpsyCruS7bruYXxpN9Lnb5vik565ZiuZ7Md6wFdvpFpvGQr96M",
   "transactions": [
@@ -49405,6 +50419,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 121,
   "dposIrreversibleBlocknum": 120,
   "blockrootMerkle": {
@@ -49521,8 +50537,12 @@
               ],
               "rawData": "6335864b0000000008ea3055000000000077f8ccf424bdee676fd7b4b68945a47af4d788ceb51595cce9bcb2300500000000000000000000000000000000000000000000000000000000000000008a4f032f48ad64e4dbb9045f5407cea54374b628a29b7180117b2e95cd2c0543010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -49724,6 +50744,8 @@
     ]
   },
   "producerSignature": "SIG_K1_K7siNUoGG1XG7GEXSkkaLYrBCKR6uE2G4fTgQXTLDS6Jjcw4d5Psi9ajWT4n4pvEFqR3NVohKugcWmjZzuNL8myUgTvzgy",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 122,
   "dposIrreversibleBlocknum": 121,
   "blockrootMerkle": {
@@ -49856,8 +50878,12 @@
               ],
               "rawData": "6435864b0000000008ea30550000000000788cfb73f86d5aa3a2c94a2c165ae286529378823140aa34b9664b686db64e966c127a0da9d457acdda1aa3f154f27457fb97db4d77ed5318972386324f309973c75752edafeaff964c9b4e282198389598553bf3c27c71bbb93048c14010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -49977,9 +51003,13 @@
     "previous": "0000007a6f7b4c61e44b9f1541d71d9e0dfefd863e21444dc90f0a326c863460",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "73a5fe4a3f22b22cfda11a6c0ddb71e4c20a13f45e865d323a523b8e9094062c",
-    "scheduleVersion": 1
+    "scheduleVersion": 1,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KceYQn7hSyzWAzRHD2TRYRd8wepvJEeUgzoxr4yc98GPnQX3GJRmUG5dhWtzoX1eDAgVQT7mSqHGLZnmHauF5YbBMCBLPt",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 123,
   "dposIrreversibleBlocknum": 122,
   "blockrootMerkle": {
@@ -50096,8 +51126,12 @@
               ],
               "rawData": "6535864b0000000008ea30550000000000799c924ef992434590deac3349fbe96575c49cf009ecb2b520bfd6545e0000000000000000000000000000000000000000000000000000000000000000c70d1e5c82911413d289d733cc472ccb07adf07d7f7d418b434025ac0d5f69d10100000000010100370200000001000000000cea305500010000000100023cd6a339e452311cb809c71d6652f67c388579004128aee87f623d201e61170e0100"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -50217,9 +51251,13 @@
     "previous": "0000007b5afcc3986bd21b4dd427be7c6cfb8062a527177b17c05c913e21354b",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "6f917cb817ed20c6120e0d0688649052822faba566aa8a536289ecc90af13928",
-    "scheduleVersion": 2
+    "scheduleVersion": 2,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KmLnXZdfSn8FcEmxk7ZbkcAJHtoWcZqm6fgzNkqkpF5TzeTpkrUXCvzdrfHeGqRM9reCrRnWb7rhRdhZn8AvpZotmKjrQ2",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 124,
   "dposIrreversibleBlocknum": 123,
   "blockrootMerkle": {
@@ -50337,8 +51375,12 @@
               ],
               "rawData": "6635864b0000000008ea305500000000007a6f7b4c61e44b9f1541d71d9e0dfefd863e21444dc90f0a326c863460000000000000000000000000000000000000000000000000000000000000000073a5fe4a3f22b22cfda11a6c0ddb71e4c20a13f45e865d323a523b8e9094062c010000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -50458,9 +51500,13 @@
     "previous": "0000007c88ea4dd8a06d0f64fafff75ac7a4cce1a7cf74dfa652992bde071c36",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "25e9b0714ce8d5e14851ac0b6753fe8456024717c59fc5ac089eefcba6b6aad6",
-    "scheduleVersion": 2
+    "scheduleVersion": 2,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KeWc8YgsLVy5ZWuPPpfAASMDVsBNq9G4xwUoXz9YtY3Vuea2FguDxx3C1nNMZJwywNhfUtLq3aywrE5j92SNPAx4MJ2ssg",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 125,
   "dposIrreversibleBlocknum": 124,
   "blockrootMerkle": {
@@ -50577,8 +51623,12 @@
               ],
               "rawData": "6735864b000000000cea305500000000007b5afcc3986bd21b4dd427be7c6cfb8062a527177b17c05c913e21354b00000000000000000000000000000000000000000000000000000000000000006f917cb817ed20c6120e0d0688649052822faba566aa8a536289ecc90af13928020000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -50698,9 +51748,13 @@
     "previous": "0000007df17ae11dbedb41b5285325fd7c1f62789a1fd65a73f22283508309fc",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "1d87f231e71e109d0641f502773443c50288cd46e55041d03bebc7def6bfb8b6",
-    "scheduleVersion": 2
+    "scheduleVersion": 2,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_JuZQoq879pS2CVT4jwQihvMjNsPcSDh8kfNH9BaJ7SedxchNFZoVc2sJ6FviqrEq4gpNv74jKZm1XGe5SrrncKux4PRkiy",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 126,
   "dposIrreversibleBlocknum": 125,
   "blockrootMerkle": {
@@ -50818,8 +51872,12 @@
               ],
               "rawData": "6835864b000000000cea305500000000007c88ea4dd8a06d0f64fafff75ac7a4cce1a7cf74dfa652992bde071c36000000000000000000000000000000000000000000000000000000000000000025e9b0714ce8d5e14851ac0b6753fe8456024717c59fc5ac089eefcba6b6aad6020000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -50939,9 +51997,13 @@
     "previous": "0000007e2a9a6d0a216a663c99d1675ef9ed0bb1c2e562af39646e43d81d7a70",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "ce6cec57e223ac950f4a93aa62c54bb7ec2b7a23e1decd0ea881851c2ab9cb0a",
-    "scheduleVersion": 2
+    "scheduleVersion": 2,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KYWqGdYLKjFVftrT1M3Ppzv5M4E5AxNxN29EQRXJZq13ajqhdDpEKnwvteKdfWoYRp47qF1M2NT9MVjELrag4SB6rAVF91",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 127,
   "dposIrreversibleBlocknum": 126,
   "blockrootMerkle": {
@@ -51059,8 +52121,12 @@
               ],
               "rawData": "6935864b000000000cea305500000000007df17ae11dbedb41b5285325fd7c1f62789a1fd65a73f22283508309fc00000000000000000000000000000000000000000000000000000000000000001d87f231e71e109d0641f502773443c50288cd46e55041d03bebc7def6bfb8b6020000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -51180,7 +52246,9 @@
     "previous": "0000007f653790f42650e6d5d59289da09ff216d03ad8c322540a061052c507d",
     "transactionMroot": "996ca52bf86add901b45cdfa4fade95b5dac6324228da71938bb88a5c244d61d",
     "actionMroot": "31e09227ea413a4e0c2f3a4069ec7d62ca5fefc3469e3f864c7e3452686012f9",
-    "scheduleVersion": 2
+    "scheduleVersion": 2,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KWGBaFHJk4xKy2xS9Bo4c1VzagAB1s1x3PH7GWnMydjaemgAVH2fG3sm5gfXZ3cVprgGZHPF5kvhxERUaz7BUP4h2t6v2G",
   "transactions": [
@@ -51199,6 +52267,8 @@
     }
   ],
   "transactionCount": 1,
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 128,
   "dposIrreversibleBlocknum": 127,
   "blockrootMerkle": {
@@ -51319,8 +52389,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":2,\"action_mroot\":\"ce6cec57e223ac950f4a93aa62c54bb7ec2b7a23e1decd0ea881851c2ab9cb0a\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"0000007e2a9a6d0a216a663c99d1675ef9ed0bb1c2e562af39646e43d81d7a70\",\"confirmed\":0,\"producer\":\"eosio3\",\"timestamp\":1267086698}}",
               "rawData": "6a35864b000000000cea305500000000007e2a9a6d0a216a663c99d1675ef9ed0bb1c2e562af39646e43d81d7a700000000000000000000000000000000000000000000000000000000000000000ce6cec57e223ac950f4a93aa62c54bb7ec2b7a23e1decd0ea881851c2ab9cb0a020000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -51600,9 +52674,13 @@
     "previous": "000000805341be66854ecd15d40efa0faa1b75874b446942bb2bba544534a450",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "467990ca6d815650792ddad8fe67b320e197f4a9dd79b057b2d80d757667ba3a",
-    "scheduleVersion": 2
+    "scheduleVersion": 2,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_KYevzWDamYLcH2oS5UXrTpM3mfSDWkK74Lc2M7cAxbTfHa4higyAn7DJznoVXwEAtZ8sMJjHHvAPJ9vUUJGs5ZF7ugz3YJ",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 129,
   "dposIrreversibleBlocknum": 128,
   "blockrootMerkle": {
@@ -51715,8 +52793,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":2,\"action_mroot\":\"31e09227ea413a4e0c2f3a4069ec7d62ca5fefc3469e3f864c7e3452686012f9\",\"transaction_mroot\":\"996ca52bf86add901b45cdfa4fade95b5dac6324228da71938bb88a5c244d61d\",\"previous\":\"0000007f653790f42650e6d5d59289da09ff216d03ad8c322540a061052c507d\",\"confirmed\":0,\"producer\":\"eosio3\",\"timestamp\":1267086699}}",
               "rawData": "6b35864b000000000cea305500000000007f653790f42650e6d5d59289da09ff216d03ad8c322540a061052c507d996ca52bf86add901b45cdfa4fade95b5dac6324228da71938bb88a5c244d61d31e09227ea413a4e0c2f3a4069ec7d62ca5fefc3469e3f864c7e3452686012f9020000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
@@ -51872,9 +52954,13 @@
     "previous": "000000818ab5dada6366c6c4d52ae5fa4559cd87cdc22c0708ff6c7617712876",
     "transactionMroot": "0000000000000000000000000000000000000000000000000000000000000000",
     "actionMroot": "1fb6de401adf0bfd83da7661ff94677f6778c8333cded9c679bbf01f7c383525",
-    "scheduleVersion": 2
+    "scheduleVersion": 2,
+    "headerExtensions": [
+    ]
   },
   "producerSignature": "SIG_K1_Kcz9TYUp3BcXHb7p2uev4UWKn7gxBcB9VgJCV7JqGpyaADzkFk6iSGZEHLScWm2d76qSGorwKFWQu82T5oeTJLNj4WaZgR",
+  "blockExtensions": [
+  ],
   "dposProposedIrreversibleBlocknum": 130,
   "dposIrreversibleBlocknum": 129,
   "blockrootMerkle": {
@@ -51989,8 +53075,12 @@
               "jsonData": "{\"header\":{\"new_producers\":null,\"schedule_version\":2,\"action_mroot\":\"467990ca6d815650792ddad8fe67b320e197f4a9dd79b057b2d80d757667ba3a\",\"transaction_mroot\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"previous\":\"000000805341be66854ecd15d40efa0faa1b75874b446942bb2bba544534a450\",\"confirmed\":0,\"producer\":\"eosio3\",\"timestamp\":1267086700}}",
               "rawData": "6c35864b000000000cea30550000000000805341be66854ecd15d40efa0faa1b75874b446942bb2bba544534a4500000000000000000000000000000000000000000000000000000000000000000467990ca6d815650792ddad8fe67b320e197f4a9dd79b057b2d80d757667ba3a020000000000"
             }
+          ],
+          "extensions": [
           ]
         },
+        "signatures": [
+        ],
         "contextFreeData": [
         ]
       }
