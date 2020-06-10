@@ -2,6 +2,7 @@ package grpc
 
 import (
 	"context"
+	"fmt"
 	"sort"
 
 	"github.com/dfuse-io/derr"
@@ -13,7 +14,7 @@ import (
 	"google.golang.org/grpc/codes"
 )
 
-func (s *Server) GetMultiScopesTableRows(request *pbfluxdb.GetMultiScopesTableRowsRequest, stream pbfluxdb.FluxDB_GetMultiScopesTableRowsServer) error {
+func (s *Server) GetMultiScopesTableRows(request *pbfluxdb.GetMultiScopesTableRowsRequest, stream pbfluxdb.State_GetMultiScopesTableRowsServer) error {
 	ctx := stream.Context()
 	zlogger := logging.Logger(ctx, zlog)
 	zlogger.Debug("get multi scope tables rows",
@@ -21,7 +22,7 @@ func (s *Server) GetMultiScopesTableRows(request *pbfluxdb.GetMultiScopesTableRo
 	)
 
 	blockNum := uint32(request.BlockNum)
-	actualBlockNum, lastWrittenBlockID, upToBlockID, speculativeWrites, err := s.prepareRead(ctx, blockNum, false)
+	actualBlockNum, lastWrittenBlockID, upToBlockID, speculativeWrites, err := s.prepareRead(ctx, blockNum, request.IrreversibleOnly)
 	if err != nil {
 		return derr.Statusf(codes.Internal, "unable to prepare read: %s", err)
 	}
@@ -39,17 +40,18 @@ func (s *Server) GetMultiScopesTableRows(request *pbfluxdb.GetMultiScopesTableRo
 	nailer := dhammer.NewNailer(64, func(ctx context.Context, i interface{}) (interface{}, error) {
 		scope := i.(string)
 
+		tablet := fluxdb.NewContractStateTablet(request.Contract, scope, request.Table)
 		responseRows, err := s.readContractStateTable(
 			ctx,
-			fluxdb.NewContractStateTablet(request.Contract, scope, request.Table),
+			tablet,
 			actualBlockNum,
-			"",
-			request.Json,
-			true,
+			request.KeyType,
+			request.ToJson,
+			request.WithBlockNum,
 			speculativeWrites,
 		)
 		if err != nil {
-			return nil, err
+			return nil, fmt.Errorf("unable to read contract state tablet %q: %w", tablet, err)
 		}
 
 		resp := &pbfluxdb.TableRowsScopeResponse{
