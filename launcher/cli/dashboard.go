@@ -1,8 +1,8 @@
 package cli
 
 import (
-	"github.com/dfuse-io/dfuse-box/dashboard"
-	"github.com/dfuse-io/dfuse-box/launcher"
+	"github.com/dfuse-io/dlauncher/dashboard"
+	"github.com/dfuse-io/dlauncher/launcher"
 	"github.com/spf13/cobra"
 	"github.com/spf13/viper"
 )
@@ -12,7 +12,7 @@ func init() {
 		ID:          "dashboard",
 		Description: "dfuse for ethereum - dashboard",
 		MetricsID:   "dashboard",
-		Logger:      launcher.NewLoggingDef("github.com/dfuse-io/dfuse-box/dashboard.*", nil),
+		Logger:      launcher.NewLoggingDef("github.com/dfuse-io/dlauncher/dashboard.*", nil),
 		RegisterFlags: func(cmd *cobra.Command) error {
 			cmd.Flags().String("dashboard-grpc-listen-addr", DashboardGrpcServingAddr, "TCP Listener addr for http")
 			cmd.Flags().String("dashboard-http-listen-addr", DashboardHTTPListenAddr, "TCP Listener addr for gRPC")
