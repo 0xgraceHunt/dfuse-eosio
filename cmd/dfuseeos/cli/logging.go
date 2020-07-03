@@ -17,31 +17,13 @@ package cli
 import (
 	_ "github.com/dfuse-io/dfuse-eosio/trxdb-loader"
 	"github.com/dfuse-io/dlauncher/launcher"
-	zapbox "github.com/dfuse-io/dlauncher/zap-box"
 	"github.com/dfuse-io/logging"
 	"go.uber.org/zap"
-	"go.uber.org/zap/zapcore"
 )
 
-var userLog = zapbox.NewCLILogger(zap.NewNop())
+var userLog = launcher.UserLog
 var zlog *zap.Logger
 
 func init() {
-	logging.Register("github.com/dfuse-io/dfuse-eosio/cmd/dfuseeos/userlog", userLog.LoggerReference())
 	logging.Register("github.com/dfuse-io/dfuse-eosio/cmd/dfuseeos", &zlog)
-	// Core & Libraries
-	launcher.CommongLoggingDef = &launcher.LoggingDef{
-		Levels: []zapcore.Level{zap.WarnLevel, zap.InfoLevel, zap.InfoLevel, zap.DebugLevel},
-	}
-
-	launcher.DfuseLoggingDef = &launcher.LoggingDef{
-		Levels: []zapcore.Level{zap.InfoLevel, zap.InfoLevel, zap.DebugLevel},
-		Regex:  "github.com/dfuse-io/dfuse-eosio(/metrics|/cmd/dfuseeos)?$",
-	}
-
-	launcher.BstreamLoggingDef = &launcher.LoggingDef{
-		Levels: []zapcore.Level{zap.WarnLevel, zap.InfoLevel, zap.InfoLevel, zap.DebugLevel},
-		Regex:  "github.com/dfuse-io/bstream.*",
-	}
-
 }

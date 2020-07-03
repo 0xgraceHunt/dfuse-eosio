@@ -4,12 +4,14 @@ import (
 	"fmt"
 	"io"
 
+	"github.com/dfuse-io/logging"
+
 	"github.com/dfuse-io/bstream"
 	"github.com/dfuse-io/dfuse-eosio/codec"
 	pbcodec "github.com/dfuse-io/dfuse-eosio/pb/dfuse/eosio/codec/v1"
 	"github.com/dfuse-io/dlauncher/launcher"
-	"github.com/dfuse-io/manageos/mindreader"
-	nodeosMindreaderStdinApp "github.com/dfuse-io/node-manager/app/nodeos_mindreader_stdin"
+	nodeMindreaderStdinApp "github.com/dfuse-io/node-manager/app/node_mindreader_stdin"
+	"github.com/dfuse-io/node-manager/mindreader"
 	"github.com/spf13/cobra"
 	"github.com/spf13/viper"
 	"go.uber.org/zap"
@@ -17,12 +19,17 @@ import (
 )
 
 func init() {
+
+	appLogger := zap.NewNop()
+
+	logging.Register("github.com/dfuse-io/dfuse-eosio/mindreader_stdin", &appLogger)
+
 	launcher.RegisterApp(&launcher.AppDef{
 		ID:          "mindreader-stdin",
 		Title:       "deep-mind reader from stdin",
 		Description: "deep-mind reader from stdin, does not start nodeos itself",
 		MetricsID:   "mindreader-stdin",
-		Logger:      launcher.NewLoggingDef("github.com/dfuse-io/manageos/(app/nodeos_mindreader_stdin|mindreader).*", []zapcore.Level{zap.WarnLevel, zap.WarnLevel, zap.InfoLevel, zap.DebugLevel}),
+		Logger:      launcher.NewLoggingDef("github.com/dfuse-io/dfuse-eosio/mindreader_stdin.*", []zapcore.Level{zap.WarnLevel, zap.WarnLevel, zap.InfoLevel, zap.DebugLevel}),
 		RegisterFlags: func(cmd *cobra.Command) error {
 			return nil
 		},
@@ -47,7 +54,7 @@ func init() {
 				return codec.BlockFromProto(blk)
 			}
 
-			return nodeosMindreaderStdinApp.New(&nodeosMindreaderStdinApp.Config{
+			return nodeMindreaderStdinApp.New(&nodeMindreaderStdinApp.Config{
 				ArchiveStoreURL:            archiveStoreURL,
 				MergeArchiveStoreURL:       mergeArchiveStoreURL,
 				MergeUploadDirectly:        viper.GetBool("mindreader-merge-and-store-directly"),
@@ -55,10 +62,10 @@ func init() {
 				MindReadBlocksChanCapacity: viper.GetInt("mindreader-blocks-chan-capacity"),
 				WorkingDir:                 mustReplaceDataDir(dfuseDataDir, viper.GetString("mindreader-working-dir")),
 				DisableProfiler:            viper.GetBool("mindreader-disable-profiler"),
-			}, &nodeosMindreaderStdinApp.Modules{
+			}, &nodeMindreaderStdinApp.Modules{
 				ConsoleReaderFactory:     consoleReaderFactory,
 				ConsoleReaderTransformer: consoleReaderBlockTransformer,
-			}), nil
+			}, appLogger), nil
 		},
 	})
 }

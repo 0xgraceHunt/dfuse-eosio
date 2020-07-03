@@ -1,6 +1,7 @@
 package cli
 
 import (
+	_ "github.com/dfuse-io/dfuse-eosio/dashboard"
 	"github.com/dfuse-io/dlauncher/dashboard"
 	"github.com/dfuse-io/dlauncher/launcher"
 	"github.com/spf13/cobra"

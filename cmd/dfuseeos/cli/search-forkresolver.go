@@ -26,6 +26,11 @@ func init() {
 			return nil
 		},
 		FactoryFunc: func(modules *launcher.RuntimeModules) (launcher.App, error) {
+			dfuseDataDir, err := dfuseAbsoluteDataDir()
+			if err != nil {
+				return nil, err
+			}
+
 			mapper, err := eosSearch.NewBlockMapper(
 				viper.GetString("search-common-dfuse-events-action-name"),
 				viper.GetBool("search-common-dfuse-events-unrestricted"),
@@ -48,7 +53,7 @@ func init() {
 				HttpListenAddr:  viper.GetString("search-forkresolver-http-listen-addr"),
 				PublishInterval: viper.GetDuration("search-common-mesh-publish-interval"),
 				IndicesPath:     viper.GetString("search-forkresolver-indices-path"),
-				BlocksStoreURL:  viper.GetString("common-blocks-store-url"),
+				BlocksStoreURL:  mustReplaceDataDir(dfuseDataDir, viper.GetString("common-blocks-store-url")),
 			}, &forkresolverApp.Modules{
 				BlockFilter: filter.TransformInPlace,
 				BlockMapper: mapper,

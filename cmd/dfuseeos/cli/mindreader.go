@@ -7,6 +7,10 @@ import (
 	"path/filepath"
 	"time"
 
+	"github.com/dfuse-io/bstream/blockstream"
+	"github.com/dfuse-io/dgrpc"
+	logplugin "github.com/dfuse-io/node-manager/log_plugin"
+
 	"github.com/dfuse-io/bstream"
 	"github.com/dfuse-io/dfuse-eosio/codec"
 	"github.com/dfuse-io/dfuse-eosio/node-manager/superviser"
@@ -210,6 +214,12 @@ func init() {
 
 			chainSuperviser.RegisterLogPlugin(logPlugin)
 
+			gs := dgrpc.NewServer(dgrpc.WithLogger(appLogger))
+			var bs logplugin.BlockStreamer
+			bs = logPlugin
+			server := blockstream.NewServer(gs)
+			bs.Run(server)
+
 			return nodeMindreaderApp.New(&nodeMindreaderApp.Config{
 				ManagerAPIAddress:         viper.GetString("mindreader-manager-api-addr"),
 				NodeosAPIAddress:          viper.GetString("mindreader-superviser-api-addr"),
@@ -225,10 +235,11 @@ func init() {
 				StartFailureHandlerFunc:   startUpFunc,
 			}, &nodeMindreaderApp.Modules{
 				Operator:                     chainOperator,
-				LogPlugin:                    logPlugin,
 				MetricsAndReadinessManager:   metricsAndReadinessManager,
-				LaunchConnectionWatchdogFunc: chainSuperviser.LaunchConnectionWatchdog,
+				LogPlugin:                    logPlugin,
 				ContinuityChecker:            continuityChecker,
+				LaunchConnectionWatchdogFunc: chainSuperviser.LaunchConnectionWatchdog,
+				GRPCServer:                   gs,
 			}, appLogger), nil
 		},
 	})
