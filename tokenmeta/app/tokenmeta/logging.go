@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-package superviser
+package tokenmeta
 
 import (
 	"github.com/dfuse-io/logging"
@@ -20,9 +20,7 @@ import (
 )
 
 var zlog *zap.Logger
-var zlogNodeos *zap.Logger
 
 func init() {
-	logging.Register("github.com/dfuse-io/node-manager/superviser/nodeos", &zlog)
-	logging.Register("github.com/dfuse-io/dfuse-eosio/superviser/nodeos", &zlogNodeos)
+	logging.Register("github.com/dfuse-io/dfuse-eosio/tokenmeta/app/tokenmeta", &zlog)
 }
