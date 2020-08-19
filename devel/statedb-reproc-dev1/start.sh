@@ -23,9 +23,11 @@ main() {
   done
   shift $((OPTIND-1))
 
-  if [[ $clean == "true" && -d "dfuse-data" ]]; then
+  if [[ $clean == "true" ]]; then
     rm -rf dfuse-data 1> /dev/null
   fi
+
+  set -e
 
   if [[ ! -d "dfuse-data" ]]; then
     # We need to sleep more than really needed due to a "missing feature" in
