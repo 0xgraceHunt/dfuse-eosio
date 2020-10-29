@@ -1,18 +1,25 @@
+             ___   ____ __  __ ____ ____
+            / _ \ / __// / / // __// __/
+           / // // _/ / /_/ /_\ \ / _/
+          /____//_/   \____//___//___/
 
-###################################  Most common commands ... ############################################
- * cleos get info
- * eos-isproducing
+Welcome to this node manager pod, common commands:
+ - Show version           dfuseeos --version
 
- * eos-maintenance # stop nodeos
- * eos-resume      # start nodeos
+Node manager commands (eos-... <tab> to show all):
+ - Check HEAD & LIB info              cleos get info
+ - Check if producing                 eos-isproducing
+ - Check if has peers                 eos-haspeers
 
- * eos-listbackups
- * eos-restore-from-pitreos 2019-12-05-19-52-18--default
- * eos-backup
+ - List all backups                   eos-listbackups
+ - Restore from backup                eos-restore-from-pitreos [<backupName>]
+ - Restore from snapshot              eos-restore-snapshot [<snapshotName>]
+ - Perform a backup                   eos-backup
 
- * eos-rewind-to-lib
- * eos-reset-continuity-check
+ - Rewind Nodeos instance to LIB      eos-rewind-to-lib
+ - Reset continuity checker file      eos-reset-continuity-check
 
- * eos-... (tab for completion!)
-##########################################################################################################
+ - Stop Nodeos instance               eos-maintenance
+ - Start or restart Nodeos instance   eos-resume
 
+**Important** If you see this, it's because the image was not built with lastest workflow!
