@@ -284,8 +284,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio"
         },
         {
           "operation": "OPERATION_NEWACCOUNT",
@@ -293,8 +293,8 @@
           "delta": "2624",
           "usage": "2624",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio.null",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.null"
         },
         {
           "operation": "OPERATION_NEWACCOUNT",
@@ -302,8 +302,8 @@
           "delta": "2656",
           "usage": "2656",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio.prods",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.prods"
         }
       ],
       "rlimitOps": [
@@ -921,8 +921,8 @@
           "delta": "59900",
           "usage": "62624",
           "namespace": "NAMESPACE_CODE",
-          "uniqueKey": "eosio",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio"
         },
         {
           "operation": "OPERATION_SETABI",
@@ -931,8 +931,8 @@
           "delta": "-418",
           "usage": "62206",
           "namespace": "NAMESPACE_ABI",
-          "uniqueKey": "eosio",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "eosio"
         }
       ],
       "rlimitOps": [
@@ -1584,8 +1584,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio2"
         }
       ],
       "rlimitOps": [
@@ -1732,8 +1732,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio3",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio3"
         }
       ],
       "rlimitOps": [
@@ -1880,8 +1880,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio.msig",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.msig"
         }
       ],
       "rlimitOps": [
@@ -2028,8 +2028,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio.token",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token"
         }
       ],
       "rlimitOps": [
@@ -2176,8 +2176,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio.ram",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.ram"
         }
       ],
       "rlimitOps": [
@@ -2324,8 +2324,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio.ramfee",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.ramfee"
         }
       ],
       "rlimitOps": [
@@ -2472,8 +2472,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio.names",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.names"
         }
       ],
       "rlimitOps": [
@@ -2620,8 +2620,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio.stake",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.stake"
         }
       ],
       "rlimitOps": [
@@ -2768,8 +2768,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio.saving",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.saving"
         }
       ],
       "rlimitOps": [
@@ -2916,8 +2916,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio.bpay",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.bpay"
         }
       ],
       "rlimitOps": [
@@ -3064,8 +3064,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "eosio.vpay",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.vpay"
         }
       ],
       "rlimitOps": [
@@ -3290,8 +3290,8 @@
           "delta": "217360",
           "usage": "220084",
           "namespace": "NAMESPACE_CODE",
-          "uniqueKey": "eosio.msig",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.msig"
         },
         {
           "operation": "OPERATION_SETABI",
@@ -3300,8 +3300,8 @@
           "delta": "1278",
           "usage": "221362",
           "namespace": "NAMESPACE_ABI",
-          "uniqueKey": "eosio.msig",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.msig"
         }
       ],
       "rlimitOps": [
@@ -3436,8 +3436,8 @@
           "delta": "189650",
           "usage": "192374",
           "namespace": "NAMESPACE_CODE",
-          "uniqueKey": "eosio.token",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token"
         },
         {
           "operation": "OPERATION_SETABI",
@@ -3446,8 +3446,8 @@
           "delta": "1181",
           "usage": "193555",
           "namespace": "NAMESPACE_ABI",
-          "uniqueKey": "eosio.token",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token"
         }
       ],
       "rlimitOps": [
@@ -3551,8 +3551,8 @@
           "delta": "112",
           "usage": "193667",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio.token:........ehbo5:stat",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:........ehbo5:stat"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -3560,8 +3560,8 @@
           "delta": "152",
           "usage": "193819",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio.token:........ehbo5:stat:........ehbo5",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:........ehbo5:stat:........ehbo5"
         }
       ],
       "rlimitOps": [
@@ -3681,8 +3681,8 @@
           "delta": "112",
           "usage": "62318",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio.token:eosio:accounts",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:eosio:accounts"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -3690,8 +3690,8 @@
           "delta": "128",
           "usage": "62446",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio.token:eosio:accounts:........ehbo5",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:eosio:accounts:........ehbo5"
         }
       ],
       "rlimitOps": [
@@ -3826,8 +3826,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "battlefield1",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1"
         }
       ],
       "rlimitOps": [
@@ -3974,8 +3974,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "battlefield3",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield3"
         }
       ],
       "rlimitOps": [
@@ -4122,8 +4122,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "notified1",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "notified1"
         }
       ],
       "rlimitOps": [
@@ -4270,8 +4270,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "notified2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "notified2"
         }
       ],
       "rlimitOps": [
@@ -4418,8 +4418,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "notified3",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "notified3"
         }
       ],
       "rlimitOps": [
@@ -4566,8 +4566,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "notified4",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "notified4"
         }
       ],
       "rlimitOps": [
@@ -4714,8 +4714,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "notified5",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "notified5"
         }
       ],
       "rlimitOps": [
@@ -4867,8 +4867,8 @@
           "delta": "328410",
           "usage": "331134",
           "namespace": "NAMESPACE_CODE",
-          "uniqueKey": "battlefield1",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1"
         },
         {
           "operation": "OPERATION_SETABI",
@@ -4877,8 +4877,8 @@
           "delta": "1001",
           "usage": "332135",
           "namespace": "NAMESPACE_ABI",
-          "uniqueKey": "battlefield1",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1"
         }
       ],
       "rlimitOps": [
@@ -5264,8 +5264,8 @@
           "delta": "416560",
           "usage": "419284",
           "namespace": "NAMESPACE_CODE",
-          "uniqueKey": "battlefield3",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield3"
         },
         {
           "operation": "OPERATION_SETABI",
@@ -5274,8 +5274,8 @@
           "delta": "1001",
           "usage": "420285",
           "namespace": "NAMESPACE_ABI",
-          "uniqueKey": "battlefield3",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield3"
         }
       ],
       "rlimitOps": [
@@ -5410,8 +5410,8 @@
           "delta": "328410",
           "usage": "331134",
           "namespace": "NAMESPACE_CODE",
-          "uniqueKey": "notified2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "notified2"
         },
         {
           "operation": "OPERATION_SETABI",
@@ -5420,8 +5420,8 @@
           "delta": "1001",
           "usage": "332135",
           "namespace": "NAMESPACE_ABI",
-          "uniqueKey": "notified2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "notified2"
         }
       ],
       "rlimitOps": [
@@ -5551,8 +5551,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "zzzzzzzzzzzz",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "zzzzzzzzzzzz"
         }
       ],
       "rlimitOps": [
@@ -5951,8 +5951,8 @@
           "delta": "1096950",
           "usage": "1159396",
           "namespace": "NAMESPACE_CODE",
-          "uniqueKey": "eosio",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "eosio"
         },
         {
           "operation": "OPERATION_SETABI",
@@ -5961,8 +5961,8 @@
           "delta": "20899",
           "usage": "1180295",
           "namespace": "NAMESPACE_ABI",
-          "uniqueKey": "eosio",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "eosio"
         },
         {
           "operation": "OPERATION_CREATE_TABLE",
@@ -5971,8 +5971,8 @@
           "delta": "112",
           "usage": "1180407",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio:eosio:rammarket",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:eosio:rammarket"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -5981,8 +5981,8 @@
           "delta": "176",
           "usage": "1180583",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio:eosio:rammarket:cpd4ykuhc5d.4",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:eosio:rammarket:cpd4ykuhc5d.4"
         },
         {
           "operation": "OPERATION_CREATE_TABLE",
@@ -5991,8 +5991,8 @@
           "delta": "112",
           "usage": "1180695",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio:eosio:global",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:eosio:global"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -6001,8 +6001,8 @@
           "delta": "266",
           "usage": "1180961",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio:eosio:global:global",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:eosio:global:global"
         }
       ],
       "rlimitOps": [
@@ -7932,8 +7932,8 @@
           "delta": "-18",
           "usage": "221344",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "14",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "14"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -7942,8 +7942,8 @@
           "delta": "-18",
           "usage": "221326",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "13",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "13"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -7952,8 +7952,8 @@
           "delta": "-18",
           "usage": "193801",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "16",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "16"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -7962,8 +7962,8 @@
           "delta": "-18",
           "usage": "193783",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "15",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "15"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -7972,8 +7972,8 @@
           "delta": "-18",
           "usage": "2706",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "18",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "18"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -7982,8 +7982,8 @@
           "delta": "-18",
           "usage": "2688",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "17",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "17"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -7992,8 +7992,8 @@
           "delta": "-18",
           "usage": "2706",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "20",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "20"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -8002,8 +8002,8 @@
           "delta": "-18",
           "usage": "2688",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "19",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "19"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -8012,8 +8012,8 @@
           "delta": "-18",
           "usage": "2706",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "24",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "24"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -8022,8 +8022,8 @@
           "delta": "-18",
           "usage": "2688",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "23",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "23"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -8032,8 +8032,8 @@
           "delta": "-18",
           "usage": "2706",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "22",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "22"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -8042,8 +8042,8 @@
           "delta": "-18",
           "usage": "2688",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "21",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "21"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -8052,8 +8052,8 @@
           "delta": "-18",
           "usage": "2706",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "26",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "26"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -8062,8 +8062,8 @@
           "delta": "-18",
           "usage": "2688",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "25",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "25"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -8072,8 +8072,8 @@
           "delta": "-18",
           "usage": "2706",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "28",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "28"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -8082,8 +8082,8 @@
           "delta": "-18",
           "usage": "2688",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "27",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "27"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -8092,8 +8092,8 @@
           "delta": "-18",
           "usage": "2706",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "30",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "30"
         },
         {
           "operation": "OPERATION_UPDATEAUTH_UPDATE",
@@ -8102,8 +8102,8 @@
           "delta": "-18",
           "usage": "2688",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "29",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "29"
         }
       ],
       "rlimitOps": [
@@ -9562,8 +9562,8 @@
           "delta": "32",
           "usage": "332167",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "32",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "32"
         }
       ],
       "rlimitOps": [
@@ -9961,8 +9961,8 @@
           "delta": "32",
           "usage": "420317",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "34",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "34"
         }
       ],
       "rlimitOps": [
@@ -10108,8 +10108,8 @@
           "delta": "32",
           "usage": "332167",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "38",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "38"
         }
       ],
       "rlimitOps": [
@@ -10759,8 +10759,8 @@
           "delta": "112",
           "usage": "1181073",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio.token:battlefield1:accounts",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:battlefield1:accounts"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -10768,8 +10768,8 @@
           "delta": "128",
           "usage": "1181201",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio.token:battlefield1:accounts:........ehbo5",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:battlefield1:accounts:........ehbo5"
         }
       ],
       "rlimitOps": [
@@ -11984,8 +11984,8 @@
           "delta": "2724",
           "usage": "2724",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "battlefield2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield2"
         },
         {
           "operation": "OPERATION_CREATE_TABLE",
@@ -11993,8 +11993,8 @@
           "delta": "112",
           "usage": "2836",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio:battlefield2:userres",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:battlefield2:userres"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -12002,8 +12002,8 @@
           "delta": "160",
           "usage": "2996",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio:battlefield2:userres:battlefield2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:battlefield2:userres:battlefield2"
         },
         {
           "operation": "OPERATION_CREATE_TABLE",
@@ -12012,8 +12012,8 @@
           "delta": "112",
           "usage": "3108",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio:battlefield2:delband",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:battlefield2:delband"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -12022,8 +12022,8 @@
           "delta": "160",
           "usage": "3268",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio:battlefield2:delband:battlefield2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:battlefield2:delband:battlefield2"
         },
         {
           "operation": "OPERATION_CREATE_TABLE",
@@ -12032,8 +12032,8 @@
           "delta": "112",
           "usage": "3380",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio:eosio:voters",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:eosio:voters"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -12042,8 +12042,8 @@
           "delta": "178",
           "usage": "3558",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio:eosio:voters:battlefield2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:eosio:voters:battlefield2"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_UPDATE_REMOVE_OLD_PAYER",
@@ -12052,8 +12052,8 @@
           "delta": "-128",
           "usage": "1181073",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio.token:battlefield1:accounts:........ehbo5",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "eosio.token:battlefield1:accounts:........ehbo5"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_UPDATE_ADD_NEW_PAYER",
@@ -12062,8 +12062,8 @@
           "delta": "128",
           "usage": "332295",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio.token:battlefield1:accounts:........ehbo5",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:battlefield1:accounts:........ehbo5"
         },
         {
           "operation": "OPERATION_CREATE_TABLE",
@@ -12072,8 +12072,8 @@
           "delta": "112",
           "usage": "332407",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio.token:eosio.stake:accounts",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:eosio.stake:accounts"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -12082,8 +12082,8 @@
           "delta": "128",
           "usage": "332535",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio.token:eosio.stake:accounts:........ehbo5",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:eosio.stake:accounts:........ehbo5"
         },
         {
           "operation": "OPERATION_CREATE_TABLE",
@@ -12092,8 +12092,8 @@
           "delta": "112",
           "usage": "332647",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio.token:eosio.ram:accounts",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:eosio.ram:accounts"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -12102,8 +12102,8 @@
           "delta": "128",
           "usage": "332775",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio.token:eosio.ram:accounts:........ehbo5",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:eosio.ram:accounts:........ehbo5"
         },
         {
           "operation": "OPERATION_CREATE_TABLE",
@@ -12112,8 +12112,8 @@
           "delta": "112",
           "usage": "332887",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio.token:eosio.ramfee:accounts",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:eosio.ramfee:accounts"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -12122,8 +12122,8 @@
           "delta": "128",
           "usage": "333015",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio.token:eosio.ramfee:accounts:........ehbo5",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:eosio.ramfee:accounts:........ehbo5"
         }
       ],
       "rlimitOps": [
@@ -12614,8 +12614,8 @@
           "delta": "112",
           "usage": "333127",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "battlefield1:battlefield1:member",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -12623,8 +12623,8 @@
           "delta": "187",
           "usage": "333314",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "battlefield1:battlefield1:member:............1",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:............1"
         },
         {
           "operation": "OPERATION_SECONDARY_INDEX_ADD",
@@ -12632,8 +12632,8 @@
           "delta": "128",
           "usage": "333442",
           "namespace": "NAMESPACE_SECONDARY_INDEX",
-          "uniqueKey": "battlefield1:battlefield1:member:............1",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:............1"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -12641,8 +12641,8 @@
           "delta": "176",
           "usage": "333618",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "battlefield1:battlefield1:member:............2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:............2"
         },
         {
           "operation": "OPERATION_SECONDARY_INDEX_ADD",
@@ -12650,8 +12650,8 @@
           "delta": "128",
           "usage": "333746",
           "namespace": "NAMESPACE_SECONDARY_INDEX",
-          "uniqueKey": "battlefield1:battlefield1:member:............2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:............2"
         }
       ],
       "rlimitOps": [
@@ -13250,8 +13250,8 @@
           "delta": "-21",
           "usage": "333725",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "battlefield1:battlefield1:member:............1",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "battlefield1:battlefield1:member:............1"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_UPDATE_REMOVE_OLD_PAYER",
@@ -13259,8 +13259,8 @@
           "delta": "-176",
           "usage": "333549",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "battlefield1:battlefield1:member:............2",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "battlefield1:battlefield1:member:............2"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_UPDATE_ADD_NEW_PAYER",
@@ -13268,8 +13268,8 @@
           "delta": "166",
           "usage": "3724",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "battlefield1:battlefield1:member:............2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:............2"
         },
         {
           "operation": "OPERATION_SECONDARY_INDEX_UPDATE_REMOVE_OLD_PAYER",
@@ -13277,8 +13277,8 @@
           "delta": "-128",
           "usage": "333421",
           "namespace": "NAMESPACE_SECONDARY_INDEX",
-          "uniqueKey": "battlefield1:battlefield1:member:............2",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "battlefield1:battlefield1:member:............2"
         },
         {
           "operation": "OPERATION_SECONDARY_INDEX_UPDATE_ADD_NEW_PAYER",
@@ -13286,8 +13286,8 @@
           "delta": "128",
           "usage": "3852",
           "namespace": "NAMESPACE_SECONDARY_INDEX",
-          "uniqueKey": "battlefield1:battlefield1:member:............2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:............2"
         }
       ],
       "rlimitOps": [
@@ -13874,8 +13874,8 @@
           "delta": "-166",
           "usage": "333255",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "battlefield1:battlefield1:member:............1",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "battlefield1:battlefield1:member:............1"
         },
         {
           "operation": "OPERATION_SECONDARY_INDEX_REMOVE",
@@ -13883,8 +13883,8 @@
           "delta": "-128",
           "usage": "333127",
           "namespace": "NAMESPACE_SECONDARY_INDEX",
-          "uniqueKey": "battlefield1:battlefield1:member:............1",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "battlefield1:battlefield1:member:............1"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_REMOVE",
@@ -13892,8 +13892,8 @@
           "delta": "-166",
           "usage": "3686",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "battlefield1:battlefield1:member:............2",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "battlefield1:battlefield1:member:............2"
         },
         {
           "operation": "OPERATION_SECONDARY_INDEX_REMOVE",
@@ -13901,8 +13901,8 @@
           "delta": "-128",
           "usage": "3558",
           "namespace": "NAMESPACE_SECONDARY_INDEX",
-          "uniqueKey": "battlefield1:battlefield1:member:............2",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "battlefield1:battlefield1:member:............2"
         },
         {
           "operation": "OPERATION_REMOVE_TABLE",
@@ -13910,8 +13910,8 @@
           "delta": "-112",
           "usage": "333015",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "battlefield1:battlefield1:member",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "battlefield1:battlefield1:member"
         }
       ],
       "rlimitOps": [
@@ -14291,8 +14291,8 @@
           "delta": "334",
           "usage": "333349",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "0",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "0"
         }
       ],
       "rlimitOps": [
@@ -14661,8 +14661,8 @@
           "delta": "-334",
           "usage": "333015",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "0",
-          "action": "ACTION_CANCEL"
+          "action": "ACTION_CANCEL",
+          "uniqueKey": "0"
         }
       ],
       "rlimitOps": [
@@ -15504,8 +15504,8 @@
           "delta": "334",
           "usage": "333349",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "1",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "1"
         }
       ],
       "rlimitOps": [
@@ -15664,8 +15664,8 @@
           "delta": "334",
           "usage": "333683",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "2",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "2"
         }
       ],
       "ramCorrectionOps": [
@@ -16276,8 +16276,8 @@
           "delta": "-334",
           "usage": "333349",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "2",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "2"
         }
       ],
       "rlimitOps": [
@@ -16405,8 +16405,8 @@
           "delta": "334",
           "usage": "333683",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "3",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "3"
         }
       ],
       "rlimitOps": [
@@ -17035,8 +17035,8 @@
           "delta": "-334",
           "usage": "333349",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "3",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "3"
         }
       ]
     },
@@ -17212,8 +17212,8 @@
             "delta": "-334",
             "usage": "333349",
             "namespace": "NAMESPACE_DEFERRED_TRX",
-            "uniqueKey": "3",
-            "action": "ACTION_REMOVE"
+            "action": "ACTION_REMOVE",
+            "uniqueKey": "3"
           }
         ]
       },
@@ -17608,8 +17608,8 @@
           "delta": "334",
           "usage": "333683",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "4",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "4"
         }
       ],
       "rlimitOps": [
@@ -18272,8 +18272,8 @@
           "delta": "-334",
           "usage": "333349",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "4",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "4"
         }
       ]
     },
@@ -18488,8 +18488,8 @@
             "delta": "-334",
             "usage": "333349",
             "namespace": "NAMESPACE_DEFERRED_TRX",
-            "uniqueKey": "4",
-            "action": "ACTION_REMOVE"
+            "action": "ACTION_REMOVE",
+            "uniqueKey": "4"
           }
         ]
       },
@@ -18887,8 +18887,8 @@
           "delta": "334",
           "usage": "420651",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "5",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "5"
         }
       ],
       "rlimitOps": [
@@ -19527,8 +19527,8 @@
           "delta": "-334",
           "usage": "420317",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "5",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "5"
         }
       ]
     },
@@ -19914,8 +19914,8 @@
             "delta": "-334",
             "usage": "420317",
             "namespace": "NAMESPACE_DEFERRED_TRX",
-            "uniqueKey": "5",
-            "action": "ACTION_REMOVE"
+            "action": "ACTION_REMOVE",
+            "uniqueKey": "5"
           }
         ]
       },
@@ -19946,8 +19946,8 @@
           "delta": "112",
           "usage": "420429",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "battlefield3:battlefield3:member",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield3:battlefield3:member"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -19955,8 +19955,8 @@
           "delta": "173",
           "usage": "420602",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "battlefield3:battlefield3:member:",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield3:battlefield3:member:"
         },
         {
           "operation": "OPERATION_SECONDARY_INDEX_ADD",
@@ -19964,8 +19964,8 @@
           "delta": "128",
           "usage": "420730",
           "namespace": "NAMESPACE_SECONDARY_INDEX",
-          "uniqueKey": "battlefield3:battlefield3:member:",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield3:battlefield3:member:"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -19974,8 +19974,8 @@
           "delta": "180",
           "usage": "420910",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "battlefield3:battlefield3:member:............1",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield3:battlefield3:member:............1"
         },
         {
           "operation": "OPERATION_SECONDARY_INDEX_ADD",
@@ -19984,8 +19984,8 @@
           "delta": "128",
           "usage": "421038",
           "namespace": "NAMESPACE_SECONDARY_INDEX",
-          "uniqueKey": "battlefield3:battlefield3:member:............1",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield3:battlefield3:member:............1"
         }
       ],
       "rlimitOps": [
@@ -20141,8 +20141,8 @@
           "delta": "334",
           "usage": "421372",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "6",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "6"
         }
       ],
       "rlimitOps": [
@@ -20769,8 +20769,8 @@
           "delta": "-334",
           "usage": "421038",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "6",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "6"
         }
       ]
     },
@@ -20953,8 +20953,8 @@
             "delta": "-334",
             "usage": "421038",
             "namespace": "NAMESPACE_DEFERRED_TRX",
-            "uniqueKey": "6",
-            "action": "ACTION_REMOVE"
+            "action": "ACTION_REMOVE",
+            "uniqueKey": "6"
           }
         ]
       },
@@ -21351,8 +21351,8 @@
           "delta": "335",
           "usage": "421373",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "7",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "7"
         }
       ],
       "rlimitOps": [
@@ -21978,8 +21978,8 @@
           "delta": "-335",
           "usage": "421038",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "7",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "7"
         }
       ]
     },
@@ -22428,8 +22428,8 @@
             "delta": "-335",
             "usage": "421038",
             "namespace": "NAMESPACE_DEFERRED_TRX",
-            "uniqueKey": "7",
-            "action": "ACTION_REMOVE"
+            "action": "ACTION_REMOVE",
+            "uniqueKey": "7"
           }
         ]
       },
@@ -22825,8 +22825,8 @@
           "delta": "112",
           "usage": "333461",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "battlefield1:battlefield1:member",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -22834,8 +22834,8 @@
           "delta": "187",
           "usage": "333648",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "battlefield1:battlefield1:member:...........a4",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:...........a4"
         },
         {
           "operation": "OPERATION_SECONDARY_INDEX_ADD",
@@ -22843,8 +22843,8 @@
           "delta": "128",
           "usage": "333776",
           "namespace": "NAMESPACE_SECONDARY_INDEX",
-          "uniqueKey": "battlefield1:battlefield1:member:...........a4",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:...........a4"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -22852,8 +22852,8 @@
           "delta": "176",
           "usage": "333952",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "battlefield1:battlefield1:member:...........a5",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:...........a5"
         },
         {
           "operation": "OPERATION_SECONDARY_INDEX_ADD",
@@ -22861,8 +22861,8 @@
           "delta": "128",
           "usage": "334080",
           "namespace": "NAMESPACE_SECONDARY_INDEX",
-          "uniqueKey": "battlefield1:battlefield1:member:...........a5",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:...........a5"
         }
       ],
       "rlimitOps": [
@@ -22955,8 +22955,8 @@
           "delta": "346",
           "usage": "334426",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "8",
-          "action": "ACTION_PUSH"
+          "action": "ACTION_PUSH",
+          "uniqueKey": "8"
         }
       ],
       "rlimitOps": [
@@ -23530,8 +23530,8 @@
           "delta": "-346",
           "usage": "334080",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "8",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "8"
         }
       ],
       "rlimitOps": [
@@ -23856,8 +23856,8 @@
           "delta": "371",
           "usage": "1181444",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "9",
-          "action": "ACTION_PUSH"
+          "action": "ACTION_PUSH",
+          "uniqueKey": "9"
         }
       ],
       "rlimitOps": [
@@ -24501,8 +24501,8 @@
           "delta": "-371",
           "usage": "1181073",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "9",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "9"
         }
       ],
       "rlimitOps": [
@@ -24862,8 +24862,8 @@
           "delta": "187",
           "usage": "334267",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "battlefield1:battlefield1:member:...........gc",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:...........gc"
         },
         {
           "operation": "OPERATION_SECONDARY_INDEX_ADD",
@@ -24871,8 +24871,8 @@
           "delta": "128",
           "usage": "334395",
           "namespace": "NAMESPACE_SECONDARY_INDEX",
-          "uniqueKey": "battlefield1:battlefield1:member:...........gc",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:...........gc"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -24880,8 +24880,8 @@
           "delta": "176",
           "usage": "334571",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "battlefield1:battlefield1:member:...........gd",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:...........gd"
         },
         {
           "operation": "OPERATION_SECONDARY_INDEX_ADD",
@@ -24889,8 +24889,8 @@
           "delta": "128",
           "usage": "334699",
           "namespace": "NAMESPACE_SECONDARY_INDEX",
-          "uniqueKey": "battlefield1:battlefield1:member:...........gd",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield1:battlefield1:member:...........gd"
         }
       ],
       "rlimitOps": [
@@ -25219,8 +25219,8 @@
           "delta": "331",
           "usage": "335030",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "10",
-          "action": "ACTION_PUSH"
+          "action": "ACTION_PUSH",
+          "uniqueKey": "10"
         }
       ],
       "rlimitOps": [
@@ -25599,8 +25599,8 @@
           "delta": "-331",
           "usage": "334699",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "10",
-          "action": "ACTION_CANCEL"
+          "action": "ACTION_CANCEL",
+          "uniqueKey": "10"
         }
       ],
       "rlimitOps": [
@@ -25929,8 +25929,8 @@
           "delta": "331",
           "usage": "335030",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "11",
-          "action": "ACTION_PUSH"
+          "action": "ACTION_PUSH",
+          "uniqueKey": "11"
         }
       ],
       "rlimitOps": [
@@ -26770,8 +26770,8 @@
           "delta": "-331",
           "usage": "334699",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "11",
-          "action": "ACTION_CANCEL"
+          "action": "ACTION_CANCEL",
+          "uniqueKey": "11"
         }
       ],
       "rlimitOps": [
@@ -27368,8 +27368,8 @@
           "delta": "338",
           "usage": "3896",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "49",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "49"
         }
       ],
       "rlimitOps": [
@@ -28320,8 +28320,8 @@
           "delta": "144",
           "usage": "4040",
           "namespace": "NAMESPACE_AUTH_LINK",
-          "uniqueKey": "0",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "0"
         }
       ],
       "rlimitOps": [
@@ -28670,8 +28670,8 @@
           "delta": "-144",
           "usage": "3896",
           "namespace": "NAMESPACE_AUTH_LINK",
-          "uniqueKey": "0",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "0"
         }
       ],
       "rlimitOps": [
@@ -29272,8 +29272,8 @@
           "delta": "-338",
           "usage": "3558",
           "namespace": "NAMESPACE_AUTH",
-          "uniqueKey": "49",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "49"
         }
       ],
       "rlimitOps": [
@@ -30876,8 +30876,8 @@
           "delta": "-1023270",
           "usage": "157803",
           "namespace": "NAMESPACE_CODE",
-          "uniqueKey": "eosio",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "eosio"
         },
         {
           "operation": "OPERATION_SETABI",
@@ -30886,8 +30886,8 @@
           "delta": "-20558",
           "usage": "137245",
           "namespace": "NAMESPACE_ABI",
-          "uniqueKey": "eosio",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "eosio"
         },
         {
           "operation": "OPERATION_CREATE_TABLE",
@@ -30896,8 +30896,8 @@
           "delta": "112",
           "usage": "137357",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio:eosio:abihash",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:eosio:abihash"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -30906,8 +30906,8 @@
           "delta": "152",
           "usage": "137509",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio:eosio:abihash:eosio",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:eosio:abihash:eosio"
         }
       ],
       "rlimitOps": [
@@ -32742,8 +32742,8 @@
           "delta": "1410970",
           "usage": "1548479",
           "namespace": "NAMESPACE_CODE",
-          "uniqueKey": "eosio",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "eosio"
         },
         {
           "operation": "OPERATION_SETABI",
@@ -32752,8 +32752,8 @@
           "delta": "3446",
           "usage": "1551925",
           "namespace": "NAMESPACE_ABI",
-          "uniqueKey": "eosio",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "eosio"
         }
       ],
       "rlimitOps": [
@@ -33030,8 +33030,8 @@
           "delta": "112",
           "usage": "1552037",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio:eosio:global2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:eosio:global2"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -33039,8 +33039,8 @@
           "delta": "131",
           "usage": "1552168",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio:eosio:global2:global2",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:eosio:global2:global2"
         },
         {
           "operation": "OPERATION_CREATE_TABLE",
@@ -33048,8 +33048,8 @@
           "delta": "112",
           "usage": "1552280",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio:eosio:global3",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:eosio:global3"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -33057,8 +33057,8 @@
           "delta": "128",
           "usage": "1552408",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio:eosio:global3:global3",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:eosio:global3:global3"
         }
       ],
       "rlimitOps": [
@@ -34311,8 +34311,8 @@
           "delta": "1135240",
           "usage": "2687648",
           "namespace": "NAMESPACE_CODE",
-          "uniqueKey": "eosio",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "eosio"
         },
         {
           "operation": "OPERATION_SETABI",
@@ -34321,8 +34321,8 @@
           "delta": "1991",
           "usage": "2689639",
           "namespace": "NAMESPACE_ABI",
-          "uniqueKey": "eosio",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "eosio"
         }
       ],
       "rlimitOps": [
@@ -36866,8 +36866,8 @@
           "delta": "-334",
           "usage": "334365",
           "namespace": "NAMESPACE_DEFERRED_TRX",
-          "uniqueKey": "0",
-          "action": "ACTION_CORRECTION"
+          "action": "ACTION_CORRECTION",
+          "uniqueKey": "0"
         }
       ],
       "rlimitOps": [
@@ -42009,8 +42009,8 @@
           "delta": "2748",
           "usage": "2748",
           "namespace": "NAMESPACE_ACCOUNT",
-          "uniqueKey": "battlefield4",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "battlefield4"
         },
         {
           "operation": "OPERATION_CREATE_TABLE",
@@ -42018,8 +42018,8 @@
           "delta": "112",
           "usage": "2860",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio:battlefield4:userres",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:battlefield4:userres"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -42027,8 +42027,8 @@
           "delta": "160",
           "usage": "3020",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio:battlefield4:userres:battlefield4",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:battlefield4:userres:battlefield4"
         },
         {
           "operation": "OPERATION_CREATE_TABLE",
@@ -42037,8 +42037,8 @@
           "delta": "112",
           "usage": "3132",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio:battlefield4:delband",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:battlefield4:delband"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -42047,8 +42047,8 @@
           "delta": "160",
           "usage": "3292",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio:battlefield4:delband:battlefield4",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:battlefield4:delband:battlefield4"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -42057,8 +42057,8 @@
           "delta": "178",
           "usage": "3470",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio:eosio:voters:battlefield4",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio:eosio:voters:battlefield4"
         }
       ],
       "rlimitOps": [
@@ -42639,8 +42639,8 @@
           "delta": "112",
           "usage": "2689751",
           "namespace": "NAMESPACE_TABLE",
-          "uniqueKey": "eosio.token:battlefield4:accounts",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:battlefield4:accounts"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_ADD",
@@ -42648,8 +42648,8 @@
           "delta": "128",
           "usage": "2689879",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio.token:battlefield4:accounts:........ehbo5",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:battlefield4:accounts:........ehbo5"
         }
       ],
       "rlimitOps": [
@@ -47791,8 +47791,8 @@
           "delta": "-128",
           "usage": "2689751",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio.token:battlefield4:accounts:........ehbo5",
-          "action": "ACTION_REMOVE"
+          "action": "ACTION_REMOVE",
+          "uniqueKey": "eosio.token:battlefield4:accounts:........ehbo5"
         },
         {
           "operation": "OPERATION_PRIMARY_INDEX_UPDATE_ADD_NEW_PAYER",
@@ -47800,8 +47800,8 @@
           "delta": "128",
           "usage": "3598",
           "namespace": "NAMESPACE_TABLE_ROW",
-          "uniqueKey": "eosio.token:battlefield4:accounts:........ehbo5",
-          "action": "ACTION_ADD"
+          "action": "ACTION_ADD",
+          "uniqueKey": "eosio.token:battlefield4:accounts:........ehbo5"
         }
       ],
       "rlimitOps": [
@@ -48515,8 +48515,8 @@
           "delta": "-2546210",
           "usage": "143541",
           "namespace": "NAMESPACE_CODE",
-          "uniqueKey": "eosio",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "eosio"
         },
         {
           "operation": "OPERATION_SETABI",
@@ -48525,8 +48525,8 @@
           "delta": "-5437",
           "usage": "138104",
           "namespace": "NAMESPACE_ABI",
-          "uniqueKey": "eosio",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "eosio"
         }
       ],
       "rlimitOps": [
@@ -50941,8 +50941,8 @@
           "delta": "2546210",
           "usage": "2684314",
           "namespace": "NAMESPACE_CODE",
-          "uniqueKey": "eosio",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "eosio"
         },
         {
           "operation": "OPERATION_SETABI",
@@ -50951,8 +50951,8 @@
           "delta": "5437",
           "usage": "2689751",
           "namespace": "NAMESPACE_ABI",
-          "uniqueKey": "eosio",
-          "action": "ACTION_UPDATE"
+          "action": "ACTION_UPDATE",
+          "uniqueKey": "eosio"
         }
       ],
       "rlimitOps": [
